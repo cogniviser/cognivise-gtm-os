@@ -1,0 +1,6 @@
+# Rohdaten mit Personenbezug nie einchecken
+data/raw/
+*.transcript.txt
+*.csv
+.env
+.DS_Store
