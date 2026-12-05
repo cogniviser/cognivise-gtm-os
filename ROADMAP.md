@@ -9,6 +9,7 @@ Spalten-Vorschlag für das Board: `Backlog` · `In Arbeit` · `Review (Senior PM
 - [ ] `02-positioning-messaging.md` erarbeiten und freigeben
 - [ ] `04-proof-library.md` mit freigegebenen Belegen
 - [ ] Skill `messaging-check` produktiv
+- [ ] Kern-Story mit `strategic-narrative` erarbeiten und freigeben
 - [ ] KPI-Baseline festlegen
 
 ## Meilenstein 2 · Insights (Tag 31–60)
@@ -24,6 +25,10 @@ Spalten-Vorschlag für das Board: `Backlog` · `In Arbeit` · `Review (Senior PM
 ## Meilenstein 3 · Enablement & Übergabe (Tag 61–90)
 - [ ] Skills `deal-coach`, `sales-qa`, `rep-onboarding` produktiv
 - [ ] Skills `launch-kit`, `persona-message-test` beim nächsten Release
+- [ ] `sales-narrative` und `story-bank` im Vertrieb eingeführt
+- [ ] Erste `customer-story` freigegeben
+- [ ] Erster `abm-play` für Tier-1-Accounts
+- [ ] Optional: `market-moment-campaign`, `thought-leadership`, `business-case-narrative`
 - [ ] Optional: `analyst-radar` + `06-analyst-landscape.md`
 - [ ] Übergabe an internes PMM, Review der KPIs
 

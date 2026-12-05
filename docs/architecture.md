@@ -30,6 +30,7 @@ Versionierte Markdown-Dateien im Repo. **Owner: Senior PMM.** Änderungen nur pe
 Zwei Gruppen:
 - **Builder-Skills** bauen und erneuern den Wissenskern (Start: `knowledge-core-setup`). Sie schreiben Entwürfe; in `knowledge-core/` erst nach Freigabe.
 - **Betriebs-Skills** nutzen den Wissenskern und liefern Insights, Messaging und Enablement an die Teams.
+- **Story-Skills** leiten aus der freigegebenen Kern-Story (`strategic-narrative`) Pitch, Story-Bank, Kundenstories, Business Cases, Kampagnen, Thought Leadership und ABM-Plays ab.
 
 Jeder Skill folgt demselben Aufbau:
 

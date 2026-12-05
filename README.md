@@ -26,6 +26,7 @@ flowchart TD
         I[Insight-Skills<br/>Radar, Win/Loss, VoC, Analysten]
         M[Message-Skills<br/>Messaging-Check, Battlecards, Launch-Kit, Persona-Test]
         E[Enablement-Skills<br/>Deal-Coach, Sales-Q&A, Onboarding]
+        ST[Story-Skills<br/>Kern-Story, Pitch, Story-Bank, ABM]
     end
     subgraph T[Teams]
         T1[Vertrieb]
@@ -37,8 +38,8 @@ flowchart TD
     S1 --> K
     S2 --> K
     S3 --> K
-    K --> I & M & E
-    I & M & E --> T1 & T2 & T3 & T4
+    K --> I & M & E & ST
+    I & M & E & ST --> T1 & T2 & T3 & T4
     G -.-> K
     G -.-> SK
     T1 -. Ergebnisse als neue Signale .-> S1
@@ -51,7 +52,7 @@ Details: [`docs/architecture.md`](docs/architecture.md)
 | Ordner | Inhalt |
 |---|---|
 | `knowledge-core/` | Der Wissenskern: die einzige freigegebene Quelle für ICP, Positionierung, Wettbewerb, Belege, Roadmap und Analysten |
-| `.claude/skills/` | 19 Skills: 8 zum Aufbau des Wissenskerns, 11 für den Betrieb – jeweils mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
+| `.claude/skills/` | 27 Skills: 8 zum Aufbau des Wissenskerns, 11 für den Betrieb, 8 für Story und B2B-Plays – jeweils mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
 | `outputs/` | Ergebnisse der Skills (Entwürfe), bis sie freigegeben und in Zielsysteme übertragen sind |
 | `docs/` | Architektur, Betriebsrhythmus, 90-Tage-Aufbau, Governance & DSGVO, Inspirationen |
 | `CLAUDE.md` | Verbindliche Regeln für den AI-Agenten in diesem Repo |
@@ -91,6 +92,21 @@ Start immer mit `knowledge-core-setup` – er prüft den Bestand, sichtet Quelle
 | Enablement | `sales-qa` | laufend | Vertrieb, CS |
 | Enablement | `rep-onboarding` | pro neuem Mitarbeitenden | Vertrieb, CS |
 
+### Story und B2B-Plays (Story-Skills)
+
+Eine Kern-Story im Stil „Challenge the Default“: Der Gegner ist der bequeme Standard, nicht der Wettbewerber; der Kunde ist der Held. Alle anderen Story-Skills leiten aus der freigegebenen Kern-Story ab.
+
+| Skill | Liefert | Abnehmer |
+|---|---|---|
+| `strategic-narrative` | Kern-Story: Default, Wandel, Analogie, gelobtes Land, Belege, Haltung – in 1 Satz, 30 s, 2 min, 10 Folien | Führung, alle Teams |
+| `sales-narrative` | Sales Pitch und Deck: Insight-Einstieg, Wertthemen mit Belegen, Einwände, Persona-Varianten, Demo-Story | Vertrieb |
+| `story-bank` | Höchstens 12 kurze, belegte Geschichten je Situation, Persona und Einwand | Vertrieb, CS |
+| `customer-story` | Fallstudie mit Interviewleitfaden und Fassungen für Website, Vertrieb, LinkedIn, Analysten | Marketing, Vertrieb, AR |
+| `business-case-narrative` | Einseiter für CFO und Geschäftsführung: Kosten des Status quo, Wert in Spannen, Risiken | Champion, Vertrieb |
+| `market-moment-campaign` | Kampagne entlang eines Marktmoments (Regulierung, Report, Messe) mit Creator- und Partnerstimmen | Marketing |
+| `thought-leadership` | Point of View, Themensäulen und LinkedIn-Redaktionsplan ohne AI-Floskeln | Gründer, Führung |
+| `abm-play` | Account-Auswahl nach Signalen, Buying-Center-Karte, Story je Rolle, Sequenz aus automatisierten und persönlichen Kontakten | Vertrieb, Marketing |
+
 ## Schnellstart
 
 **Claude Code**
@@ -101,6 +117,7 @@ claude .
 # dann z. B.:
 # "Baue den Wissenskern für <firma.de> auf" (startet knowledge-core-setup)
 # "Führe den Skill competitive-radar für die letzten 7 Tage aus"
+# "Entwickle unsere Kern-Story" (startet strategic-narrative)
 ```
 
 Die Skills unter `.claude/skills/` werden automatisch erkannt.

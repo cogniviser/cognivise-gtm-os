@@ -27,6 +27,23 @@ Ausgewählt nach Verbreitung und Bewertung in Skill-Verzeichnissen (skills.sh, t
 
 **Was wir ergänzt haben:** CRM-Kennzahlen als Beleg für jedes ICP-Merkmal, Belege mit Freigabestatus und Ablaufdatum, Kommunikationsregeln für die Roadmap, Workshop-Ablauf mit Vorab-Befragung, Test der Positionierung vor Freigabe, Freigabe-Pflicht vor dem Schreiben in den Wissenskern.
 
+## Vorbilder für die Story- und B2B-Skills
+
+Stand Dezember 2026. Übernommen wurden Muster und Prinzipien, keine Texte. Alle Skills sind auf Deutsch neu formuliert und an den Wissenskern gebunden.
+
+| Vorbild | Übernommenes Muster | Unser Skill |
+|---|---|---|
+| Robin Karakash: öffentlich dokumentierte Challenger-Arbeit bei Mozilla Firefox ([„Challenge the default“, Mozilla-Blog](https://blog.mozilla.org/en/firefox/challenge-the-default-with-firefox/); [Interview onlinemarketing.de, 24.07.2024](https://onlinemarketing.de/?p=334132); [GTM10 Awards 2025](https://thegtm10.com/winners/)) | Den bequemen Standard als Gegner benennen, Wahl sichtbar machen, Alltagsanalogie, „relatable“ statt abstrakt, Timing an Marktmomenten (z. B. Digital Markets Act), Creator- und Partnerstimmen, Verbindung automatisierter und persönlicher Kontaktpunkte | `strategic-narrative`, `market-moment-campaign`, `abm-play` |
+| Andy Raskin: öffentlich beschriebenes „Strategic Narrative“ | Wandel im Markt, Gewinner und Verlierer, gelobtes Land, Fähigkeiten, Belege | `strategic-narrative` |
+| April Dunford: [„Sales-First Storytelling“](https://aprildunford.substack.com/p/sales-first-storytelling) und „Sales Pitch“ | Vertrieb braucht eine andere Story als Marketing: Insight, Kriterien, Wertthemen, Belege | `sales-narrative` |
+| [Scale Venture Partners: „Selling through stories“](https://www.scalevp.com/resources/selling-through-stories-2) | Wenige Geschichten, die die meisten Situationen abdecken; Story-Bogen Held, Herausforderung, Lösung | `story-bank` |
+| [`sales-enablement`, `social`, `public-relations`, `prospecting`](https://github.com/coreyhaines31/marketingskills) – coreyhaines31 (MIT) | Deck-Gerüst, Einwandbehandlung, ROI; Hook-Formeln und „No AI Tells“; Newsjacking; Prospecting | `sales-narrative`, `business-case-narrative`, `thought-leadership`, `market-moment-campaign`, `abm-play` |
+| [`account-plan`, `stakeholder-map`, `account-tiering`, `deal-advance-gap`, `social-content-engine`](https://github.com/anthropics/knowledge-work-plugins) – Anthropic (Apache-2.0) | Buying-Center-Karte mit Lücken und Zugangswegen, Account-Tiers, Deal-Lücken, Content-Engine | `abm-play`, `business-case-narrative`, `thought-leadership` |
+
+Keine der genannten Personen oder Organisationen ist mit diesem Projekt verbunden oder hat es geprüft.
+
+**Was wir ergänzt haben:** Der Gegner ist immer der Default, nie ein Wettbewerber; jede Story verweist auf Proof-IDs; Kundenstories nur mit schriftlicher Freigabe; DSGVO und UWG im ABM; Analysten-Regel (keine Platzierung andeuten) auch in Kampagnen.
+
 ## GTM-Skill-Bibliotheken
 
 | Projekt | Was es ist | Was wir übernehmen |
