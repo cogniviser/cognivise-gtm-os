@@ -8,6 +8,9 @@ description: Analysten-Radar und Briefing-Vorbereitung für Gartner, Forrester, 
 ## Auslöser
 Monatlich; zusätzlich 9, 6 und 3 Monate vor einem relevanten Report-Termin; auf Anfrage vor einem Briefing.
 
+## Modus Erstaufbau (für `knowledge-core-setup`)
+Wenn `06-analyst-landscape.md` noch leer ist: relevante Reports über Marktkategorie und Wettbewerber finden (Pressemitteilungen „named in …“, Gartner-Kalender, Forrester-Wave-Liste), Analysten-Autoren je Report erfassen, eigene Peer-Insights-Präsenz prüfen und Referenzkunden aus `04-proof-library.md` vorschlagen. Ergebnis als Entwurf von `06` in `outputs/knowledge-core-setup/`.
+
 ## Inputs
 - `knowledge-core/06-analyst-landscape.md`
 - Öffentlicher Gartner-Kalender für Magic Quadrants und Critical Capabilities (gartner.com/en/research/magic-quadrant)

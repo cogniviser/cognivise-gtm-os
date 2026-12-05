@@ -51,13 +51,31 @@ Details: [`docs/architecture.md`](docs/architecture.md)
 | Ordner | Inhalt |
 |---|---|
 | `knowledge-core/` | Der Wissenskern: die einzige freigegebene Quelle für ICP, Positionierung, Wettbewerb, Belege, Roadmap und Analysten |
-| `.claude/skills/` | Elf Skills – wiederverwendbare Abläufe mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
+| `.claude/skills/` | 19 Skills: 8 zum Aufbau des Wissenskerns, 11 für den Betrieb – jeweils mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
 | `outputs/` | Ergebnisse der Skills (Entwürfe), bis sie freigegeben und in Zielsysteme übertragen sind |
 | `docs/` | Architektur, Betriebsrhythmus, 90-Tage-Aufbau, Governance & DSGVO, Inspirationen |
 | `CLAUDE.md` | Verbindliche Regeln für den AI-Agenten in diesem Repo |
 | `ROADMAP.md` | Aufbau-Backlog (Vorlage für GitHub Issues / Project Board) |
 
 ## Skill-Katalog
+
+### Wissenskern aufbauen (Builder-Skills)
+
+Start immer mit `knowledge-core-setup` – er prüft den Bestand, sichtet Quellen und ruft die anderen in dieser Reihenfolge auf:
+
+| # | Skill | Baut | Methode |
+|---|---|---|---|
+| 0 | `knowledge-core-setup` | Steuerung, Discovery-Bericht, Lückenliste | Auto-Entwurf aus Quellen oder Interview; Freigabe vor dem Schreiben |
+| 1 | `company-voice-profile` | `00-company.md` | Tonalität aus echten Texten: „Wir sind / Wir sind nicht“, Ton je Kontext |
+| 2 | `product-intake` | `05-product-roadmap.md` | Funktionen, Integrationen, Kommunikationsregeln für die Roadmap |
+| 3 | `customer-research` | Grundlage für 01, 02, 04 | Drei Modi, JTBD, Wechselkräfte, Kundensprache, Konfidenzstufen |
+| 4 | `icp-builder` | `01-icp-personas.md` | ICP aus CRM-Daten der besten Kunden, Anti-ICP, Auslöser, Buying Center |
+| 5 | `competitor-profile` | `03-competitors/` | Beobachtet / interpretiert / Bedeutung, datierte Rohdaten |
+| 6 | `proof-harvest` | `04-proof-library.md` | Belege mit Status, Ablaufdatum und Freigabe-Anfrage |
+| 7 | `positioning-workshop` | `02-positioning-messaging.md` | April Dunfords Bausteine, Workshop, Test vor Freigabe |
+| 8 | `analyst-radar` (Erstaufbau) | `06-analyst-landscape.md` | Reports, Autoren, Peer Insights, Referenzen |
+
+### Wissenskern nutzen (Betriebs-Skills)
 
 | Bereich | Skill | Rhythmus | Abnehmer |
 |---|---|---|---|
@@ -81,7 +99,7 @@ Details: [`docs/architecture.md`](docs/architecture.md)
 git clone <repo-url> && cd cognivise-gtm-os
 claude .
 # dann z. B.:
-# "Fülle den Wissenskern für <firma.de> vor – starte mit knowledge-core/00-company.md"
+# "Baue den Wissenskern für <firma.de> auf" (startet knowledge-core-setup)
 # "Führe den Skill competitive-radar für die letzten 7 Tage aus"
 ```
 

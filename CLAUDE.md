@@ -13,6 +13,7 @@ Du arbeitest im **Cognivise GTM OS** eines B2B-Softwareanbieters. Ziel: Product 
 - **Jede Aussage über Markt, Wettbewerb oder Kunden braucht eine Quelle**: Deal-ID, Call (Datum + Account), Review-Link, Webseite mit Abrufdatum. Ohne Quelle → weglassen oder als Hypothese kennzeichnen.
 - **Zitate aus Calls oder Reviews**: wörtlich, kurz, mit Quelle; keine Namen von Personen auf Kundenseite in Outputs für breite Verteilung.
 - **Änderungen am Wissenskern schlägst du nur vor.** Schreibe sie als Abschnitt „Änderungsvorschläge für den Wissenskern“ in den Output. Der Senior PMM übernimmt sie.
+  - Ausnahme Aufbau: Die Builder-Skills (`knowledge-core-setup`, `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`) erstellen Entwürfe in `outputs/knowledge-core-setup/`. In `knowledge-core/` schreibst du erst, wenn der Senior PMM den Entwurf ausdrücklich freigibt – dann mit erhöhter Versionsnummer und Eintrag in der Änderungshistorie, möglichst als Pull Request.
 - **Outputs landen als Entwurf in `outputs/<skill>/JJJJ-MM-TT-<thema>.md`** mit Status `Entwurf` im Kopf, bis sie freigegeben sind.
 - **Wettbewerber fair darstellen.** Keine abwertenden oder unbelegten Aussagen; Stärken der Wettbewerber ehrlich benennen.
 - **Analysten**: Nie eine Platzierung versprechen oder Einfluss andeuten.

@@ -2,9 +2,11 @@
 
 ## Phase 1 · Tag 1–30: Fundament (Festpreis)
 
-- Interviews: Führung, Vertrieb, Produkt, CS, 5–8 Kunden, 3–5 verlorene Deals
-- Wissenskern befüllen: `00` bis `04`
-- Positionierung und Messaging-Architektur abstimmen und freigeben
+- `knowledge-core-setup` starten: Bestandsaufnahme, Quellen, Discovery-Bericht
+- `company-voice-profile` → `00`, `product-intake` → `05`
+- `customer-research`: Interviews mit Führung, Vertrieb, Produkt, CS, 5–8 Kunden, 3–5 verlorenen Deals
+- `icp-builder` → `01`, `competitor-profile` → `03`, `proof-harvest` → `04`
+- `positioning-workshop` → `02`: Workshop, Test, Freigabe
 - Skill `messaging-check` live: alle neuen Assets laufen durch
 - KPIs und Ausgangswerte festlegen
 

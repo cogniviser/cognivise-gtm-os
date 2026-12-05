@@ -11,6 +11,22 @@ Stand: Dezember 2026. Recherche über die Websuche; die Repositories wurden noch
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (`marketing-strategy-pmm`) | PMM-Skill mit Dunford-Positionierung, Battlecards, Launch-Playbooks | Launch-Tiering, Battlecard-Struktur |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) (`product-marketing`) | PMM-Skill mit Positionierungs- und Battlecard-Vorlagen | Vorlagen-Struktur für Battlecards |
 
+## Vorbilder für die Builder-Skills (Aufbau des Wissenskerns)
+
+Ausgewählt nach Verbreitung und Bewertung in Skill-Verzeichnissen (skills.sh, tessl, claudeskills.info), Stand Dezember 2026. Wir haben die Muster übernommen, nicht die Texte; alle Skills sind auf Deutsch neu geschrieben.
+
+| Vorbild | Verbreitung | Übernommenes Muster | Unser Skill |
+|---|---|---|---|
+| [`product-marketing`](https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing) – coreyhaines31/marketingskills (MIT) | Repo mit rund 59.000 Sternen; Skill mit rund 92.000 Installationen laut skills.sh | Zwei Wege (Auto-Entwurf aus Quellen oder Interview), Version + Änderungshistorie, Kundensprache wörtlich, Anti-Persona | `knowledge-core-setup`, `company-voice-profile` |
+| [`customer-research`](https://github.com/coreyhaines31/marketingskills/tree/main/skills/customer-research) – coreyhaines31 (MIT) | dito | Drei Modi, Extraktionsraster (JTBD, Auslöser, Alternativen), Kernzitate, Konfidenzstufen | `customer-research` |
+| [`competitor-profiling`](https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling) – coreyhaines31 (MIT) | dito | Beobachtet / interpretiert / Bedeutung, „nicht gefunden ≠ nicht vorhanden“, keine Motive, datierte Rohdaten | `competitor-profile` |
+| [`brand-voice`, `discover-brand`, `guideline-generation`](https://github.com/anthropics/knowledge-work-plugins) – Anthropic | offizielle Plugin-Sammlung | Orientierung vor Start, Plattform-Check, Bericht mit Widersprüchen und Lücken, „Wir sind / Wir sind nicht“, Stimme vs. Ton | `knowledge-core-setup`, `company-voice-profile` |
+| [`ideal-customer-profile`, `interview-script`, `summarize-interview`](https://github.com/phuryn/pm-skills) – phuryn/pm-skills (MIT) | Repo mit rund 24.600 Sternen | ICP aus Forschungsdaten, Interviewleitfaden, Zusammenfassung | `icp-builder`, `customer-research` |
+| [`icp-builder`](https://github.com/OpenClaudia/openclaudia-skills) – openclaudia (MIT) | Repo mit rund 600 Sternen | Annahmen vs. belegte Erkenntnisse kennzeichnen | `icp-builder` |
+| [`positioning-craft`](https://skills.sh/menkesu/awesome-pm-skills/positioning-craft), [`positioning`](https://claudeskills.info/skills/guia-matthieu/clawfu-skills/positioning/) | Community-Skills | Dunfords Bausteine, Wahl der Positionierungsstrategie | `positioning-workshop` |
+
+**Was wir ergänzt haben:** CRM-Kennzahlen als Beleg für jedes ICP-Merkmal, Belege mit Freigabestatus und Ablaufdatum, Kommunikationsregeln für die Roadmap, Workshop-Ablauf mit Vorab-Befragung, Test der Positionierung vor Freigabe, Freigabe-Pflicht vor dem Schreiben in den Wissenskern.
+
 ## GTM-Skill-Bibliotheken
 
 | Projekt | Was es ist | Was wir übernehmen |

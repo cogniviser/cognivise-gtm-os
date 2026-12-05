@@ -27,6 +27,10 @@ Versionierte Markdown-Dateien im Repo. **Owner: Senior PMM.** Änderungen nur pe
 
 ## 3. Skills (`.claude/skills/`)
 
+Zwei Gruppen:
+- **Builder-Skills** bauen und erneuern den Wissenskern (Start: `knowledge-core-setup`). Sie schreiben Entwürfe; in `knowledge-core/` erst nach Freigabe.
+- **Betriebs-Skills** nutzen den Wissenskern und liefern Insights, Messaging und Enablement an die Teams.
+
 Jeder Skill folgt demselben Aufbau:
 
 | Abschnitt | Zweck |

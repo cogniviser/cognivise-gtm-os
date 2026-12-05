@@ -28,6 +28,6 @@ Spalten-Vorschlag für das Board: `Backlog` · `In Arbeit` · `Review (Senior PM
 - [ ] Übergabe an internes PMM, Review der KPIs
 
 ## Ideen (später)
-- [ ] Setup-Skill, der den Wissenskern aus Website und Interviews vorbefüllt
+- [x] Setup-Skill, der den Wissenskern aus Website und Interviews vorbefüllt → umgesetzt als `knowledge-core-setup` plus 7 Builder-Skills
 - [ ] Paketierung als Plugin für Kundenumgebungen
 - [ ] Englische Version der Skills
