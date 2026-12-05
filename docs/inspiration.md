@@ -25,6 +25,20 @@ Ausgewählt nach Verbreitung und Bewertung in Skill-Verzeichnissen (skills.sh, t
 | [`icp-builder`](https://github.com/OpenClaudia/openclaudia-skills) – openclaudia (MIT) | Repo mit rund 600 Sternen | Annahmen vs. belegte Erkenntnisse kennzeichnen | `icp-builder` |
 | [`positioning-craft`](https://skills.sh/menkesu/awesome-pm-skills/positioning-craft), [`positioning`](https://claudeskills.info/skills/guia-matthieu/clawfu-skills/positioning/) | Community-Skills | Dunfords Bausteine, Wahl der Positionierungsstrategie | `positioning-workshop` |
 
+### Vertiefung Unternehmensprofil und ICP (Dezember 2026)
+
+| Vorbild | Übernommenes Muster | Unser Skill / Vorlage |
+|---|---|---|
+| Adele Revella, Buyer Persona Institute: „5 Rings of Buying Insight“ (Marke des Instituts) | Personas als Kaufeinsicht statt Demografie: auslösende Priorität, Erfolgsfaktoren, Hürden, Kriterien, Kaufweg; Interviews mit Gewinnern, Verlierern und Status-quo-Käufern | `01` Teil B und C, `icp-builder/references/buyer-interview.md` |
+| [Gartner: sechs Buying Jobs](https://www.gartner.com/en/sales/insights/b2b-buying-journey) | Kaufaufgaben statt linearer Journey; Konsens als eigene Aufgabe | `01` Teil B3 |
+| Lafley/Martin „Playing to Win“, Rumelt „Good Strategy Bad Strategy“ | Fünf Entscheidungen inkl. bewusstem Verzicht; Diagnose → Leitlinie → Maßnahmen; „Was müsste wahr sein?“ | `00` Teil 3, `company-voice-profile/references/strategy-interview.md` |
+| Geoffrey Moore „Crossing the Chasm“ | Brückenkopf-Segment | `01` A7 |
+| [LeadMagic/gtm-skills](https://github.com/LeadMagic/gtm-skills) (MIT): `gtm-context`, `icp-scoring`, `icp-targeting-tiers` | GTM-Motion und Kennzahlen im Kontext, Ausschlussregeln, Sprachbank je Persona, Champion-Merkmale, Tiers nach Segment | `00` Teil 2, `01` A5 und C |
+| [wondelai/skills](https://github.com/wondelai/skills) (MIT): `mom-test`, `jobs-to-be-done`, `good-strategy-bad-strategy` | Interviewregeln (Vergangenheit statt Meinung), Prüfung auf schwache Strategie | Interviewleitfäden |
+| [chadboyda/agent-gtm-skills](https://github.com/chadboyda/agent-gtm-skills) `positioning-icp`, [extruct-ai/gtm-skills](https://github.com/extruct-ai/gtm-skills) `context-building` – **keine Lizenz angegeben** | Nur Ideen, kein Text: Passung und Kaufbereitschaft getrennt bewerten mit 2×2-Matrix; Hypothesen-Liste und Rückfluss aus Calls und Kampagnen | `01` A5 und Teil D, Modus „Laufend nachschärfen“ |
+
+Noch nicht im Detail geprüft: ComposioHQ/awesome-claude-skills (Lead Research Assistant) und alirezarezvani/claude-skills (C-Level-Skills).
+
 **Was wir ergänzt haben:** CRM-Kennzahlen als Beleg für jedes ICP-Merkmal, Belege mit Freigabestatus und Ablaufdatum, Kommunikationsregeln für die Roadmap, Workshop-Ablauf mit Vorab-Befragung, Test der Positionierung vor Freigabe, Freigabe-Pflicht vor dem Schreiben in den Wissenskern.
 
 ## Vorbilder für die Story- und B2B-Skills

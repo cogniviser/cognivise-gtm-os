@@ -67,10 +67,10 @@ Start immer mit `knowledge-core-setup` – er prüft den Bestand, sichtet Quelle
 | # | Skill | Baut | Methode |
 |---|---|---|---|
 | 0 | `knowledge-core-setup` | Steuerung, Discovery-Bericht, Lückenliste | Auto-Entwurf aus Quellen oder Interview; Freigabe vor dem Schreiben |
-| 1 | `company-voice-profile` | `00-company.md` | Tonalität aus echten Texten: „Wir sind / Wir sind nicht“, Ton je Kontext |
+| 1 | `company-voice-profile` | `00-company.md` | GTM-Motion mit Kennzahlen, Strategie aus dem GF-Interview (Diagnose, fünf Entscheidungen, Annahmen), Haltung, Ton aus echten Texten |
 | 2 | `product-intake` | `05-product-roadmap.md` | Funktionen, Integrationen, Kommunikationsregeln für die Roadmap |
 | 3 | `customer-research` | Grundlage für 01, 02, 04 | Drei Modi, JTBD, Wechselkräfte, Kundensprache, Konfidenzstufen |
-| 4 | `icp-builder` | `01-icp-personas.md` | ICP aus CRM-Daten der besten Kunden, Anti-ICP, Auslöser, Buying Center |
+| 4 | `icp-builder` | `01-icp-personas.md` | ICP aus den besten Kunden, Passung und Kaufbereitschaft getrennt, Brückenkopf, fünf Kaufeinsichten aus Käuferinterviews, Kaufaufgaben, qualitative Personas |
 | 5 | `competitor-profile` | `03-competitors/` | Beobachtet / interpretiert / Bedeutung, datierte Rohdaten |
 | 6 | `proof-harvest` | `04-proof-library.md` | Belege mit Status, Ablaufdatum und Freigabe-Anfrage |
 | 7 | `positioning-workshop` | `02-positioning-messaging.md` | April Dunfords Bausteine, Workshop, Test vor Freigabe |
