@@ -1,9 +1,9 @@
 ---
 name: foundation-check
-description: Fundament-Check vor jeder größeren GTM-Investition - prüft aus Käufersicht, ob Positionierung und Kundennutzen, Zielkunden und Kaufanlass sowie Differenzierung und Belege tragen; Ampel je Bereich, konkrete Erkenntnis, die fünf größten Lücken und 90-Tage-Plan. Verwenden bei Fundament-Check, GTM Readiness, Pre-GTM-Check, Diagnose vor dem Skalieren, Due Diligence für Positionierung oder "sind wir bereit für mehr Vertrieb, Marketing oder KI".
+description: GTM-Fundament-Check vor jeder größeren GTM-Investition - prüft aus Käufersicht, ob Positionierung und Kundennutzen, Zielkunden und Kaufanlass sowie Differenzierung und Belege tragen; Ampel je Bereich, konkrete Erkenntnis, die fünf größten Lücken und 90-Tage-Plan. Verwenden bei GTM-Fundament-Check, GTM Readiness, Pre-GTM-Check, Diagnose vor dem Skalieren, Due Diligence für Positionierung oder "sind wir bereit für mehr Vertrieb, Marketing oder KI".
 ---
 
-# Fundament-Check
+# GTM-Fundament-Check
 
 Bevor ein Unternehmen mehr Geld in Vertrieb, Kampagnen oder KI steckt, prüft dieser Skill, ob das Fundament trägt. Er ist die Diagnose vor dem Aufbau: Was er findet, bauen danach die Builder-Skills.
 
@@ -40,7 +40,7 @@ Die Reihenfolge ist zwingend: Ohne klaren Nutzen hilft keine Zielgruppe, ohne Zi
    - **Fehlt** – fehlt, oder jedes Team sagt etwas anderes
 4. **Assets gegen die Bereiche prüfen**: Website, Deck und eine Battlecard mit `messaging-check` (Vollprüfung). Widersprüche sind Befunde für den dritten Bereich.
 5. **Erkenntnis formulieren**, nicht nur Ampel: ein bis zwei Sätze, die Stärke und größte Lücke verbinden und sagen, was vor der nächsten Investition zu tun ist. Beispiel: „Ihre Positionierung ist klar, aber Ihr Vertrieb kann den Unterschied zum Wettbewerb noch nicht belegen. Bevor Sie mehr Nachfrage erzeugen, sollten Sie diese Lücke schließen.“
-6. **Die fünf größten Lücken** priorisieren: Wirkung auf Umsatz × Aufwand. Eine Lücke im ersten oder zweiten Bereich geht vor dem dritten.
+6. **Wirtschaftlich priorisieren**: Jede Lücke bekommt eine Wachstumskennzahl, die sie bremst – Win-Rate, Zykluslänge, Deal-Größe, Pipeline-Qualität (Anteil ICP), Ramp-up-Zeit neuer Vertriebler oder Churn. Je Lücke festhalten: heutiger Wert, betroffener Umsatz oder Anteil der Pipeline, erwartete Wirkung als Spanne. Werte nur aus CRM oder Gesprächen; fehlt ein Wert, `[OFFEN: …]` statt Schätzung. Rang = Wirkung auf Umsatz × Dringlichkeit ÷ Aufwand. Eine Lücke im ersten oder zweiten Bereich geht bei gleichem Rang vor dem dritten. Die fünf größten Lücken kommen in den Bericht.
 7. **Entscheidung**: „Bereit zum Skalieren“, „Erst Belege aufbauen“ oder „Erst das Fundament legen“ – mit Begründung in drei Sätzen.
 8. **90-Tage-Plan**: je Lücke Builder-Skill, Owner, Termin, Kennzahl.
 9. **Ergebnis-Workshop** mit dem Führungsteam (90 Minuten): Erkenntnis, Ampel, Lücken, Plan, Entscheidung.
@@ -51,6 +51,7 @@ Die Reihenfolge ist zwingend: Ohne klaren Nutzen hilft keine Zielgruppe, ohne Zi
 - Kundenstimmen wörtlich, kurz, ohne Namen; verlorene Deals immer einbeziehen.
 - Wettbewerber und Alternativen fair darstellen; Analysten: keine Platzierung versprechen oder andeuten.
 - Keine Lösungen vor der Diagnose: Empfehlungen erst in Schritt 7 und 8.
+- Wirkung immer als Spanne und mit Quelle; keine Umsatzversprechen. Die Bewertung zeigt, was eine Lücke heute kostet, nicht was ein Angebot garantiert.
 - Bewertet wird das System, nie einzelne Personen.
 - DSGVO: Gespräche mit Einwilligung, Transkripte in freigegebenen Systemen.
 
@@ -63,7 +64,7 @@ Die Reihenfolge ist zwingend: Ohne klaren Nutzen hilft keine Zielgruppe, ohne Zi
 | Käuferfrage | Bereich | Ampel | Begründung | Belege |
 ## Narrativ-Inventar (Abweichungen)
 ## Die fünf größten Lücken
-| # | Lücke | Bereich | Wirkung | Aufwand | Builder-Skill | Owner | Termin |
+| # | Lücke | Bereich | Gebremste Kennzahl | Heutiger Wert | Betroffener Umsatz | Erwartete Wirkung (Spanne) | Aufwand | Builder-Skill | Owner | Termin |
 ## 90-Tage-Plan
 ## Änderungsvorschläge für den Wissenskern
 ## Offene Fragen

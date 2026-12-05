@@ -1,4 +1,4 @@
-# Scorecard Fundament-Check
+# Scorecard GTM-Fundament-Check
 
 Je Prüffrage: Antwort, Beleg, Bewertung (Ja = 1, Teilweise = 0,5, Nein = 0, Nicht relevant = zählt nicht). Bereich „Trägt“ ab 85 % der erreichbaren Punkte und belegt; „Lücken“ ab 50 %; sonst „Fehlt“.
 
@@ -31,6 +31,17 @@ Je Prüffrage: Antwort, Beleg, Bewertung (Ja = 1, Teilweise = 0,5, Nein = 0, Nic
 | 3.3 | Kennen die Analysten, die den Markt bewerten, das Unternehmen? (Nicht relevant, wenn Analysten im Kauf keine Rolle spielen) | Briefing in den letzten 12 Monaten, Peer-Insights-Profil gepflegt | 06 |
 | 3.4 | Sagen Website, Deck und Vertriebsunterlagen dasselbe? | `messaging-check` ohne grobe Widersprüche | Prüfbericht |
 | 3.5 | Gibt es Prozesse, die das sichern – Freigabe, Rhythmus, Owner? | Jemand verantwortet Positionierung und Belege; Review mindestens quartalsweise | Interviews |
+
+## Wirtschaftliche Priorisierung
+Jede Prüffrage mit „Nein“ oder „Teilweise“ wird einer Wachstumskennzahl zugeordnet. Typische Zuordnung:
+
+| Bereich | Gebremste Kennzahl | Woher der heutige Wert kommt |
+|---|---|---|
+| 1 · Positionierung und Kundennutzen | Win-Rate gegen „keine Entscheidung“, Deal-Größe, Rabattquote | CRM, Win/Loss |
+| 2 · Zielkunden und Kaufanlass | Anteil ICP in der Pipeline, Zykluslänge, Churn im ersten Jahr | CRM, CS-Daten |
+| 3 · Differenzierung und Belege | Win-Rate gegen Wettbewerber, Ramp-up-Zeit neuer Vertriebler, Shortlist-Quote in Enterprise-Deals | CRM, Enablement, Ausschreibungen |
+
+Wirkung als Spanne angeben und die Quelle nennen. Fehlt der heutige Wert, `[OFFEN: …]` statt Schätzung.
 
 ## Kurzfassung für einen Selbsttest (9 Fragen)
 Für Website oder Erstgespräch: je Bereich die Fragen 1.1, 1.2, 1.4 · 2.1, 2.2, 2.3 · 3.1, 3.2, 3.3. Antworten Ja / Teilweise / Nein, bei 3.3 zusätzlich „Nicht relevant“. Auswertung wie oben. Ergebnis immer als Erkenntnis in 1–2 Sätzen: Stärke + größte Lücke + was vor der nächsten Investition zu tun ist.
