@@ -10,6 +10,9 @@ Dieser Skill steuert den Aufbau. Die Inhalte erarbeiten die Builder-Skills; hier
 ## Schritt 0 · Ablauf erklären
 Kurz sagen, was passiert: Bestandsaufnahme → Quellen sichten → Entwürfe je Datei → Lückenliste → Freigabe. **In `knowledge-core/` wird erst nach ausdrücklicher Freigabe geschrieben.**
 
+## Vorab · Diagnose
+Gibt es einen Bericht aus `pre-gtm-readiness`, bestimmen seine Lücken die Reihenfolge in Schritt 4: rote Ebenen zuerst. Gibt es keinen und ist unklar, wo anzufangen ist, zuerst `pre-gtm-readiness` vorschlagen.
+
 ## Schritt 1 · Bestandsaufnahme
 Für jede Datei in `knowledge-core/` den Status bestimmen:
 

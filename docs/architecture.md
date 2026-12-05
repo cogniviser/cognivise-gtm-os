@@ -28,6 +28,7 @@ Versionierte Markdown-Dateien im Repo. **Owner: Senior PMM.** Änderungen nur pe
 ## 3. Skills (`.claude/skills/`)
 
 Zwei Gruppen:
+- **Diagnose** (`pre-gtm-readiness`) prüft vor dem Aufbau drei Ebenen – Produkt, Zielgruppe, Markt – und bestimmt, welche Builder-Skills zuerst laufen.
 - **Builder-Skills** bauen und erneuern den Wissenskern (Start: `knowledge-core-setup`). Sie schreiben Entwürfe; in `knowledge-core/` erst nach Freigabe.
 - **Betriebs-Skills** nutzen den Wissenskern und liefern Insights, Messaging und Enablement an die Teams.
 - **Story-Skills** leiten aus der freigegebenen Kern-Story (`strategic-narrative`) Pitch, Story-Bank, Kundenstories, Business Cases, Kampagnen, Thought Leadership und ABM-Plays ab.

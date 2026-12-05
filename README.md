@@ -52,13 +52,19 @@ Details: [`docs/architecture.md`](docs/architecture.md)
 | Ordner | Inhalt |
 |---|---|
 | `knowledge-core/` | Der Wissenskern: die einzige freigegebene Quelle für ICP, Positionierung, Wettbewerb, Belege, Roadmap und Analysten |
-| `.claude/skills/` | 27 Skills: 8 zum Aufbau des Wissenskerns, 11 für den Betrieb, 8 für Story und B2B-Plays – jeweils mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
+| `.claude/skills/` | 28 Skills: 1 zur Diagnose, 8 zum Aufbau des Wissenskerns, 11 für den Betrieb, 8 für Story und B2B-Plays – jeweils mit Inputs, Schritten, Qualitätsregeln, Output und Freigabe |
 | `outputs/` | Ergebnisse der Skills (Entwürfe), bis sie freigegeben und in Zielsysteme übertragen sind |
 | `docs/` | Architektur, Betriebsrhythmus, 90-Tage-Aufbau, Governance & DSGVO, Inspirationen |
 | `CLAUDE.md` | Verbindliche Regeln für den AI-Agenten in diesem Repo |
 | `ROADMAP.md` | Aufbau-Backlog (Vorlage für GitHub Issues / Project Board) |
 
 ## Skill-Katalog
+
+### Diagnose vor dem Aufbau
+
+| Skill | Frage | Ergebnis |
+|---|---|---|
+| `pre-gtm-readiness` | Trägt das Fundament? Drei Ebenen mit je einer Käuferfrage: **Produkt** – Was ist es wert? · **Zielgruppe** – Wen interessiert es? · **Markt** – Warum sollte man es glauben? | Ampel je Ebene, die fünf größten Lücken, 90-Tage-Plan. Die Lücken bestimmen, welche Builder-Skills zuerst laufen |
 
 ### Wissenskern aufbauen (Builder-Skills)
 
@@ -115,6 +121,7 @@ Eine Kern-Story im Stil „Challenge the Default“: Der Gegner ist der bequeme 
 git clone <repo-url> && cd cognivise-gtm-os
 claude .
 # dann z. B.:
+# "Mach einen Pre-GTM-Readiness-Check für <firma.de>" (startet pre-gtm-readiness)
 # "Baue den Wissenskern für <firma.de> auf" (startet knowledge-core-setup)
 # "Führe den Skill competitive-radar für die letzten 7 Tage aus"
 # "Entwickle unsere Kern-Story" (startet strategic-narrative)
