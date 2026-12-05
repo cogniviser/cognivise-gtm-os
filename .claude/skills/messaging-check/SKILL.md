@@ -29,7 +29,7 @@ Bei jedem neuen oder überarbeiteten Asset vor Veröffentlichung oder Verteilung
 1. Zielpersona und Zweck des Assets bestimmen.
 2. Jede Kernaussage einer Messaging-Säule zuordnen. Aussagen ohne Säule markieren.
 3. Jeden Claim gegen die Proof Library prüfen: freigegeben, intern, fehlt.
-4. Glossar und Ton prüfen (verbotene Wörter, falsche Begriffe, Ansprache).
+4. Glossar und Ton prüfen (verbotene Wörter, falsche Begriffe, Ansprache) und einen **Zinsser-Durchgang** machen: Sätze über 20 Wörter, Substantivketten, Passiv, Füllwörter, Gedankenstrich-Einschübe markieren und kürzer vorschlagen (`company-voice-profile/references/zinsser.md`).
 5. Passung zur Persona prüfen: Spricht das Asset ihre Ziele und Sorgen an?
 6. Konkrete Änderungsvorschläge formulieren – Originalsatz → Vorschlag → Begründung.
 

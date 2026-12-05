@@ -33,6 +33,7 @@ description: Erstellt 00-company.md - Steckbrief, Geschäftsmodell und GTM-Motio
    - 3–5 Merkmale „Wir sind / Das heißt konkret / Wir sind nicht“, je mit Originalsatz als Beleg
    - Ton je Kontext (Website, Vertrieb extern und intern, Support, Wettbewerbsvergleich, Analysten, LinkedIn)
    - Ein Vorher/Nachher-Beispiel, Wortliste mit Gründen, Sprachregeln (Gendern, Anglizismen, Zahlen)
+   - Schreibregeln nach Zinsser übernehmen und an die Stimme anpassen: [references/zinsser.md](references/zinsser.md)
    - Wenn erfolgreiche Texte das Profil immer wieder auf dieselbe Weise brechen, ist eher das Profil falsch: als offene Frage vorlegen
 6. **Ziele und Entscheidungswege** (Teile 7, 8): nur von der Geschäftsführung, mit Ausgangswert, Owner, Messquelle; wer entscheidet über Positionierung, Preise, Roadmap, Budget, Analysten; Owner je Wissenskern-Datei.
 7. **Lücken und Widersprüche** in Teil 11 sammeln, mit Owner und Termin.
@@ -53,4 +54,4 @@ Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen
 Geschäftsführung und Senior PMM. Danach Übernahme nach `knowledge-core/00-company.md` (Version 1.0).
 
 ---
-Inspiriert von: Lafley und Martins öffentlich beschriebener „Strategic Choice Cascade“ („Playing to Win“); Richard Rumelts „Kernel“ aus Diagnose, Leitlinie und abgestimmten Maßnahmen („Good Strategy Bad Strategy“) und dem Skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` / `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) – Wir sind / Wir sind nicht, Stimme vs. Ton; `product-marketing` und Referenz `brand-voice` (coreyhaines31/marketingskills, MIT) – Profil aus Belegen, Vorher/Nachher; `gtm-context` (LeadMagic/gtm-skills, MIT) – GTM-Motion und Kennzahlen im Kontext. Eigene Formulierung. Nicht mit den genannten Personen verbunden.
+Inspiriert von: William Zinssers „On Writing Well“ (Schreibregeln); Lafley und Martins öffentlich beschriebener „Strategic Choice Cascade“ („Playing to Win“); Richard Rumelts „Kernel“ aus Diagnose, Leitlinie und abgestimmten Maßnahmen („Good Strategy Bad Strategy“) und dem Skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` / `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) – Wir sind / Wir sind nicht, Stimme vs. Ton; `product-marketing` und Referenz `brand-voice` (coreyhaines31/marketingskills, MIT) – Profil aus Belegen, Vorher/Nachher; `gtm-context` (LeadMagic/gtm-skills, MIT) – GTM-Motion und Kennzahlen im Kontext. Eigene Formulierung. Nicht mit den genannten Personen verbunden.

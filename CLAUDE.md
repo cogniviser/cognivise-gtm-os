@@ -23,6 +23,7 @@ Du arbeitest im **Cognivise GTM OS** eines B2B-Softwareanbieters. Ziel: Product 
 
 - Standard: Deutsch, „Sie“ in kundengerichteten Texten, „du“ in internen Vertriebsunterlagen, wenn `00-company.md` das so festlegt.
 - Kurze Sätze, konkrete Zahlen, keine Buzzwords. Begriffe aus dem Glossar in `02-positioning-messaging.md` verwenden.
+- Schreiben nach Zinsser: ein Gedanke pro Satz, Verben statt Substantive, keine Füllwörter, Gedankenstriche sparsam (`.claude/skills/company-voice-profile/references/zinsser.md`).
 
 ## Kopf jedes Outputs
 
