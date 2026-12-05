@@ -6,7 +6,7 @@ Spalten-Vorschlag für das Board: `Backlog` · `In Arbeit` · `Review (Senior PM
 - [ ] Interviewleitfaden und Termine (Führung, Vertrieb, Produkt, CS, Kunden, verlorene Deals)
 - [ ] `00-company.md` befüllen
 - [ ] `01-icp-personas.md` befüllen
-- [ ] Pre-GTM-Readiness-Check durchgeführt (`pre-gtm-readiness`), Ergebnis-Workshop mit Führung
+- [ ] Fundament-Check durchgeführt (`foundation-check`), Ergebnis-Workshop mit Führung
 - [ ] `02-positioning-messaging.md` erarbeiten und freigeben
 - [ ] `04-proof-library.md` mit freigegebenen Belegen
 - [ ] Skill `messaging-check` produktiv

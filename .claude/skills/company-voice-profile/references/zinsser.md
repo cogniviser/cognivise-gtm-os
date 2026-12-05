@@ -21,6 +21,15 @@ Diese Regeln übertragen die Grundsätze aus William Zinssers „On Writing Well
 - **Konkret statt allgemein.** Eine Szene, eine Zahl, ein Beispiel statt einer Kategorie.
 - **Kein Jargon, den der Leser nicht selbst benutzt.** GTM, PMM und Win-Rate ja, Buzzwords nein.
 
+## Natürlich statt konstruiert
+
+Kurz heißt nicht abgehackt. Zinsser verlangt Klarheit, keine Werbesprache.
+- **Vollständige Sätze** als Normalfall. Satzfragmente („Auf Zeit.“) höchstens einmal pro Seite.
+- **Antithesen sparsam.** Das Muster „Nicht X. Sondern Y.“ wirkt einmal stark, in jedem Abschnitt konstruiert und nach KI-Text.
+- **Erklären statt zuspitzen.** Schreiben, wie ein erfahrener Praktiker einem anderen einen Sachverhalt erklärt.
+- **Keine Pauschalurteile** über Alternativen oder Wettbewerber. Das eigene Angebot überzeugt durch seinen Nutzen, nicht durch Abwertung.
+- **Begriffe nicht überdehnen.** „Story“ ist kein Synonym für Positionierung, Kundennutzen oder Marktwissen.
+
 ## Aufbau
 
 - **Der erste Satz entscheidet.** Er muss den Leser in den zweiten ziehen: eine Beobachtung, eine Szene, ein Widerspruch.

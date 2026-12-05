@@ -74,7 +74,7 @@ Details: [`docs/architecture.md`](docs/architecture.md)
 
 | Skill | Frage | Ergebnis |
 |---|---|---|
-| `pre-gtm-readiness` | Trägt das Fundament? Drei Ebenen mit je einer Käuferfrage: **Produkt** – Was ist es wert? · **Zielgruppe** – Wen interessiert es? · **Markt** – Warum sollte man es glauben? | Ampel je Ebene, die fünf größten Lücken, 90-Tage-Plan. Die Lücken bestimmen, welche Builder-Skills zuerst laufen |
+| `foundation-check` | Trägt das Fundament? Drei Käuferfragen und die Aufgabe von Product Marketing dazu: „Was bringt mir das?“ → **Positionierung und Kundennutzen** · „Warum jetzt?“ → **Zielkunden und Kaufanlass** · „Warum dieser Anbieter?“ → **Differenzierung und Belege** | Erkenntnis in 1–2 Sätzen, Ampel je Bereich, die fünf größten Lücken, 90-Tage-Plan. Die Lücken bestimmen, welche Builder-Skills zuerst laufen |
 
 ### Wissenskern aufbauen (Builder-Skills)
 
@@ -131,7 +131,7 @@ Eine Kern-Story im Stil „Challenge the Default“: Der Gegner ist der bequeme 
 git clone <repo-url> && cd cognivise-gtm-os
 claude .
 # dann z. B.:
-# "Mach einen Pre-GTM-Readiness-Check für <firma.de>" (startet pre-gtm-readiness)
+# "Mach einen Fundament-Check für <firma.de>" (startet foundation-check)
 # "Baue den Wissenskern für <firma.de> auf" (startet knowledge-core-setup)
 # "Führe den Skill competitive-radar für die letzten 7 Tage aus"
 # "Entwickle unsere Kern-Story" (startet strategic-narrative)

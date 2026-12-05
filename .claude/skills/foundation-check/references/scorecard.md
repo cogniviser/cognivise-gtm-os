@@ -1,8 +1,8 @@
-# Scorecard Pre-GTM-Readiness
+# Scorecard Fundament-Check
 
-Je Prüffrage: Antwort, Beleg, Bewertung (Ja / teilweise / Nein). Ebene grün = alle Ja und belegt; gelb = mindestens die Hälfte Ja oder teilweise; rot = sonst.
+Je Prüffrage: Antwort, Beleg, Bewertung (Ja = 1, Teilweise = 0,5, Nein = 0, Nicht relevant = zählt nicht). Bereich „Trägt“ ab 85 % der erreichbaren Punkte und belegt; „Lücken“ ab 50 %; sonst „Fehlt“.
 
-## Ebene 1 · Produkt – Was ist es wert?
+## Bereich 1 · Positionierung und Kundennutzen – Käufer: „Was bringt mir das?“
 
 | # | Prüffrage | Woran man es erkennt | Beleg |
 |---|---|---|---|
@@ -12,7 +12,7 @@ Je Prüffrage: Antwort, Beleg, Bewertung (Ja / teilweise / Nein). Ebene grün = 
 | 1.4 | Ist der Wert in Kundenworten und Kundenzahlen formuliert? | Kunden nennen ihn ungefragt | Kundeninterviews |
 | 1.5 | Gibt es eine Kern-Story, aus der Website, Pitch und Briefing abgeleitet sind? | Dieselben drei Säulen in allen Assets | Asset-Prüfung |
 
-## Ebene 2 · Zielgruppe – Wen interessiert es, und warum jetzt?
+## Bereich 2 · Zielkunden und Kaufanlass – Käufer: „Warum sollten wir uns jetzt damit befassen?“
 
 | # | Prüffrage | Woran man es erkennt | Beleg |
 |---|---|---|---|
@@ -22,15 +22,15 @@ Je Prüffrage: Antwort, Beleg, Bewertung (Ja / teilweise / Nein). Ebene grün = 
 | 2.4 | Gibt es ein Anti-ICP, das konsequent aussortiert wird? | Weniger Deals mit hohem Aufwand und frühem Churn | CRM |
 | 2.5 | Ist bekannt, warum Interessenten beim Status quo bleiben? | „Keine Entscheidung“ ist ausgewertet | Win/Loss |
 
-## Ebene 3 · Markt – Warum sollte man es uns glauben?
+## Bereich 3 · Differenzierung und Belege – Käufer: „Warum gerade dieser Anbieter?“
 
 | # | Prüffrage | Woran man es erkennt | Beleg |
 |---|---|---|---|
 | 3.1 | Gibt es aktuelle, freigegebene Belege – Kennzahlen, Zitate, Referenzen – je Säule? | Belegbibliothek mit Status und Ablaufdatum | 04 |
 | 3.2 | Kennt der Vertrieb die Verlustgründe und hat aktuelle Battlecards? | Battlecards jünger als 90 Tage | Enablement-Tool |
-| 3.3 | Kennen die Analysten, die den Markt bewerten, das Unternehmen? | Briefing in den letzten 12 Monaten, Peer-Insights-Profil gepflegt | 06 |
+| 3.3 | Kennen die Analysten, die den Markt bewerten, das Unternehmen? (Nicht relevant, wenn Analysten im Kauf keine Rolle spielen) | Briefing in den letzten 12 Monaten, Peer-Insights-Profil gepflegt | 06 |
 | 3.4 | Sagen Website, Deck und Vertriebsunterlagen dasselbe? | `messaging-check` ohne grobe Widersprüche | Prüfbericht |
 | 3.5 | Gibt es Prozesse, die das sichern – Freigabe, Rhythmus, Owner? | Jemand verantwortet Positionierung und Belege; Review mindestens quartalsweise | Interviews |
 
 ## Kurzfassung für einen Selbsttest (9 Fragen)
-Für Website oder Erstgespräch: je Ebene die Fragen 1.1, 1.3, 1.4 · 2.1, 2.2, 2.3 · 3.1, 3.2, 3.3 als Ja/Nein. Auswertung: ≤ 1 Ja je Ebene = rot, 2 = gelb, 3 = grün.
+Für Website oder Erstgespräch: je Bereich die Fragen 1.1, 1.2, 1.4 · 2.1, 2.2, 2.3 · 3.1, 3.2, 3.3. Antworten Ja / Teilweise / Nein, bei 3.3 zusätzlich „Nicht relevant“. Auswertung wie oben. Ergebnis immer als Erkenntnis in 1–2 Sätzen: Stärke + größte Lücke + was vor der nächsten Investition zu tun ist.
