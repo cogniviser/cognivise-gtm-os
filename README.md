@@ -12,6 +12,16 @@ Senior-PMM-Führung plus ein System aus Wissenskern und Skills, das Vertrieb, Ma
 
 Ihr PMM arbeitet auf Senior-Niveau – mit Senior-Führung und einem System, das bleibt.
 
+## Blaupause und Installationen
+
+Dieses Repo ist die **Blaupause**: Skills, Vorlagen, Governance – ohne Kundendaten. Jedes Unternehmen bekommt eine eigene **Installation** `<firma>-pmm-os`, die Updates aus der Blaupause holt.
+
+| Installation | Zweck |
+|---|---|
+| [`cognivise-pmm-os`](https://github.com/cogniviser/cognivise-pmm-os) | Cognivise selbst – der erste Kunde des Systems |
+
+Anleitung: `docs/instance.md` in jeder Installation. Verbesserungen an Skills entstehen hier, nie in einer Installation.
+
 ## Architektur
 
 ```mermaid
