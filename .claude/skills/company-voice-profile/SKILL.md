@@ -36,6 +36,8 @@ Entwurf von `00-company.md` in `outputs/knowledge-core-setup/JJJJ-MM-TT-00-compa
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Geschäftsführung und Senior PMM. Danach Übernahme nach `knowledge-core/00-company.md` (Version 1.0).
 
 ---

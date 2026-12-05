@@ -1,12 +1,16 @@
 ---
 name: messaging-check
-description: Prüft Texte und Assets (Website, Deck, E-Mail, Kampagne, Whitepaper) gegen Positionierung, Messaging-Architektur, Belege und Glossar. Verwenden, wenn ein Asset geprüft, freigegeben oder auf Konsistenz mit dem Messaging getestet werden soll.
+description: Prüft Texte und Assets (Website, Deck, E-Mail, Post, Kampagne, Whitepaper) gegen GTM-Kompass, Positionierung, Kern-Story, Belege und Glossar und bestimmt die Freigabestufe - als 2-Minuten-Schnellcheck für Teams oder als Vollprüfung. Verwenden, wenn ein Asset geprüft, freigegeben oder auf Konsistenz mit dem Messaging getestet werden soll, oder bei "darf ich das so rausschicken".
 ---
 
 # Messaging-Check
 
 ## Auslöser
 Bei jedem neuen oder überarbeiteten Asset vor Veröffentlichung oder Verteilung an den Vertrieb.
+
+## Zwei Modi
+- **Schnellcheck (Standard für Teams):** nur Schritt 0. Ergebnis in fünf Zeilen. Ist alles Ja und Stufe 0, darf die Person selbst freigeben.
+- **Vollprüfung:** Schritte 0–6, für Stufe 2 und 3 oder wenn der Schnellcheck ein Nein ergibt.
 
 ## Inputs
 - Das zu prüfende Asset (Text, Datei oder URL)
@@ -16,6 +20,12 @@ Bei jedem neuen oder überarbeiteten Asset vor Veröffentlichung oder Verteilung
 - `knowledge-core/00-company.md` (Ton, verbotene Wörter)
 
 ## Schritte
+0. **Kompass und Stufe.**
+   - Passt es zu uns? (00: Ton, Wortliste)
+   - Stützt es die Story? (02: Kern-Story, Säulen – keine neue Behauptung)
+   - Zahlt es auf ein GTM-Ziel ein? (00: welches Ziel)
+   - Sind alle Zahlen und Claims mit freigegebener Proof-ID belegt?
+   - Stufe nach `docs/governance.md` bestimmen, inklusive „eine Stufe höher“-Regeln.
 1. Zielpersona und Zweck des Assets bestimmen.
 2. Jede Kernaussage einer Messaging-Säule zuordnen. Aussagen ohne Säule markieren.
 3. Jeden Claim gegen die Proof Library prüfen: freigegeben, intern, fehlt.
@@ -32,6 +42,8 @@ Bei jedem neuen oder überarbeiteten Asset vor Veröffentlichung oder Verteilung
 
 ```
 Ergebnis: [Freigabe empfohlen / Freigabe nach Änderungen / Überarbeitung nötig]
+Kompass: Zu uns [ja/nein] · Story [ja/nein] · Ziel [ja/nein: welches] · Belege [ja/nein]
+Freigabestufe: [0–3] – Grund
 
 ## Abdeckung der Säulen
 | Säule | Abgedeckt? | Stelle |
@@ -42,4 +54,4 @@ Ergebnis: [Freigabe empfohlen / Freigabe nach Änderungen / Überarbeitung nöti
 ```
 
 ## Freigabe
-Senior PMM entscheidet über die Veröffentlichung.
+Nach der ermittelten Stufe: Stufe 0 gibt die Person selbst frei, Stufe 1 die Team-Leitung, ab Stufe 2 entscheidet der Senior PMM.

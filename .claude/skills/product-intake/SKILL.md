@@ -26,4 +26,6 @@ description: Erstellt 05-product-roadmap.md aus Produktdokumentation, Release-No
 Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-05-product.md` plus Liste offener Fragen an das Produktteam.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Produktverantwortliche (Inhalt) und Senior PMM (Kommunizierbarkeit).

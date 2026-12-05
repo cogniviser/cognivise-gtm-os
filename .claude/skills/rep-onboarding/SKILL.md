@@ -34,4 +34,6 @@ Pro neuer Person in Vertrieb oder Customer Success; erneut nach jedem Messaging-
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 1**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Vertriebsleitung und PMM.

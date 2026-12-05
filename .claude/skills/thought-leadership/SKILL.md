@@ -38,6 +38,8 @@ Thought Leadership heißt: eine begründete Meinung zu einem Problem der Zielgru
 `outputs/thought-leadership/JJJJ-MM-TT-<person>.md`: Point of View, Säulen, Redaktionsplan, Entwürfe mit Hook-Varianten, Messplan.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 0, wenn der Post den Kompass besteht und nur freigegebene Belege nutzt – dann gibt die Person selbst frei; sonst Stufe 2. Point of View und Säulen: Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Die Person selbst und Senior PMM.
 
 ---

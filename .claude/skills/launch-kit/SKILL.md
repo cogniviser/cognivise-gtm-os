@@ -38,4 +38,6 @@ Pro Release, spätestens 3 Wochen vor dem Termin (Tier 1) bzw. 1 Woche (Tier 2/3
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM und Produktverantwortliche.

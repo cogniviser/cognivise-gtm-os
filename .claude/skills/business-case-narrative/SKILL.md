@@ -37,6 +37,8 @@ Viele B2B-Deals sterben nicht am Wettbewerber, sondern am Status quo: Der Champi
 `outputs/business-case-narrative/JJJJ-MM-TT-<account>.md`: Einseiter, Rechenblatt-Struktur mit Annahmen, Q&A für den Champion. Intern; Weitergabe an den Kunden erst nach Freigabe.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 1 (mit Zahlen aus 04 außerhalb der Freigabe: Stufe 2)**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Account Owner und Senior PMM; Preisangaben durch die Vertriebsleitung.
 
 ---

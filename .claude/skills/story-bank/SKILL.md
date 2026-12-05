@@ -47,6 +47,8 @@ Reps erzählen ohnehin Geschichten – die Frage ist, ob sie Deals voranbringen.
 `outputs/story-bank/JJJJ-MM-TT-story-bank.md`: Matrix, Stories im Stichwortformat, Lückenliste, Änderungsvorschläge für 04.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2 für die Story-Bank; einzelne Stories erzählen ist Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM; Stories mit Kundennamen zusätzlich mit Kundenfreigabe laut 04.
 
 ---

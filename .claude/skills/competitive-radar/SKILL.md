@@ -43,4 +43,6 @@ Wöchentlich (vor dem GTM-Radar-Termin) oder auf Anfrage für einen bestimmten W
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM vor dem Radar-Termin. Battlecard-Updates werden mit `battlecard-update` umgesetzt.

@@ -40,6 +40,8 @@ Voraussetzung: freigegebene Kern-Story (`strategic-narrative`).
 `outputs/market-moment-campaign/JJJJ-MM-TT-<moment>.md`: Momentbewertung, Kampagnenidee in einem Satz, Botschaft je Persona, Asset-Liste, Kanal- und Zeitplan, Vertriebspaket, Messplan. Vor Veröffentlichung durch `messaging-check`.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2 (Regulierung oder Analysten: Stufe 3)**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Marketingleitung und Senior PMM; bei Regulierungsthemen zusätzlich fachliche Prüfung.
 
 ---

@@ -32,6 +32,8 @@ description: Erstellt oder erneuert ein Wettbewerberprofil in knowledge-core/03-
 Entwurf in `outputs/competitor-profile/JJJJ-MM-TT-<slug>.md` nach der Vorlage, plus Abschnitt „Rohdaten“ mit Verweis auf den Ordner.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM. Danach Übernahme nach `knowledge-core/03-competitors/<slug>.md`; Battlecard über `battlecard-update`.
 
 ---

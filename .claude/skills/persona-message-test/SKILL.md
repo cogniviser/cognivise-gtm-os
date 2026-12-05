@@ -33,4 +33,6 @@ Vor Kampagnen, Launches oder Website-Änderungen, wenn mehrere Varianten zur Aus
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 PMM entscheidet, welche Varianten in den echten Test gehen.

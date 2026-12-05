@@ -24,6 +24,21 @@ Version: 0.1 · Owner: [Senior PMM] · Status: [Entwurf / Freigegeben]
 | 2 · [Name] | [ ] | [ ] | [ ] |
 | 3 · [Name] | [ ] | [ ] | [ ] |
 
+## Kern-Story (aus `strategic-narrative`)
+| Baustein | Inhalt |
+|---|---|
+| Der Default | [ ] |
+| Der Wandel (mit Quelle) | [ ] |
+| Gelobtes Land | [ ] |
+| Haltung | [ ] |
+| Die kleine Wahl | [ ] |
+
+**Ein Satz:** [ ] · **2-Minuten-Fassung:** [Link auf freigegebenen Output]
+
+## GTM-Kompass
+Drei Fragen für jede Entscheidung über Inhalte und Kampagnen (Details: `docs/governance.md`):
+1. Passt es zu uns? 2. Stützt es die Story? 3. Zahlt es auf ein GTM-Ziel ein?
+
 ## Erlaubte Claims
 Nur Claims mit freigegebenem Beleg in `04-proof-library.md`.
 

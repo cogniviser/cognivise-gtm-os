@@ -22,6 +22,9 @@ Voraussetzung: Entwurf oder Version von `02-positioning-messaging.md`. Ohne Posi
 - Optional: Gründungsgeschichte, Marktdaten mit Quelle
 
 ## Schritte
+0. **Bestand und Erfolg klären.**
+   - Narrativ-Inventar aus `knowledge-core-setup` lesen; fehlt es, kurz nachholen (je Team 3 wörtliche Beispiele). Die Kern-Story muss die größten Abweichungen auflösen.
+   - Erfolg in drei Sätzen festlegen: Welches Geschäftsergebnis? Was muss sich intern im Verhalten ändern? Was soll sich beim Kunden ändern?
 1. **Den Default benennen.** Was ist der bequeme Standard, den die meisten Kunden heute akzeptieren? (Excel, Eigenbau, das ERP-Modul, „der große Anbieter, weil man den halt nimmt“, nichts tun). Mit Beleg: Win/Loss, Calls, Reviews.
 2. **Den Wandel belegen.** Welche Veränderung im Markt macht den Default gerade jetzt riskant? (Regulierung, Fachkräftemangel, AI, Kostendruck, Käuferverhalten). Jeder Wandel braucht eine Quelle mit Abrufdatum.
 3. **Gewinner und Verlierer.** Wer passt sich an und gewinnt, wer bleibt beim Default und verliert – an Beispielen aus der Kundenbasis, nicht als Drohung.
@@ -32,6 +35,12 @@ Voraussetzung: Entwurf oder Version von `02-positioning-messaging.md`. Ohne Posi
 8. **Die Haltung.** Woran glaubt das Unternehmen, und wofür steht es ein? Nur aus `00-company.md` oder von der Geschäftsführung bestätigt.
 9. **Den Aufruf formulieren.** Welche kleine, konkrete Wahl soll der Käufer als Nächstes treffen?
 10. **In Längen ableiten:** 1 Satz, 30 Sekunden, 2 Minuten, 10-Folien-Gerüst. Gerüst siehe Referenz.
+11. **Auf drei Flughöhen übersetzen.**
+    - Hoch (Richtung): Kern-Story, Haltung, gelobtes Land – für Führung, Analysten, Investoren
+    - Mittel (Muster): Säulen, Wertthemen, Kriterien – für Pitch, Website, Kampagnen
+    - Nah (Alltag): Szenen, Kundensätze, Einwände – für Calls, Posts, E-Mails
+    Jede Ebene muss sich auf die darüber zurückführen lassen.
+12. **Kompass ableiten.** Die Kern-Story liefert die Antwort auf „Stützt es die Story?“. Drei Beispiele notieren: ein Asset, das die Story stützt, eines, das sie verwässert, eines, das ihr widerspricht.
 
 ## Qualitätsregeln
 - **Der Kunde ist der Held, nicht das Produkt.** Das Unternehmen ist der Begleiter mit Werkzeug.
@@ -49,13 +58,17 @@ Voraussetzung: Entwurf oder Version von `02-positioning-messaging.md`. Ohne Posi
 
 ## Output
 `outputs/strategic-narrative/JJJJ-MM-TT-kern-story.md` mit Kopf nach `CLAUDE.md`:
+- Erfolgsdefinition und aufgelöste Abweichungen aus dem Narrativ-Inventar
 - Story-Canvas (Default, Wandel, Gewinner/Verlierer, Analogie, gelobtes Land, Fähigkeiten, Belege, Haltung, Aufruf)
 - Fassungen: 1 Satz, 30 Sekunden, 2 Minuten, 10-Folien-Gerüst
+- Drei Flughöhen und Kompass-Beispiele
 - Testergebnisse, offene Punkte
 - Abschnitt „Änderungsvorschläge für den Wissenskern“: Story als neuer Abschnitt in `02-positioning-messaging.md`
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Geschäftsführung und Senior PMM. Danach leiten `sales-narrative`, `story-bank`, `market-moment-campaign` und `thought-leadership` aus der freigegebenen Fassung ab.
 
 ---
-Inspiriert von der öffentlich dokumentierten Challenger-Kampagnenarbeit von Robin Karakash (u. a. Firefox „Challenge the Default“, Interview onlinemarketing.de vom 24.07.2024, GTM10 Awards 2025) sowie von Andy Raskins öffentlich beschriebenem „Strategic Narrative“. Eigene Formulierung, für B2B-Software übertragen. Nicht mit den genannten Personen verbunden.
+Inspiriert von der öffentlich dokumentierten Challenger-Kampagnenarbeit von Robin Karakash (u. a. Firefox „Challenge the Default“, Interview onlinemarketing.de vom 24.07.2024, GTM10 Awards 2025) sowie der Methode „Own Your Narrative“ (Schritte Locate und Own, Flughöhen-Modell; curiousaltitudes.org/methode, abgerufen 05.12.2026) und Andy Raskins öffentlich beschriebenem „Strategic Narrative“. Eigene Formulierung, für B2B-Software übertragen. Nicht mit den genannten Personen verbunden.

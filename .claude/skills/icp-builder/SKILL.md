@@ -37,6 +37,8 @@ Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-01-icp.md`:
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM mit Vertriebsleitung.
 
 ---

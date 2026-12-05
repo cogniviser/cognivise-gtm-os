@@ -25,4 +25,6 @@ Ausschließlich `knowledge-core/` und freigegebene Outputs (Status „Freigegebe
 Direkte Antwort im Kanal; offene Fragen gesammelt in `outputs/sales-qa/JJJJ-MM-luecken.md` für den nächsten Messaging-Refresh.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Antworten basieren nur auf freigegebenem Wissen; Lückenliste prüft PMM monatlich.

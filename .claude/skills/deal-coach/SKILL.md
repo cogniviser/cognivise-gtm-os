@@ -39,4 +39,6 @@ Auf Anfrage eines Vertriebsmitarbeitenden vor einem wichtigen Termin oder nach e
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Keine formale Freigabe (intern, deal-spezifisch); Vertriebsleitung kann stichprobenartig prüfen.

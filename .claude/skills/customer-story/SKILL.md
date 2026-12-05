@@ -44,6 +44,8 @@ Eine gute Kundenstory erzählt, wie ein Unternehmen den bequemen Standard hinter
 `outputs/customer-story/JJJJ-MM-TT-<kunde-oder-branche>.md` mit allen Fassungen, Interviewnotizen (intern), Freigabestatus und „Änderungsvorschläge für den Wissenskern“ (neuer oder aktualisierter Beleg in 04).
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Kunde (schriftlich), CS-Verantwortliche, Senior PMM.
 
 ---

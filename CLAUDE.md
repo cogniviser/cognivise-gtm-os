@@ -15,6 +15,7 @@ Du arbeitest im **Cognivise GTM OS** eines B2B-Softwareanbieters. Ziel: Product 
 - **Änderungen am Wissenskern schlägst du nur vor.** Schreibe sie als Abschnitt „Änderungsvorschläge für den Wissenskern“ in den Output. Der Senior PMM übernimmt sie.
   - Ausnahme Aufbau: Die Builder-Skills (`knowledge-core-setup`, `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`) erstellen Entwürfe in `outputs/knowledge-core-setup/`. In `knowledge-core/` schreibst du erst, wenn der Senior PMM den Entwurf ausdrücklich freigibt – dann mit erhöhter Versionsnummer und Eintrag in der Änderungshistorie, möglichst als Pull Request.
 - **Outputs landen als Entwurf in `outputs/<skill>/JJJJ-MM-TT-<thema>.md`** mit Status `Entwurf` im Kopf, bis sie freigegeben sind.
+- **Vor jedem Output den GTM-Kompass prüfen** (passt zu uns, stützt die Story, zahlt auf ein GTM-Ziel ein, Belege freigegeben) und die **Freigabestufe 0–3** nach `docs/governance.md` bestimmen. Im Zweifel eine Stufe höher.
 - **Wettbewerber fair darstellen.** Keine abwertenden oder unbelegten Aussagen; Stärken der Wettbewerber ehrlich benennen.
 - **Analysten**: Nie eine Platzierung versprechen oder Einfluss andeuten.
 
@@ -28,5 +29,6 @@ Du arbeitest im **Cognivise GTM OS** eines B2B-Softwareanbieters. Ziel: Product 
 ```
 Skill: <name> · Datum: <JJJJ-MM-TT> · Status: Entwurf
 Quellen: <Liste>
-Freigabe: <offen | Name, Datum>
+Kompass: <ja | nein bei Frage …>
+Freigabe: Stufe <0–3> · <offen | Name, Datum>
 ```

@@ -42,4 +42,6 @@ Storyline · Belege · Referenzen · Peer Insights · Briefings
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2 (Briefing-Unterlagen: Stufe 3)**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM; Briefing-Unterlagen zusätzlich durch Geschäftsführung.

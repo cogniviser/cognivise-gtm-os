@@ -36,6 +36,8 @@ Ein ABM-Play erzählt einem Buying Center dieselbe Story aus mehreren Richtungen
 `outputs/abm-play/JJJJ-MM-TT-<tier-oder-account>.md`: Account-Liste mit Scoring und Signalen, Buying-Center-Karte, Story-Matrix, Sequenz, Übergaben, Messplan.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2 für das Play-Design; einzelne Nachrichten innerhalb des freigegebenen Plays sind Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Vertriebsleitung, Marketingleitung, Senior PMM. Datenschutz bei neuen Datenquellen.
 
 ---

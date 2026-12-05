@@ -41,6 +41,8 @@ Ablauf und Vorbereitung: [references/workshop.md](references/workshop.md)
 Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-02-positioning.md` nach der Vorlage `02-positioning-messaging.md`, plus Testergebnisse und offene Entscheidungen.
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Geschäftsführung, Vertriebsleitung, Produkt und Senior PMM. Danach Version 1.0 in `knowledge-core/`.
 
 ---

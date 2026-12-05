@@ -38,4 +38,6 @@ Monatlich oder vor Messaging-Refresh, Launch oder Roadmap-Planung.
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM; Produkt erhält die Themen „Probleme“ und „Wünsche“.

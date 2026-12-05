@@ -46,6 +46,8 @@ Voraussetzung: freigegebene Kern-Story aus `strategic-narrative` oder zumindest 
 - Übungsaufgaben für `rep-onboarding`
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM und Vertriebsleitung. Test: zwei Reps pitchen live, ein Manager bewertet nach Checkliste.
 
 ---

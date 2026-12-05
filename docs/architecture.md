@@ -54,7 +54,7 @@ Jeder Skill folgt demselben Aufbau:
 
 ## 5. Governance
 
-Der Senior PMM priorisiert, gibt frei und hält den Rhythmus. Details: [`operating-rhythm.md`](operating-rhythm.md), [`governance.md`](governance.md).
+Der Senior PMM priorisiert, hält den Rhythmus und gibt Neues frei (Stufe 2–3). Varianten freigegebener Inhalte geben Teams nach dem GTM-Kompass selbst frei (Stufe 0–1), damit PMM nicht zum Engpass wird. Details: [`operating-rhythm.md`](operating-rhythm.md), [`governance.md`](governance.md).
 
 ## Rückkopplung
 

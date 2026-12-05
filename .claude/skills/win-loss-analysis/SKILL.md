@@ -47,4 +47,6 @@ Zeitraum · Deals gewonnen/verloren/No Decision · Win-Rate gesamt und je Hauptw
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM; Ergebnisse werden im monatlichen Win/Loss-Review mit Vertrieb und Produkt entschieden.

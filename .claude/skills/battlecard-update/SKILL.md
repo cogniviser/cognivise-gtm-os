@@ -43,4 +43,6 @@ Nach einem Radar-Signal mit hoher Relevanz, nach dem monatlichen Win/Loss-Review
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM, danach Verteilung über das Enablement-Tool oder CRM.

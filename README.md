@@ -133,7 +133,7 @@ Die Skills unter `.claude/skills/` werden automatisch erkannt.
 
 1. **Ein Wissenskern, keine Parallelwahrheiten.** Skills lesen aus `knowledge-core/` und schreiben nur Änderungsvorschläge zurück.
 2. **Jede Aussage hat eine Quelle.** Deal, Call, Review, Webseite – sonst gehört sie nicht in einen Output.
-3. **Mensch gibt frei.** Kein Output geht ungeprüft an Vertrieb oder Kunden. Freigabe: Senior PMM.
+3. **Mensch gibt frei – auf der richtigen Stufe.** Jeder Output besteht den GTM-Kompass (passt zu uns, stützt die Story, zahlt auf ein Ziel ein). Teams geben Varianten freigegebener Inhalte selbst frei (Stufe 0); Neues und Riskantes geht an Team-Leitung, Senior PMM oder Führung (Stufe 1–3). Details: [`docs/governance.md`](docs/governance.md).
 4. **Kompetenz statt Abhängigkeit.** Das interne Team betreibt das System nach der Übergabe selbst.
 5. **DSGVO by design.** Siehe [`docs/governance.md`](docs/governance.md).
 

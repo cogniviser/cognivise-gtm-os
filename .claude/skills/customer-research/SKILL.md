@@ -57,6 +57,8 @@ Reihenfolge: erst 1 und 2, dann 3 – so weiß man, was und in wessen Worten man
 ```
 
 ## Freigabe
+Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+
 Senior PMM.
 
 ---
