@@ -1,54 +1,61 @@
 ---
 name: sales-narrative
-description: Leitet aus der freigegebenen Kern-Story einen Sales Pitch und ein Sales Deck für B2B-Software ab - Einstieg über den Markt-Insight, Wertthemen mit Belegen, Einwände, Varianten je Persona und Gesprächsleitfaden für Discovery und Demo. Verwenden bei Sales Pitch, Sales Deck, Pitch-Story, Erstgespräch, Demo-Story oder Talk Track.
+description: Derives a sales pitch and sales deck for B2B software from the approved core story - opening with a market insight, value themes with proof, objections, variants per persona, and a talk track for discovery and demo. Use for a sales pitch, sales deck, pitch story, first call, demo story or talk track.
 ---
 
-# Sales Narrative
+# Sales narrative
 
-Marketing erzählt, um Aufmerksamkeit zu gewinnen. Vertrieb erzählt, um eine Entscheidung im Buying Center zu ermöglichen. Dieser Skill macht aus der Kern-Story einen Pitch, den Reps im Gespräch führen können – mit Pausen für Fragen und Belegen für Skeptiker.
+Marketing tells stories to win attention. Sales tells stories to make a decision possible inside the buying group. This skill turns the core story into a pitch reps can run in a conversation, with pauses for questions and proof for skeptics.
 
-Voraussetzung: freigegebene Kern-Story aus `strategic-narrative` oder zumindest `02-positioning-messaging.md`.
+Prerequisite: an approved core story from `strategic-narrative`, or at least `02-positioning-messaging.md`.
 
-## Auslöser
-- Neues Sales Deck, neuer Pitch nach Repositionierung
-- Reps pitchen Features statt Wert, Discovery bleibt oberflächlich
-- Neues Segment, neue Persona, neuer Markt (z. B. DACH-Mittelstand vs. Konzern)
+Read `knowledge-core/governance.md` first.
+
+## Triggers
+
+- A new sales deck, or a new pitch after repositioning
+- Reps pitch features instead of value; discovery stays shallow
+- A new segment, persona or market (e.g. mid-market vs. enterprise)
 
 ## Inputs
-- Kern-Story (`outputs/strategic-narrative/` freigegeben oder Abschnitt in 02)
-- `01-icp-personas.md` (Buying Center, Auslöser, Einwände)
-- `03-competitors/` und aktuelle Battlecards
+
+- The core story (approved in `outputs/strategic-narrative/` or the section in 02)
+- `01-icp-personas.md` (buying group, triggers, objections)
+- `03-competitors/` and current battlecards
 - `04-proof-library.md`
-- Optional: 3–5 aufgezeichnete Erstgespräche (beste und schwächste)
+- Optional: 3–5 recorded first calls (the best and the weakest)
 
-## Schritte
-1. **Insight als Einstieg.** Ein Satz über den Markt, den der Käufer bestätigen oder bestreiten kann – keine Vorstellung des Anbieters. Mit Quelle.
-2. **Den Default spiegeln.** Wie lösen vergleichbare Unternehmen das heute? Als Frage formulieren, damit der Käufer selbst erzählt.
-3. **Kriterien setzen.** Woran sollte man eine gute Lösung messen? Kriterien so wählen, dass sie den Wert aus 02 abbilden – fair, nachvollziehbar, ohne Wettbewerber zu nennen.
-4. **Wertthemen.** Höchstens drei, je mit: Problem in Kundensprache, Fähigkeit, Beleg (Proof-ID), Demo-Moment.
-5. **Einwände vorwegnehmen.** Die drei häufigsten aus Win/Loss und 01, je mit Antwort und Beleg.
-6. **Varianten je Persona.** Pro Rolle im Buying Center: welches Wertthema zuerst, welche Zahl, welches Wort. Ein Pitch, keine fünf Pitches.
-7. **Discovery-Fragen.** Pro Baustein 2–3 offene Fragen, die den Käufer seine eigene Geschichte erzählen lassen.
-8. **Demo-Story.** Die Demo folgt den Wertthemen, nicht dem Menü. Pro Thema ein „Aha“-Moment in höchstens 3 Minuten.
-9. **Abschluss.** Die kleine Wahl aus der Kern-Story als konkreter nächster Schritt mit Datum.
+## Steps
 
-## Qualitätsregeln
-- Jede Zahl mit Proof-ID. Keine ungedeckten Prozentversprechen.
-- Wettbewerber nicht nennen, außer der Käufer fragt – dann fair nach Battlecard.
-- Folien scannbar: eine Aussage pro Folie, Kundensprache, keine Buzzwords.
-- „du“ im internen Leitfaden, „Sie“ in kundengerichteten Folien, wenn `00-company.md` das so festlegt.
+1. **Open with an insight.** One sentence about the market that the buyer can confirm or dispute. Not an introduction of the vendor. With a source.
+2. **Mirror the default.** How do comparable companies solve this today? Phrase it as a question so the buyer tells their own story.
+3. **Set the criteria.** How should a good solution be judged? Choose criteria that reflect the value in 02: fair, understandable, without naming competitors.
+4. **Value themes.** At most three, each with the problem in customer language, the capability, proof (proof ID) and a demo moment.
+5. **Pre-empt objections.** The three most common from win/loss and 01, each with answer and proof.
+6. **Variants per persona.** For each role in the buying group: which value theme first, which number, which word. One pitch, not five.
+7. **Discovery questions.** 2–3 open questions per element that let the buyer tell their own story.
+8. **Demo story.** The demo follows the value themes, not the menu. One "aha" moment per theme, three minutes at most.
+9. **Close.** The small choice from the core story as a concrete next step with a date.
+
+## Quality rules
+
+- Every number has a proof ID. No uncovered percentage promises.
+- Don't name competitors unless the buyer asks; then answer fairly per the battlecard.
+- Scannable slides: one statement per slide, customer language, no buzzwords.
+- Form of address per `00-company.md` (internal guide vs. customer-facing slides).
 
 ## Output
-`outputs/sales-narrative/JJJJ-MM-TT-<segment>.md`:
-- Pitch-Fluss (Insight → Default → Kriterien → Wertthemen → Belege → Einwände → nächster Schritt)
-- Folien-Gerüst mit Sprecher-Notizen
-- Persona-Matrix, Discovery-Fragen, Demo-Story
-- Übungsaufgaben für `rep-onboarding`
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+`outputs/sales-narrative/YYYY-MM-DD-<segment>.md`:
 
-Senior PMM und Vertriebsleitung. Test: zwei Reps pitchen live, ein Manager bewertet nach Checkliste.
+- pitch flow (insight → default → criteria → value themes → proof → objections → next step)
+- slide outline with speaker notes
+- persona matrix, discovery questions, demo story
+- practice tasks for `rep-onboarding`
+
+## Approval
+
+**Level 2:** PMM lead and head of sales. Run the Compass first (quick check with `messaging-check`). Test: two reps pitch live, a manager scores them against a checklist.
 
 ---
-Inspiriert von April Dunfords öffentlich beschriebenem Ansatz zum Sales Pitch („Sales Pitch“, Newsletter „Sales-First Storytelling“) und dem Skill `sales-enablement` (coreyhaines31/marketingskills, MIT). Eigene Formulierung. Nicht mit den genannten Personen verbunden.
+Inspired by April Dunford's publicly described approach to the sales pitch ("Sales Pitch"; her writing on sales-first storytelling) and the skill `sales-enablement` (coreyhaines31/marketingskills, MIT). Our own wording. Not affiliated with the people named.

@@ -1,47 +1,54 @@
 ---
 name: analyst-radar
-description: Analysten-Radar und Briefing-Vorbereitung für Gartner, Forrester, IDC, ISG oder BARC. Verwenden bei Fragen zu Magic Quadrant, Wave, Market Guide, Analystenbriefing, Gartner-Kalender oder Analyst Relations.
+description: Analyst radar and briefing preparation for Gartner, Forrester, IDC, ISG or BARC - report calendar, readiness, competitor placements and a briefing storyline. Use for Magic Quadrant, Wave, Market Guide, analyst briefings, the Gartner calendar or analyst relations.
 ---
 
-# Analysten-Radar
+# Analyst radar
 
-## Auslöser
-Monatlich; zusätzlich 9, 6 und 3 Monate vor einem relevanten Report-Termin; auf Anfrage vor einem Briefing.
+Read `knowledge-core/governance.md` first.
 
-## Modus Erstaufbau (für `knowledge-core-setup`)
-Wenn `06-analyst-landscape.md` noch leer ist: relevante Reports über Marktkategorie und Wettbewerber finden (Pressemitteilungen „named in …“, Gartner-Kalender, Forrester-Wave-Liste), Analysten-Autoren je Report erfassen, eigene Peer-Insights-Präsenz prüfen und Referenzkunden aus `04-proof-library.md` vorschlagen. Ergebnis als Entwurf von `06` in `outputs/knowledge-core-setup/`.
+## Trigger
+
+Monthly; also 9, 6 and 3 months before a relevant report date; on request before a briefing.
+
+## Setup mode (for `knowledge-core-setup`)
+
+If `06-analyst-landscape.md` is still empty: find relevant reports through the market category and competitors (press releases "named in …", the Gartner calendar, the list of Forrester Waves), record the analyst authors per report, check our own Peer Insights presence and suggest reference customers from `04-proof-library.md`. Result: a draft of 06 in `outputs/knowledge-core-setup/`.
 
 ## Inputs
+
 - `knowledge-core/06-analyst-landscape.md`
-- Öffentlicher Gartner-Kalender für Magic Quadrants und Critical Capabilities (gartner.com/en/research/magic-quadrant)
-- Öffentliche Report-Ankündigungen und Pressemitteilungen von Wettbewerbern zu Platzierungen
-- `02-positioning-messaging.md`, `04-proof-library.md`, `06` Referenzkunden
+- The public Gartner calendar for Magic Quadrants and Critical Capabilities (gartner.com/en/research/magic-quadrant)
+- Public report announcements and competitors' press releases about placements
+- `02-positioning-messaging.md`, `04-proof-library.md`, reference customers in 06
 
-## Schritte
-1. Termine prüfen: Welche relevanten Reports stehen in den nächsten 12 Monaten an? Änderungen gegenüber dem Vormonat?
-2. Wettbewerber-Platzierungen und deren Kommunikation sammeln (mit Quelle).
-3. Bereitschaft bewerten: Storyline in Marktsprache, Belege, Referenzkunden, Peer-Insights-Bewertungen, letzte Briefings.
-4. Bei Briefing-Anfrage: Storyline für 45 Minuten nach der Struktur Markt-Einordnung → Marktsicht → Käufer → Differenzierung mit Beleg → Vision → Traktion; Zeit für Rückfragen einplanen.
+## Steps
 
-## Qualitätsregeln
-- Niemals Einfluss auf Bewertungen versprechen oder andeuten.
-- Termine immer mit Quelle und Abrufdatum; Kalender ändern sich.
-- Briefings sind einseitig: keine Fragen nach Feedback an die Analysten einplanen.
+1. Check dates: which relevant reports are due in the next 12 months? Any changes since last month?
+2. Collect competitor placements and how they communicate them (with sources).
+3. Rate readiness: storyline in the market's language, proof, reference customers, Peer Insights reviews, recent briefings.
+4. For a briefing request: a 45-minute storyline structured as market context → our view of the market → buyers → differentiation with proof → vision → traction. Leave time for questions.
+
+## Quality rules
+
+- Never promise or imply influence on evaluations.
+- Dates always with source and date accessed; calendars change.
+- A briefing is one-way: the vendor informs. Questions and feedback belong in an inquiry.
 
 ## Output
-`outputs/analyst-radar/JJJJ-MM-analysten.md`
+
+`outputs/analyst-radar/YYYY-MM-analysts.md`
 
 ```
-## Termine (nächste 12 Monate)
-| Report | Termin | Quelle/Abruf | Status | Nächster Schritt |
-## Bereitschaft (Ampel)
-Storyline · Belege · Referenzen · Peer Insights · Briefings
-## Wettbewerber-Platzierungen
-## Empfehlungen für die nächsten 30 Tage
-## Änderungsvorschläge für 06-analyst-landscape.md
+## Dates (next 12 months)
+| Report | Date | Source / accessed | Status | Next step |
+## Readiness (rating)
+storyline · proof · references · Peer Insights · briefings
+## Competitor placements
+## Recommendations for the next 30 days
+## Proposed changes to 06-analyst-landscape.md
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2 (Briefing-Unterlagen: Stufe 3)**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM; Briefing-Unterlagen zusätzlich durch Geschäftsführung.
+**Level 2; briefing materials level 3.** Run the Compass first (quick check with `messaging-check`). PMM lead; briefing materials also by leadership.

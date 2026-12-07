@@ -1,48 +1,54 @@
 ---
 name: market-moment-campaign
-description: Plant eine B2B-Kampagne entlang eines externen Marktmoments - Regulierung (z. B. NIS2, EU AI Act, DORA), Analystenreport, Messe, Branchenereignis - im Challenge-the-Default-Stil mit Botschaft, Kanälen, Creator/Partnern und Messung. Verwenden bei Kampagnenplanung, Newsjacking, Moment-Marketing, Kampagnenidee, Aufhänger finden oder Kampagnenkalender.
+description: Plans a B2B campaign around an external market moment - regulation (e.g. NIS2, EU AI Act, DORA), an analyst report, a trade show or an industry event - in a "challenge the default" style, with message, channels, creators and partners, and measurement. Use for campaign planning, newsjacking, moment marketing, finding a campaign hook or building a campaign calendar.
 ---
 
-# Marktmoment-Kampagne
+# Market moment campaign
 
-Käufer hinterfragen ihren Default nicht jeden Tag. Sie tun es, wenn ein äußeres Ereignis sie dazu bringt: eine neue Pflicht, ein Report, ein Wettbewerber, der sich bewegt. Diese Kampagnen setzen genau dort an und machen die Wahl sichtbar.
+Buyers don't question their default every day. They do it when an outside event pushes them: a new obligation, a report, a competitor that moves. These campaigns start exactly there and make the choice visible.
 
-Voraussetzung: freigegebene Kern-Story (`strategic-narrative`).
+Prerequisite: an approved core story (`strategic-narrative`).
 
-## Auslöser
-- Quartalsplanung: Kampagnenkalender erstellen
-- Ein Marktmoment steht bevor oder ist gerade eingetreten
-- `competitive-radar` oder `analyst-radar` meldet ein relevantes Ereignis
+Read `knowledge-core/governance.md` first.
+
+## Triggers
+
+- Quarterly planning: building the campaign calendar
+- A market moment is coming up or has just happened
+- `competitive-radar` or `analyst-radar` reports a relevant event
 
 ## Inputs
-- Kern-Story, `01-icp-personas.md`, `02-positioning-messaging.md`, `04-proof-library.md`
-- Momentkalender: Regulierungsfristen, Analystenkalender aus `06-analyst-landscape.md`, Messen, Budgetzyklen der Zielkunden
-- Quellen zum Moment mit Abrufdatum
 
-## Schritte
-1. **Momente sammeln.** Für die nächsten 2 Quartale: Datum, Ereignis, Quelle, betroffene Personas.
-2. **Bewerten.** Pro Moment: Relevanz für ICP (1–5), Glaubwürdigkeit des Anbieters (1–5, mit Beleg), Lautstärke im Markt (wie viele andere nutzen ihn), Vorlaufzeit. Ein bis zwei Momente wählen.
-3. **Die Wahl formulieren.** Welchen Default stellt der Moment in Frage? Welche Wahl hat der Käufer jetzt? Ein Satz, abgeleitet aus der Kern-Story.
-4. **Relatable machen.** Alltagsanalogie oder konkrete Szene aus dem Arbeitsalltag der Persona.
-5. **Angebot zur kleinen Wahl.** Check, Leitfaden, Webinar, Benchmark – etwas Nützliches auch ohne Kauf.
-6. **Kanäle und Stimmen.** Eigene Kanäle plus Stimmen, denen die Zielgruppe ohnehin folgt: Kunden, Partner, Fachcreator, Verbände. Ansprache für Creator mit klarer Kennzeichnung als Werbung.
-7. **Ablauf.** Vorlauf (Aufmerksamkeit), Moment (Aktivierung), Nachlauf (Vertrieb). Abgestimmt mit Vertrieb: Sequenzen, Talk Track aus `sales-narrative`.
-8. **Messung.** Vorher festlegen: Reichweite in ICP-Accounts, Antworten, Gespräche, Pipeline – plus eine qualitative Frage an den Vertrieb.
+- The core story, `01-icp-personas.md`, `02-positioning-messaging.md`, `04-proof-library.md`
+- A moment calendar: regulatory deadlines, the analyst calendar from `06-analyst-landscape.md`, trade shows, the target customers' budget cycles
+- Sources for the moment, with the date accessed
 
-## Qualitätsregeln
-- Momente nur mit Quelle. Fristen und Pflichten gegen die Primärquelle prüfen.
-- Keine Angstmache und keine Rechtsberatung. Bei Regulierung: Hinweis auf Fachberatung.
-- Analysten: nie eine Platzierung andeuten oder Einfluss behaupten.
-- Werbung als Werbung kennzeichnen, auch bei Creator- und Partnerinhalten.
-- Wettbewerber nicht angreifen. Der Gegner ist der Default.
+## Steps
+
+1. **Collect moments.** For the next two quarters: date, event, source, affected personas.
+2. **Rate them.** Per moment: relevance to the ICP (1–5), the vendor's credibility (1–5, with evidence), noise in the market (how many others use it), lead time. Choose one or two.
+3. **Phrase the choice.** Which default does the moment call into question? Which choice does the buyer have now? One sentence, derived from the core story.
+4. **Make it relatable.** An everyday analogy or a concrete scene from the persona's working day.
+5. **An offer for the small choice.** A check, a guide, a webinar, a benchmark: something useful even without a purchase.
+6. **Channels and voices.** Own channels plus voices the audience already follows: customers, partners, industry creators, associations. Creator content is clearly labeled as advertising.
+7. **Timeline.** Lead-up (attention), the moment (activation), follow-through (sales). Aligned with sales: sequences, a talk track from `sales-narrative`.
+8. **Measurement.** Set it beforehand: reach in ICP accounts, replies, meetings, pipeline, plus one qualitative question for sales.
+
+## Quality rules
+
+- Moments only with a source. Check deadlines and obligations against the primary source.
+- No fearmongering and no legal advice. On regulation, point to expert advice.
+- Analysts: never imply a placement or claim influence.
+- Label advertising as advertising, including creator and partner content.
+- Don't attack competitors. The opponent is the default.
 
 ## Output
-`outputs/market-moment-campaign/JJJJ-MM-TT-<moment>.md`: Momentbewertung, Kampagnenidee in einem Satz, Botschaft je Persona, Asset-Liste, Kanal- und Zeitplan, Vertriebspaket, Messplan. Vor Veröffentlichung durch `messaging-check`.
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2 (Regulierung oder Analysten: Stufe 3)**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+`outputs/market-moment-campaign/YYYY-MM-DD-<moment>.md`: moment rating, campaign idea in one sentence, message per persona, asset list, channel and timing plan, sales package, measurement plan. Runs through `messaging-check` before publication.
 
-Marketingleitung und Senior PMM; bei Regulierungsthemen zusätzlich fachliche Prüfung.
+## Approval
+
+**Level 2; level 3 when regulation or analysts are involved.** Run the Compass first (quick check with `messaging-check`). Head of marketing and PMM lead; regulatory topics also need an expert review.
 
 ---
-Inspiriert von der öffentlich dokumentierten Kampagnenarbeit von Robin Karakash bei Firefox: Timing entlang des Digital Markets Act, Creator-Marketing und „relatable“ Datenschutz (GTM10 Awards 2025; Interview onlinemarketing.de vom 24.07.2024). Weitere Vorlage: Skill `public-relations` (coreyhaines31/marketingskills, MIT). Eigene Formulierung. Nicht mit den genannten Personen verbunden.
+Inspired by Robin Karakash's publicly documented campaign work for Firefox: timing around the Digital Markets Act, creator marketing and making privacy relatable (GTM10 Awards 2025; interview on onlinemarketing.de, 24 July 2024). Also the skill `public-relations` (coreyhaines31/marketingskills, MIT). Our own wording. Not affiliated with the people named.

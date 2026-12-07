@@ -1,62 +1,64 @@
-# Architektur
+# Architecture
 
-Das System hat fünf Ebenen. Jede hat eine klare Verantwortung und einen Owner.
+The system has five layers. Each has a clear job and an owner.
 
-## 1. Signale (Inputs)
+## 1. Signals (inputs)
 
-| Quelle | Beispiele | Zugriff |
+| Source | Examples | Access |
 |---|---|---|
-| CRM | Deals, Stages, Verlustgründe, Wettbewerber-Felder | Connector oder Export |
-| Call-Aufzeichnungen | Transkripte von Discovery, Demo, Verhandlung | Connector oder Export |
-| Kundenstimme | Support-Tickets, NPS-Kommentare, Interviews | Export |
-| Markt | Wettbewerber-Websites, Preisseiten, Release-Notes, Stellenanzeigen, Reviews (G2, Peer Insights) | Websuche, Change Detection |
-| Analysten | Gartner-Kalender, Market Guides, Briefing-Notizen | Websuche, manuell |
-| Produkt | Roadmap, Release-Notes | Ablage |
+| CRM | deals, stages, loss reasons, competitor fields | connector or export |
+| Call recordings | transcripts of discovery, demo, negotiation | connector or export |
+| Customer voice | support tickets, NPS comments, interviews, usage data | export |
+| Market | competitor websites, pricing pages, release notes, job ads, reviews (G2, Peer Insights) | web search, change detection |
+| Analysts | Gartner calendar, Market Guides, briefing notes | web search, manual |
+| Product | roadmap, release notes | file storage |
 
-## 2. GTM-Wissenskern (`knowledge-core/`)
+## 2. The knowledge core (`knowledge-core/`)
 
-Versionierte Markdown-Dateien im Repo. **Owner: Senior PMM.** Änderungen nur per Pull Request oder Freigabe.
+Versioned Markdown files in your repository, created from templates by `knowledge-core-setup`. **Owner: the PMM lead.** Changes only by pull request or explicit approval.
 
-- `00-company.md` – Unternehmen, Produkte, Sprache, Ton
-- `01-icp-personas.md` – Zielkunden, Buying Center, Kaufanlässe
-- `02-positioning-messaging.md` – Positionierung, Messaging-Architektur, Glossar
-- `03-competitors/` – ein Profil je Wettbewerber
-- `04-proof-library.md` – Kundenbelege, Zahlen, Zitate mit Freigabestatus
-- `05-product-roadmap.md` – Produktwissen und kommunizierbare Roadmap
-- `06-analyst-landscape.md` – Analysten, Reports, Termine, Briefing-Historie
+- `governance.md`: the rules every skill follows (Compass, approval levels, data protection)
+- `00-company.md`: company, strategy, products, language and voice
+- `01-icp-personas.md`: ideal customers, buying group, triggers
+- `02-positioning-messaging.md`: positioning, messaging architecture, core story, glossary
+- `03-competitors/`: one profile per competitor
+- `04-proof-library.md`: customer proof, numbers, quotes with approval status
+- `05-product-roadmap.md`: product knowledge, packages and pricing, adoption milestones, communicable roadmap
+- `06-analyst-landscape.md`: analysts, reports, dates, briefing history
 
 ## 3. Skills (`.claude/skills/`)
 
-Zwei Gruppen:
-- **Diagnose** (`foundation-check`) prüft vor dem Aufbau drei Bereiche aus Käufersicht – Positionierung und Kundennutzen, Zielkunden und Kaufanlass, Differenzierung und Belege – und bestimmt, welche Builder-Skills zuerst laufen.
-- **Builder-Skills** bauen und erneuern den Wissenskern (Start: `knowledge-core-setup`). Sie schreiben Entwürfe; in `knowledge-core/` erst nach Freigabe.
-- **Betriebs-Skills** nutzen den Wissenskern und liefern Insights, Messaging und Enablement an die Teams.
-- **Story-Skills** leiten aus der freigegebenen Kern-Story (`strategic-narrative`) Pitch, Story-Bank, Kundenstories, Business Cases, Kampagnen, Thought Leadership und ABM-Plays ab.
+Four groups:
 
-Jeder Skill folgt demselben Aufbau:
+- **Diagnosis** (`foundation-check`) tests three areas from the buyer's point of view (positioning and customer value, target customers and buying triggers, differentiation and proof) and decides which builder skills run first.
+- **Builder skills** create and renew the knowledge core (start with `knowledge-core-setup`). They write drafts; `knowledge-core/` changes only after approval.
+- **Operating skills** use the knowledge core and deliver insights, messaging and enablement to the teams.
+- **Story skills** derive pitch, story bank, customer stories, business cases, campaigns, thought leadership and ABM plays from the approved core story (`strategic-narrative`).
 
-| Abschnitt | Zweck |
+Every skill follows the same structure:
+
+| Section | Purpose |
 |---|---|
-| Auslöser | Wann der Skill läuft (Rhythmus oder Ereignis) |
-| Inputs | Welche Dateien und Signale er liest |
-| Schritte | Der Ablauf |
-| Qualitätsregeln | Was ein Output erfüllen muss |
-| Output | Format und Ablage |
-| Freigabe | Wer prüft, bevor es verteilt wird |
+| Triggers | when the skill runs (rhythm or event) |
+| Inputs | which files and signals it reads |
+| Steps | the procedure |
+| Quality rules | what an output must meet |
+| Output | format and location |
+| Approval | who reviews before it is shared |
 
-## 4. Abnehmer
+## 4. Recipients
 
-| Team | Bekommt | Kanal |
+| Team | Receives | Channel |
 |---|---|---|
-| Vertrieb | Battlecards, Deal-Coach, Sales-Q&A | CRM, Slack, Enablement-Tool |
-| Marketing | Messaging, Launch-Kits, geprüfte Assets | Ablage, Projektmanagement |
-| Produkt | Win/Loss, Kundenstimme, Wettbewerbs-Releases | Produkt-Review |
-| CS & Führung | Monatsreport, Analysten-Radar | E-Mail, Board-Unterlagen |
+| Sales | battlecards, deal coach, sales Q&A, pricing guardrails | CRM, Slack, enablement tool |
+| Marketing | messaging, launch kits, reviewed assets | file storage, project management |
+| Product | win/loss, customer voice, competitor releases, adoption gaps | product review |
+| CS and leadership | adoption and expansion plans, monthly report, analyst radar | email, board materials |
 
 ## 5. Governance
 
-Der Senior PMM priorisiert, hält den Rhythmus und gibt Neues frei (Stufe 2–3). Varianten freigegebener Inhalte geben Teams nach dem GTM-Kompass selbst frei (Stufe 0–1), damit PMM nicht zum Engpass wird. Details: [`operating-rhythm.md`](operating-rhythm.md), [`governance.md`](governance.md).
+The PMM lead prioritizes, keeps the rhythm and approves anything new (levels 2–3). Teams approve variants of approved content themselves using the GTM Compass (levels 0–1), so PMM doesn't become a bottleneck. Details: [`operating-rhythm.md`](operating-rhythm.md) and the governance template in `.claude/skills/knowledge-core-setup/templates/governance.md`.
 
-## Rückkopplung
+## Feedback loop
 
-Ergebnisse aus Deals (gewonnen, verloren, Einwände) fließen über CRM und Calls als neue Signale zurück. Dadurch lernt das System mit jedem Quartal.
+Results from deals (won, lost, objections) and from customers (adoption, churn, expansion) flow back through the CRM and calls as new signals. The system learns every quarter.

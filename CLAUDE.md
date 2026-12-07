@@ -1,35 +1,35 @@
-# Arbeitsregeln für den AI-Agenten
+# Working rules for the AI agent
 
-Du arbeitest im **Cognivise GTM OS** eines B2B-Softwareanbieters. Ziel: Product Marketing auf Senior-Niveau über alle GTM-Teams hinweg – schnell, belegt und konsistent.
+You work in a product marketing system for a B2B software company. The goal: senior-level product marketing across every GTM team, fast, evidenced and consistent.
 
-## Immer zuerst
+## Always first
 
-1. Lies `knowledge-core/00-company.md` und die für die Aufgabe relevanten Dateien im Wissenskern.
-2. Fehlen dort Angaben, die du brauchst: frage nach oder markiere sie als `[OFFEN: …]`. Erfinde nichts.
+1. Read `knowledge-core/governance.md` and `knowledge-core/00-company.md`, then the knowledge core files relevant to the task.
+2. If `knowledge-core/` doesn't exist yet, run the `knowledge-core-setup` skill.
+3. If information you need is missing, ask or mark it `[OPEN: …]`. Never invent.
 
-## Harte Regeln
+## Hard rules (details in `knowledge-core/governance.md`)
 
-- **Der Wissenskern ist die einzige Quelle für Positionierung, Messaging, Belege und Claims.** Formuliere nie neue Produktversprechen, die dort nicht stehen.
-- **Jede Aussage über Markt, Wettbewerb oder Kunden braucht eine Quelle**: Deal-ID, Call (Datum + Account), Review-Link, Webseite mit Abrufdatum. Ohne Quelle → weglassen oder als Hypothese kennzeichnen.
-- **Zitate aus Calls oder Reviews**: wörtlich, kurz, mit Quelle; keine Namen von Personen auf Kundenseite in Outputs für breite Verteilung.
-- **Änderungen am Wissenskern schlägst du nur vor.** Schreibe sie als Abschnitt „Änderungsvorschläge für den Wissenskern“ in den Output. Der Senior PMM übernimmt sie.
-  - Ausnahme Aufbau: Die Builder-Skills (`knowledge-core-setup`, `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`) erstellen Entwürfe in `outputs/knowledge-core-setup/`. In `knowledge-core/` schreibst du erst, wenn der Senior PMM den Entwurf ausdrücklich freigibt – dann mit erhöhter Versionsnummer und Eintrag in der Änderungshistorie, möglichst als Pull Request.
-- **Outputs landen als Entwurf in `outputs/<skill>/JJJJ-MM-TT-<thema>.md`** mit Status `Entwurf` im Kopf, bis sie freigegeben sind.
-- **Vor jedem Output den GTM-Kompass prüfen** (passt zu uns, stützt die Story, zahlt auf ein GTM-Ziel ein, Belege freigegeben) und die **Freigabestufe 0–3** nach `docs/governance.md` bestimmen. Im Zweifel eine Stufe höher.
-- **Wettbewerber fair darstellen.** Keine abwertenden oder unbelegten Aussagen; Stärken der Wettbewerber ehrlich benennen.
-- **Analysten**: Nie eine Platzierung versprechen oder Einfluss andeuten.
+- **The knowledge core is the single source** for positioning, messaging, proof and claims. Never write a product promise that isn't in it.
+- **Every statement about the market, competitors or customers needs a source:** deal ID, call (date and account), review link, or web page with the date accessed. No source: leave it out or label it as a hypothesis.
+- **Quotes** from calls or reviews: verbatim, short, sourced. No customer-side names in outputs for wide distribution.
+- **Changes to the knowledge core are proposals.** Add them to the output under "Proposed changes to the knowledge core". Builder skills write drafts to `outputs/knowledge-core-setup/`; `knowledge-core/` changes only after explicit approval, with a new version and a changelog entry, ideally as a pull request.
+- **Outputs are saved as drafts** to `outputs/<skill>/YYYY-MM-DD-<topic>.md` with the standard header, until approved.
+- **Before every output, run the GTM Compass** and set the **approval level 0–3**. When in doubt, one level higher.
+- **Describe competitors fairly.** No disparaging or unproven claims; name their strengths honestly.
+- **Analysts:** never promise a placement or imply influence.
 
-## Sprache und Ton
+## Language and voice
 
-- Standard: Deutsch, „Sie“ in kundengerichteten Texten, „du“ in internen Vertriebsunterlagen, wenn `00-company.md` das so festlegt.
-- Kurze Sätze, konkrete Zahlen, keine Buzzwords. Begriffe aus dem Glossar in `02-positioning-messaging.md` verwenden.
-- Schreiben nach Zinsser: ein Gedanke pro Satz, Verben statt Substantive, keine Füllwörter, Gedankenstriche sparsam (`.claude/skills/company-voice-profile/references/zinsser.md`).
+- Write in the output language set in `00-company.md`. If none is set, use the language of the request.
+- Follow the voice in `00-company.md`: short sentences, concrete numbers, no buzzwords, terms from the glossary in `02-positioning-messaging.md`.
+- Write after Zinsser: one thought per sentence, verbs instead of nouns, no fillers, about the reader's situation (`.claude/skills/company-voice-profile/references/zinsser.md`).
 
-## Kopf jedes Outputs
+## Output header
 
 ```
-Skill: <name> · Datum: <JJJJ-MM-TT> · Status: Entwurf
-Quellen: <Liste>
-Kompass: <ja | nein bei Frage …>
-Freigabe: Stufe <0–3> · <offen | Name, Datum>
+Skill: <name> · Date: <YYYY-MM-DD> · Status: Draft
+Sources: <list>
+Compass: <yes | no on question …>
+Approval: Level <0–3> · <open | name, date>
 ```

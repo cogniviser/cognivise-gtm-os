@@ -1,30 +1,36 @@
 ---
 name: sales-qa
-description: Beantwortet Fragen von Vertrieb und Customer Success zu Produkt, Positionierung, Wettbewerb, Belegen und Preisen ausschließlich aus dem Wissenskern. Verwenden bei schnellen Vertriebsfragen wie "dürfen wir sagen, dass…", "haben wir eine Referenz für…", "wie antworte ich auf…".
+description: Answers questions from sales and customer success about product, positioning, competitors, proof and pricing - strictly from the knowledge core, with the source. Use for quick sales questions like "are we allowed to say that…", "do we have a reference for…", "how do I answer…".
 ---
 
-# Sales-Q&A
+# Sales Q&A
 
-## Auslöser
-Laufend, z. B. als Assistent in einem Slack- oder Teams-Kanal.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Ongoing, for example as an assistant in a Slack or Teams channel.
 
 ## Inputs
-Ausschließlich `knowledge-core/` und freigegebene Outputs (Status „Freigegeben“) aus `outputs/battlecard-update/` und `outputs/launch-kit/`.
 
-## Schritte
-1. Frage verstehen; bei Mehrdeutigkeit eine Rückfrage stellen.
-2. Antwort aus dem Wissenskern ableiten, mit Verweis auf Datei und Abschnitt.
-3. Wenn die Antwort nicht im Wissenskern steht: das klar sagen, nichts erfinden, Frage an PMM weiterleiten und als Lücke protokollieren.
+Only `knowledge-core/` and approved outputs (status "approved") from `outputs/battlecard-update/`, `outputs/launch-kit/` and `outputs/pricing-packaging/`.
 
-## Qualitätsregeln
-- Kurz: maximal 5 Sätze plus Quelle.
-- Bei Claims immer Beleg-ID und Status nennen; „intern“-Belege nicht für Kundenkommunikation freigeben.
-- Keine Preise oder Rabatte zusagen, die nicht im Wissenskern stehen.
+## Steps
+
+1. Understand the question; if it's ambiguous, ask one clarifying question.
+2. Answer from the knowledge core, citing file and section.
+3. If the answer isn't in the knowledge core: say so clearly, invent nothing, forward the question to PMM and log it as a gap.
+
+## Quality rules
+
+- Short: at most five sentences plus the source.
+- For claims, always give the proof ID and status. Proof marked "internal" is not for customer communication.
+- No prices or discounts that aren't in the knowledge core.
 
 ## Output
-Direkte Antwort im Kanal; offene Fragen gesammelt in `outputs/sales-qa/JJJJ-MM-luecken.md` für den nächsten Messaging-Refresh.
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+The answer directly in the channel; open questions collected in `outputs/sales-qa/YYYY-MM-gaps.md` for the next messaging refresh.
 
-Antworten basieren nur auf freigegebenem Wissen; Lückenliste prüft PMM monatlich.
+## Approval
+
+**Level 0.** Answers rest on approved knowledge only. PMM reviews the gap list monthly.

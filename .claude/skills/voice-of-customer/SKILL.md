@@ -1,43 +1,49 @@
 ---
 name: voice-of-customer
-description: Monatliche Synthese der Kundenstimme aus Calls, Support-Tickets, NPS und Reviews. Verwenden bei Fragen nach Kundenfeedback, Kundenstimme, VoC, was Kunden an uns schätzen oder kritisieren.
+description: Monthly synthesis of the customer's voice from calls, support tickets, NPS and reviews - what customers value, what bothers them and the words they use compared with our messaging. Use for customer feedback, voice of the customer, VoC, or what customers like or criticize about us.
 ---
 
-# Kundenstimme (Voice of Customer)
+# Voice of the customer
 
-## Auslöser
-Monatlich oder vor Messaging-Refresh, Launch oder Roadmap-Planung.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Monthly, or before a messaging refresh, a launch or roadmap planning.
 
 ## Inputs
-- Call-Transkripte mit Bestandskunden (Onboarding, QBR, Renewal)
-- Support-Tickets und NPS-Kommentare (Export)
-- Öffentliche Reviews (G2, Gartner Peer Insights) der letzten 90 Tage
+
+- Call transcripts with existing customers (onboarding, QBR, renewal)
+- Support tickets and NPS comments (export)
+- Public reviews (G2, Gartner Peer Insights) from the last 90 days
 - `knowledge-core/01-icp-personas.md`, `02-positioning-messaging.md`
 
-## Schritte
-1. Aussagen sammeln und nach Thema clustern: Nutzen erlebt, Probleme, Wünsche, Wechselgründe, verwendete Sprache.
-2. Für jedes Cluster: Häufigkeit, Segment, typische Formulierung der Kunden (wörtlich).
-3. Abgleich mit der Messaging-Architektur: Sagen Kunden dasselbe wie wir? Welche Worte nutzen sie, die wir nicht nutzen?
-4. Neue Belegkandidaten für `04-proof-library.md` markieren (mit Hinweis „Freigabe beim Kunden anfragen“).
+## Steps
 
-## Qualitätsregeln
-- Wörtliche Zitate mit Quelle; keine Namen auf Kundenseite.
-- Lob und Kritik ausgewogen darstellen.
+1. Collect statements and cluster them by theme: value experienced, problems, wishes, reasons to switch, language used.
+2. For each cluster: frequency, segment, typical customer wording (verbatim).
+3. Compare with the messaging architecture: do customers say what we say? Which words do they use that we don't?
+4. Mark new proof candidates for `04-proof-library.md` (with the note "request approval from the customer").
+
+## Quality rules
+
+- Verbatim quotes with source; no customer-side names.
+- Show praise and criticism in balance.
 
 ## Output
-`outputs/voice-of-customer/JJJJ-MM-voc.md`
+
+`outputs/voice-of-customer/YYYY-MM-voc.md`
 
 ```
-## Was Kunden an uns schätzen (in ihren Worten)
-## Was sie stört
-## Wünsche mit Häufigkeit
-## Sprache der Kunden vs. unser Messaging
-| Kunden sagen | Wir sagen | Empfehlung |
-## Belegkandidaten
-## Änderungsvorschläge für den Wissenskern
+## What customers value (in their words)
+## What bothers them
+## Wishes, with frequency
+## Customer language vs. our messaging
+| Customers say | We say | Recommendation |
+## Proof candidates
+## Proposed changes to the knowledge core
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM; Produkt erhält die Themen „Probleme“ und „Wünsche“.
+**Level 2:** PMM lead. Run the Compass first (quick check with `messaging-check`). Product receives the "problems" and "wishes" themes.

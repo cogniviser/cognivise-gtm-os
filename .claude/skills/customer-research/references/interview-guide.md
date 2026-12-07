@@ -1,38 +1,45 @@
-# Interviewleitfaden (45 Minuten)
+# Interview guide (45 minutes)
 
-Grundregel: Über die Vergangenheit sprechen, nicht über Meinungen zur Zukunft. „Erzählen Sie, wie …“ statt „Würden Sie …?“. Nicht verkaufen, nicht verteidigen.
+Ground rule: talk about the past, not opinions about the future. "Tell me how …" instead of "Would you …?". Don't sell, don't defend.
 
-## Einstieg (5 Min.)
-- Danke, Zweck: „Wir wollen verstehen, wie Sie entschieden haben – nicht unser Produkt bewerten lassen.“
-- Einverständnis zur Aufnahme und Hinweis zur Verwendung (pseudonymisiert).
-- Rolle, Team, Verantwortung.
+## Opening (5 min)
 
-## Die Zeit vor der Entscheidung (15 Min.)
-- Wann haben Sie zum ersten Mal gedacht: So geht es nicht weiter? Was ist passiert?
-- Wie haben Sie das Problem damals gelöst? Was hat das gekostet (Zeit, Geld, Ärger)?
-- Wer war noch betroffen?
-- Was hätte passieren müssen, damit Sie nichts ändern?
+- Thank them and explain the purpose: "We want to understand how you decided, not have you rate our product."
+- Consent to record, and how the material will be used (pseudonymized).
+- Role, team, responsibility.
 
-## Die Suche (10 Min.)
-- Wie sind Sie vorgegangen? Wo haben Sie gesucht (Kollegen, Analysten, Reviews, Google)?
-- Welche Alternativen standen auf der Liste? Was hat jede ausgezeichnet?
-- Wer hat mitentschieden? Was war jeder Person wichtig?
-- Was hätte fast zum Nein geführt?
+## Before the decision (15 min)
 
-## Die Entscheidung (10 Min.)
-- Was hat am Ende den Ausschlag gegeben?
-- Was mussten Sie intern rechtfertigen? Mit welchen Argumenten?
-- Welche Sorgen hatten Sie beim Wechsel?
+- When did you first think: this can't go on? What happened?
+- How did you solve the problem back then? What did it cost (time, money, frustration)?
+- Who else was affected?
+- What would have had to happen for you to change nothing?
 
-## Heute (5 Min.)
-- Woran merken Sie, dass es sich gelohnt hat? Gibt es eine Zahl?
-- Wie würden Sie uns einem Kollegen in einem Satz beschreiben?
-- Dürfen wir eine Aussage oder Zahl daraus als Referenz verwenden? (→ `04-proof-library`)
+## The search (10 min)
 
-## Variante: verlorener Deal
-- Was hat die gewählte Lösung besser gemacht – aus Ihrer Sicht?
-- An welchem Punkt war die Entscheidung gefallen?
-- Was hätten wir anders machen müssen?
+- How did you go about it? Where did you look (colleagues, analysts, reviews, search, AI assistants)?
+- Which alternatives were on the list? What stood out about each?
+- Who else decided? What mattered to each of them?
+- What almost led to a no?
 
-## Nach dem Gespräch
-Innerhalb von 24 Stunden: Notizen nach dem Raster im Skill ausfüllen, 3–5 Kernzitate markieren.
+## The decision (10 min)
+
+- What tipped the balance in the end?
+- What did you have to justify internally? With which arguments?
+- What worried you about switching?
+
+## Today (5 min)
+
+- How do you notice it was worth it? Is there a number?
+- How would you describe us to a colleague in one sentence?
+- May we use a statement or number from this as a reference? (→ `04-proof-library`)
+
+## Variant: lost deal
+
+- What did the chosen solution do better, from your point of view?
+- At what point was the decision made?
+- What should we have done differently?
+
+## After the conversation
+
+Within 24 hours: fill in the notes using the grid in the skill and mark 3–5 key quotes.

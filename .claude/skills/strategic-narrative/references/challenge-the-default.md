@@ -1,53 +1,53 @@
-# Challenge the Default – Muster für B2B-Software
+# Challenge the default: a pattern for B2B software
 
-Dieses Muster überträgt Beobachtungen aus öffentlich dokumentierter Challenger-Kommunikation (Firefox-Kampagne „Challenge the Default“, Mozilla-Blog; Interview mit Robin Karakash, onlinemarketing.de, 24.07.2024) auf B2B-Software. Es ist eine eigene Interpretation, kein Originalframework.
+This pattern adapts observations from publicly documented challenger communication (the Firefox campaign "Challenge the Default", Mozilla blog; interview with Robin Karakash, onlinemarketing.de, 24 July 2024) to B2B software. It is our own interpretation, not an original framework.
 
-## Die sechs Bausteine
+## The six elements
 
-| Baustein | Frage | B2B-Beispiel (fiktiv) |
+| Element | Question | B2B example (fictional) |
 |---|---|---|
-| 1. Der Default | Womit hat sich der Käufer abgefunden, weil es bequem ist? | „Planung läuft in 40 Excel-Dateien, das war schon immer so.“ |
-| 2. Die Alltagsanalogie | Wo trifft dieselbe Person im Alltag bewusst eine Wahl? | Niemand bucht jede Reise beim erstbesten Anbieter – warum dann die Planung? |
-| 3. Der Ursprung | Warum gibt es das Unternehmen überhaupt? Gegen welchen Default wurde es gegründet? | Gründer haben die Excel-Hölle selbst erlebt. |
-| 4. Der Moment | Was macht die Wahl gerade jetzt dringend? (Regulierung, Marktereignis, Technologie) | Neue Berichtspflicht ab Stichtag X `[Quelle]` |
-| 5. Das Versprechen mit Beleg | Was wird anders, und woher wissen wir das? | Proof-ID aus `04-proof-library.md` |
-| 6. Die kleine Wahl | Welcher erste Schritt ist so klein, dass er leicht fällt? | 30-Minuten-Check, Pilot mit einem Team |
+| 1. The default | What has the buyer accepted because it's comfortable? | "Planning runs in 40 spreadsheets. It's always been that way." |
+| 2. The everyday analogy | Where does the same person make a deliberate choice in everyday life? | Nobody books every trip with the first provider they find. Why do it with planning? |
+| 3. The origin | Why does the company exist? Which default was it founded against? | The founders lived through spreadsheet hell themselves. |
+| 4. The moment | What makes the choice urgent right now? (Regulation, a market event, technology) | New reporting obligation from date X `[source]` |
+| 5. The promise with proof | What changes, and how do we know? | Proof ID from `04-proof-library.md` |
+| 6. The small choice | Which first step is small enough to be easy? | 30-minute check, pilot with one team |
 
-## Prinzipien
+## Principles
 
-- **Wahl verändert Verhalten.** Käufer wechseln selten, weil ein Produkt besser ist, sondern weil ihnen bewusst wird, dass sie eine Wahl haben. Die Story macht die Wahl sichtbar.
-- **Relatable machen.** Abstrakte Themen (Datenschutz, Compliance, Integration) werden über Alltagsbezüge und Analogien greifbar.
-- **Timing nutzen.** Externe Ereignisse (Regulierung, Analystenreport, Branchenereignis) öffnen ein Fenster, in dem Käufer den Default ohnehin hinterfragen. Siehe `market-moment-campaign`.
-- **Haltung zeigen, nicht nur Nutzen.** Wer für etwas steht, wird erinnert. Die Haltung muss aber im Unternehmen gelebt und belegbar sein.
-- **Transparenz als Vertrauensbeweis.** Klar sagen, was das Produkt nicht kann und für wen es nicht passt.
-- **Dort erzählen, wo Käufer ohnehin sind.** Creator, Communities, Fachmedien, Partner – nicht nur eigene Kanäle.
+- **Choice changes behavior.** Buyers rarely switch because a product is better. They switch when they realize they have a choice. The story makes the choice visible.
+- **Make it relatable.** Abstract topics (privacy, compliance, integration) become tangible through everyday references and analogies.
+- **Use timing.** External events (regulation, an analyst report, an industry event) open a window in which buyers question the default anyway. See `market-moment-campaign`.
+- **Show a stance, not only benefits.** Companies that stand for something are remembered. But the stance must be lived inside the company and provable.
+- **Transparency builds trust.** Say clearly what the product can't do and whom it doesn't fit.
+- **Tell it where buyers already are.** Creators, communities, trade media, partners, not only your own channels.
 
-## Spannungsbogen für 2 Minuten
+## Arc for two minutes
 
-1. Alltagsszene beim Kunden (der Default)
-2. Analogie: „Überall sonst würden Sie bewusst wählen …“
-3. Der Moment: Warum der Default jetzt teuer wird
-4. Ursprung und Haltung des Anbieters (1–2 Sätze)
-5. Gelobtes Land mit einem Beleg
-6. Die kleine Wahl als Aufruf
+1. An everyday scene at the customer's (the default)
+2. Analogy: "Anywhere else, you'd choose deliberately …"
+3. The moment: why the default is getting expensive now
+4. The vendor's origin and stance (1–2 sentences)
+5. The promised land, with one piece of proof
+6. The small choice as the call to action
 
-## 10-Folien-Gerüst
+## Ten-slide outline
 
-1. Der Wandel im Markt (mit Quelle)
-2. Der Default, den die meisten akzeptieren
-3. Was der Default kostet (Beleg oder Spanne aus Kundendaten)
-4. Gewinner und Verlierer
-5. Das gelobte Land
-6. Fähigkeit 1 mit Beleg
-7. Fähigkeit 2 mit Beleg
-8. Fähigkeit 3 mit Beleg
-9. Kundenstory (aus `customer-story`)
-10. Die kleine Wahl: nächster Schritt
+1. The shift in the market (with source)
+2. The default most people accept
+3. What the default costs (proof or a range from customer data)
+4. Winners and losers
+5. The promised land
+6. Capability 1 with proof
+7. Capability 2 with proof
+8. Capability 3 with proof
+9. Customer story (from `customer-story`)
+10. The small choice: the next step
 
-## Fallen
+## Traps
 
-- Den Wettbewerber zum Gegner machen statt den Default
-- Analogie aus der Welt des Marketings statt aus dem Alltag der Persona
-- Trend ohne Quelle als Fakt verkaufen
-- Haltung behaupten, die intern niemand lebt
-- Zu viele Fähigkeiten: Mehr als drei werden nicht erinnert
+- Making a competitor the opponent instead of the default
+- An analogy from the world of marketing instead of the persona's everyday life
+- Selling a trend without a source as fact
+- Claiming a stance nobody inside lives
+- Too many capabilities: more than three won't be remembered

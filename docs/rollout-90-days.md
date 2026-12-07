@@ -1,31 +1,32 @@
-# Aufbau in 90 Tagen
+# Rollout in 90 days
 
-## Phase 1 · Tag 1–30: Fundament (Festpreis)
+## Phase 1 · Days 1–30: foundation
 
-- `knowledge-core-setup` starten: Bestandsaufnahme, Quellen, Discovery-Bericht
-- `company-voice-profile` → `00`, `product-intake` → `05`
-- `customer-research`: Interviews mit Führung, Vertrieb, Produkt, CS, 5–8 Kunden, 3–5 verlorenen Deals
-- `icp-builder` → `01`, `competitor-profile` → `03`, `proof-harvest` → `04`
-- `positioning-workshop` → `02`: Workshop, Test, Freigabe
-- Skill `messaging-check` live: alle neuen Assets laufen durch
-- KPIs und Ausgangswerte festlegen
+- Run `foundation-check` if the starting point is unclear
+- Start `knowledge-core-setup`: structure, inventory, sources, discovery report
+- `company-voice-profile` → 00, `product-intake` → 05
+- `customer-research`: interviews with leadership, sales, product, CS, 5–8 customers and 3–5 lost deals
+- `icp-builder` → 01, `competitor-profile` → 03, `proof-harvest` → 04
+- `positioning-workshop` → 02: workshop, test, approval
+- `messaging-check` goes live: every new asset runs through it
+- Set KPIs and baselines
 
-**Ergebnis:** freigegebener Wissenskern v1.0, Messaging-Architektur, KPI-Baseline
+**Result:** approved knowledge core v1.0, messaging architecture, KPI baseline
 
-## Phase 2 · Tag 31–60: Insights anschließen
+## Phase 2 · Days 31–60: connect the insights
 
-- Zugriff auf CRM und Call-Aufzeichnungen klären (inkl. DSGVO, siehe `governance.md`)
+- Clarify access to the CRM and call recordings, including data protection (see `knowledge-core/governance.md`)
 - Skills live: `competitive-radar`, `win-loss-analysis`, `voice-of-customer`, `battlecard-update`
-- Wöchentlicher Radar und erstes monatliches Win/Loss-Review
-- Wettbewerberprofile `03-competitors/` vollständig
+- Weekly radar and the first monthly win/loss review
+- Competitor profiles in `03-competitors/` complete
 
-**Ergebnis:** laufender Insight-Rhythmus, erste aktualisierte Battlecards
+**Result:** a running insight rhythm, the first updated battlecards
 
-## Phase 3 · Tag 61–90: Enablement und Übergabe
+## Phase 3 · Days 61–90: enablement and handover
 
 - Skills live: `deal-coach`, `sales-qa`, `rep-onboarding`, `launch-kit`, `persona-message-test`
-- Optional: `analyst-radar`, `06-analyst-landscape.md`
-- Internes PMM betreibt alle Skills eigenständig, Senior PMM nur noch Freigabe
-- Übergabe-Dokument und Review der KPIs gegen Baseline
+- As needed: `analyst-radar`, `pricing-packaging`, `adoption-expansion`
+- The internal team runs all skills on its own; the PMM lead only approves
+- Handover document and a KPI review against the baseline
 
-**Ergebnis:** Team betreibt das System selbst; Entscheidung über Fortführung als Fractional-Mandat oder Advisory
+**Result:** the team runs the system itself

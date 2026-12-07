@@ -1,57 +1,66 @@
 ---
 name: messaging-check
-description: Prüft Texte und Assets (Website, Deck, E-Mail, Post, Kampagne, Whitepaper) gegen GTM-Kompass, Positionierung, Kern-Story, Belege und Glossar und bestimmt die Freigabestufe - als 2-Minuten-Schnellcheck für Teams oder als Vollprüfung. Verwenden, wenn ein Asset geprüft, freigegeben oder auf Konsistenz mit dem Messaging getestet werden soll, oder bei "darf ich das so rausschicken".
+description: Reviews texts and assets (website, deck, email, post, campaign, white paper) against the GTM Compass, positioning, core story, proof and glossary, and sets the approval level - as a two-minute quick check for teams or a full review. Use when an asset needs a review, an approval or a consistency check against the messaging, or for "can I send this out like this".
 ---
 
-# Messaging-Check
+# Messaging check
 
-## Auslöser
-Bei jedem neuen oder überarbeiteten Asset vor Veröffentlichung oder Verteilung an den Vertrieb.
+Read `knowledge-core/governance.md` first.
 
-## Zwei Modi
-- **Schnellcheck (Standard für Teams):** nur Schritt 0. Ergebnis in fünf Zeilen. Ist alles Ja und Stufe 0, darf die Person selbst freigeben.
-- **Vollprüfung:** Schritte 0–6, für Stufe 2 und 3 oder wenn der Schnellcheck ein Nein ergibt.
+## Trigger
+
+Every new or revised asset, before it is published or handed to sales.
+
+## Two modes
+
+- **Quick check (default for teams):** step 0 only, result in five lines. If everything is "yes" and the level is 0, the author may approve it.
+- **Full review:** steps 0–6, for levels 2 and 3, or when the quick check returns a "no".
 
 ## Inputs
-- Das zu prüfende Asset (Text, Datei oder URL)
-- `knowledge-core/02-positioning-messaging.md` (Säulen, erlaubte Claims, Glossar)
-- `knowledge-core/04-proof-library.md` (Status der Belege)
-- `knowledge-core/01-icp-personas.md` (Zielpersona des Assets)
-- `knowledge-core/00-company.md` (Ton, verbotene Wörter)
 
-## Schritte
-0. **Kompass und Stufe.**
-   - Passt es zu uns? (00: Ton, Wortliste)
-   - Stützt es die Story? (02: Kern-Story, Säulen – keine neue Behauptung)
-   - Zahlt es auf ein GTM-Ziel ein? (00: welches Ziel)
-   - Sind alle Zahlen und Claims mit freigegebener Proof-ID belegt?
-   - Stufe nach `docs/governance.md` bestimmen, inklusive „eine Stufe höher“-Regeln.
-1. Zielpersona und Zweck des Assets bestimmen.
-2. Jede Kernaussage einer Messaging-Säule zuordnen. Aussagen ohne Säule markieren.
-3. Jeden Claim gegen die Proof Library prüfen: freigegeben, intern, fehlt.
-4. Glossar und Ton prüfen (verbotene Wörter, falsche Begriffe, Ansprache) und einen **Zinsser-Durchgang** machen: Sätze über 20 Wörter, Substantivketten, Passiv, Füllwörter, Gedankenstrich-Einschübe markieren und kürzer vorschlagen; ebenso das Gegenteil: gehäufte Satzfragmente und Antithesen („Nicht X. Sondern Y.“), die konstruiert wirken (`company-voice-profile/references/zinsser.md`).
-5. Passung zur Persona prüfen: Spricht das Asset ihre Ziele und Sorgen an?
-6. Konkrete Änderungsvorschläge formulieren – Originalsatz → Vorschlag → Begründung.
+- The asset (text, file or URL)
+- `knowledge-core/02-positioning-messaging.md` (pillars, allowed claims, glossary)
+- `knowledge-core/04-proof-library.md` (proof status)
+- `knowledge-core/01-icp-personas.md` (the asset's target persona)
+- `knowledge-core/00-company.md` (voice, banned words)
 
-## Qualitätsregeln
-- Prüfen, nicht neu schreiben: maximal die nötigen Änderungen vorschlagen.
-- Jeder Hinweis verweist auf die Stelle im Asset und die Regel im Wissenskern.
+## Steps
+
+0. **Compass and level.**
+   - Does it fit us? (00: voice, word list)
+   - Does it support the story? (02: core story, pillars; no new claim)
+   - Does it serve a GTM goal? (00: which goal)
+   - Is every number and claim backed by an approved proof ID?
+   - Set the level per `knowledge-core/governance.md`, including the "one level higher" rules.
+1. Identify the target persona and the purpose of the asset.
+2. Map every key statement to a messaging pillar. Flag statements without a pillar.
+3. Check every claim against the proof library: approved, internal, missing.
+4. Check glossary and voice (banned words, wrong terms, form of address) and do a **Zinsser pass**: flag sentences over 20 words, noun stacks, passive voice, fillers and dash interruptions, and suggest shorter versions. Flag the opposite too: piled-up fragments and antitheses ("Not X. But Y.") that sound constructed (`company-voice-profile/references/zinsser.md`). Check that the text speaks about the reader's situation, not about "the market" in general.
+5. Check the fit with the persona: does the asset address their goals and concerns?
+6. Propose concrete changes: original sentence → suggestion → reason.
+
+## Quality rules
+
+- Review, don't rewrite. Suggest only the changes that are needed.
+- Every note points to the place in the asset and the rule in the knowledge core.
 
 ## Output
-`outputs/messaging-check/JJJJ-MM-TT-<asset>.md`
+
+`outputs/messaging-check/YYYY-MM-DD-<asset>.md`
 
 ```
-Ergebnis: [Freigabe empfohlen / Freigabe nach Änderungen / Überarbeitung nötig]
-Kompass: Zu uns [ja/nein] · Story [ja/nein] · Ziel [ja/nein: welches] · Belege [ja/nein]
-Freigabestufe: [0–3] – Grund
+Result: [approval recommended / approval after changes / revision needed]
+Compass: fits us [yes/no] · story [yes/no] · goal [yes/no: which] · proof [yes/no]
+Approval level: [0–3], reason
 
-## Abdeckung der Säulen
-| Säule | Abgedeckt? | Stelle |
+## Pillar coverage
+| Pillar | Covered? | Where |
 ## Claims
-| Claim | Beleg-ID | Status |
-## Änderungsvorschläge
-| Original | Vorschlag | Grund |
+| Claim | Proof ID | Status |
+## Proposed changes
+| Original | Suggestion | Reason |
 ```
 
-## Freigabe
-Nach der ermittelten Stufe: Stufe 0 gibt die Person selbst frei, Stufe 1 die Team-Leitung, ab Stufe 2 entscheidet der Senior PMM.
+## Approval
+
+By the level determined: level 0 the author, level 1 the team lead, from level 2 the PMM lead.

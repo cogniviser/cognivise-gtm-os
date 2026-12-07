@@ -1,0 +1,10 @@
+# Changelog
+
+## 1.0.0 · 2026-12-07
+
+- First public release in English.
+- 30 skills in eight categories, including the new `pricing-packaging` and `adoption-expansion`.
+- Knowledge core templates and governance moved into `knowledge-core-setup/templates/`, so the skills work as a plugin, from a prompt install or as a template repository.
+- Output language is set per company in `00-company.md`.
+- Claude Code plugin marketplace (`/plugin install pmm-skills@cognivise`).
+- Apache 2.0 license.

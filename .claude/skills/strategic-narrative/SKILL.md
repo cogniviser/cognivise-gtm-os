@@ -1,74 +1,82 @@
 ---
 name: strategic-narrative
-description: Entwickelt die strategische Kern-Story eines B2B-Softwareanbieters im Challenger-Stil "Challenge the Default" - Wandel im Markt, der bequeme Standard als Gegner, Wahl statt Gewohnheit, gelobtes Land, Belege. Verwenden bei Storytelling, Kern-Narrativ, Strategic Narrative, Brand Story, Pitch-Story, Category Story oder wenn die Story für Vertrieb, Website und Analysten fehlt.
+description: Develops the core strategic story of a B2B software company in a "challenge the default" style - a shift in the market, the comfortable default as the opponent, a deliberate choice instead of habit, the promised land and proof. Use for storytelling, core narrative, strategic narrative, brand story, pitch story, category story, or when sales, website and analysts lack a shared story.
 ---
 
-# Strategische Kern-Story (Challenge the Default)
+# Core story (challenge the default)
 
-Die Kern-Story ist die eine Geschichte, aus der Pitch, Website, Kampagnen, Analystenbriefing und Onboarding abgeleitet werden. Sie erzählt nicht das Produkt, sondern einen Wandel im Markt – und lädt den Käufer ein, eine bewusste Wahl gegen den bequemen Standard zu treffen.
+The core story is the one story from which pitch, website, campaigns, analyst briefings and onboarding are derived. It doesn't tell the product. It tells a shift in the market and invites the buyer to make a deliberate choice against the comfortable default.
 
-Voraussetzung: Entwurf oder Version von `02-positioning-messaging.md`. Ohne Positionierung keine Story – sonst wird sie zur Werbung. Fehlt 02, zuerst `positioning-workshop`.
+Prerequisite: a draft or version of `02-positioning-messaging.md`. No positioning, no story; otherwise it becomes advertising. If 02 is missing, run `positioning-workshop` first.
 
-## Auslöser
-- Neue oder geschärfte Positionierung, Kategorieentscheidung, Rebranding
-- Vertrieb erzählt fünf verschiedene Geschichten, Website und Pitch passen nicht zusammen
-- Vorbereitung auf Analystenbriefing, Funding, Messe-Keynote
+Read `knowledge-core/governance.md` first.
+
+## Triggers
+
+- New or sharpened positioning, a category decision, a rebrand
+- Sales tells five different stories; website and pitch don't match
+- Preparing an analyst briefing, a funding round or a keynote
 
 ## Inputs
-- `00-company.md` (Ton, Mission), `01-icp-personas.md`, `02-positioning-messaging.md`
-- `03-competitors/` – besonders die Alternative „so weitermachen wie bisher“
-- `04-proof-library.md` – nur freigegebene Belege
-- Synthese aus `customer-research` oder `voice-of-customer` (Kundensprache, Auslöser)
-- Optional: Gründungsgeschichte, Marktdaten mit Quelle
 
-## Schritte
-0. **Bestand und Erfolg klären.**
-   - Narrativ-Inventar aus `knowledge-core-setup` lesen; fehlt es, kurz nachholen (je Team 3 wörtliche Beispiele). Die Kern-Story muss die größten Abweichungen auflösen.
-   - Erfolg in drei Sätzen festlegen: Welches Geschäftsergebnis? Was muss sich intern im Verhalten ändern? Was soll sich beim Kunden ändern?
-1. **Den Default benennen.** Was ist der bequeme Standard, den die meisten Kunden heute akzeptieren? (Excel, Eigenbau, das ERP-Modul, „der große Anbieter, weil man den halt nimmt“, nichts tun). Mit Beleg: Win/Loss, Calls, Reviews.
-2. **Den Wandel belegen.** Welche Veränderung im Markt macht den Default gerade jetzt riskant? (Regulierung, Fachkräftemangel, AI, Kostendruck, Käuferverhalten). Jeder Wandel braucht eine Quelle mit Abrufdatum.
-3. **Gewinner und Verlierer.** Wer passt sich an und gewinnt, wer bleibt beim Default und verliert – an Beispielen aus der Kundenbasis, nicht als Drohung.
-4. **Alltagsanalogie finden.** Eine Wahl aus dem Alltag, die jeder bewusst trifft, macht die abstrakte B2B-Wahl greifbar. Drei Kandidaten, einer wird gewählt. Siehe [references/challenge-the-default.md](references/challenge-the-default.md).
-5. **Das gelobte Land.** Wie sieht der Zustand aus, wenn der Kunde den Default hinter sich lässt? Als Ergebnis für das Unternehmen formuliert, nicht als Feature.
-6. **Die Fähigkeiten.** Höchstens drei Fähigkeiten, die den Weg dorthin ermöglichen – direkt aus den Säulen in 02, mit Proof-IDs.
-7. **Die Belege.** Pro Fähigkeit ein Beleg aus 04. Ohne Beleg: `[OFFEN: Beleg für …]`.
-8. **Die Haltung.** Woran glaubt das Unternehmen, und wofür steht es ein? Nur aus `00-company.md` oder von der Geschäftsführung bestätigt.
-9. **Den Aufruf formulieren.** Welche kleine, konkrete Wahl soll der Käufer als Nächstes treffen?
-10. **In Längen ableiten:** 1 Satz, 30 Sekunden, 2 Minuten, 10-Folien-Gerüst. Gerüst siehe Referenz.
-11. **Auf drei Flughöhen übersetzen.**
-    - Hoch (Richtung): Kern-Story, Haltung, gelobtes Land – für Führung, Analysten, Investoren
-    - Mittel (Muster): Säulen, Wertthemen, Kriterien – für Pitch, Website, Kampagnen
-    - Nah (Alltag): Szenen, Kundensätze, Einwände – für Calls, Posts, E-Mails
-    Jede Ebene muss sich auf die darüber zurückführen lassen.
-12. **Kompass ableiten.** Die Kern-Story liefert die Antwort auf „Stützt es die Story?“. Drei Beispiele notieren: ein Asset, das die Story stützt, eines, das sie verwässert, eines, das ihr widerspricht.
+- `00-company.md` (voice, mission), `01-icp-personas.md`, `02-positioning-messaging.md`
+- `03-competitors/`, especially the alternative "carry on as before"
+- `04-proof-library.md`, approved proof only
+- Synthesis from `customer-research` or `voice-of-customer` (customer language, triggers)
+- Optional: founding story, market data with sources
 
-## Qualitätsregeln
-- **Der Kunde ist der Held, nicht das Produkt.** Das Unternehmen ist der Begleiter mit Werkzeug.
-- **Der Gegner ist der Default, nicht ein Wettbewerber.** Wettbewerber werden in der Kern-Story nicht genannt und nie abgewertet.
-- **Kein Wandel ohne Quelle.** Trends ohne Quelle werden als Hypothese markiert.
-- **Keine neuen Versprechen.** Das gelobte Land darf nur enthalten, was 02 und 04 hergeben.
-- **Relatable statt abstrakt.** Jedes Fachwort aus dem Glossar, jede Analogie aus dem Alltag der Persona.
-- **Keine Angstmache.** Spannung entsteht aus der Wahl, nicht aus Drohung.
-- Ton nach `00-company.md`; „Sie“ in kundengerichteten Fassungen.
+## Steps
 
-## Test vor Freigabe
-1. `persona-message-test` gegen mindestens drei Personas aus dem Buying Center
-2. Drei Vertriebler erzählen die 2-Minuten-Fassung in eigenen Worten nach
-3. Zwei Bestandskunden fragen: „Erkennen Sie sich wieder?“
+0. **Take stock and define success.**
+   - Read the narrative inventory from `knowledge-core-setup`; if it's missing, catch up briefly (three verbatim examples per team). The core story has to resolve the biggest gaps.
+   - Define success in three sentences: which business result? What has to change in internal behavior? What should change for the customer?
+1. **Name the default.** What comfortable standard do most customers accept today? (Spreadsheets, building it in-house, the ERP module, "the big vendor, because that's what you buy", doing nothing.) With evidence: win/loss, calls, reviews.
+2. **Prove the shift.** Which change in the market makes the default risky right now? (Regulation, talent shortage, AI, cost pressure, buyer behavior.) Every shift needs a source with the date accessed.
+3. **Winners and losers.** Who adapts and wins, who stays with the default and loses. Use examples from the customer base, not threats.
+4. **Find an everyday analogy.** A choice the same person makes deliberately in everyday life makes the abstract B2B choice tangible. Three candidates, pick one. See [references/challenge-the-default.md](references/challenge-the-default.md).
+5. **The promised land.** What does it look like once the customer leaves the default behind? Phrase it as a business result, not a feature.
+6. **The capabilities.** At most three capabilities that make the way there possible, taken from the pillars in 02, with proof IDs.
+7. **The proof.** One piece of proof per capability from 04. No proof: `[OPEN: proof for …]`.
+8. **The stance.** What does the company believe, and what does it stand for? Only from `00-company.md` or confirmed by leadership.
+9. **The call.** Which small, concrete choice should the buyer make next?
+10. **Derive the lengths:** one sentence, 30 seconds, two minutes, a ten-slide outline (see the reference).
+11. **Translate to three altitudes.**
+    - High (direction): core story, stance, promised land; for leadership, analysts, investors
+    - Middle (patterns): pillars, value themes, criteria; for pitch, website, campaigns
+    - Close (everyday): scenes, customer sentences, objections; for calls, posts, emails
+    Every level must trace back to the one above.
+12. **Derive the Compass.** The core story answers "Does it support the story?". Note three examples: an asset that supports the story, one that dilutes it, one that contradicts it.
+
+## Quality rules
+
+- **The customer is the hero, not the product.** The company is the guide with a tool.
+- **The opponent is the default, not a competitor.** Competitors are not named in the core story and never disparaged.
+- **No shift without a source.** Trends without a source are labeled as hypotheses.
+- **No new promises.** The promised land contains only what 02 and 04 support.
+- **Relatable, not abstract.** Every technical term from the glossary, every analogy from the persona's everyday life.
+- **No fearmongering.** Tension comes from the choice, not from threats.
+- Voice per `00-company.md`.
+
+## Test before approval
+
+1. `persona-message-test` against at least three personas from the buying group
+2. Three reps retell the two-minute version in their own words
+3. Ask two existing customers: "Do you recognize yourself?"
 
 ## Output
-`outputs/strategic-narrative/JJJJ-MM-TT-kern-story.md` mit Kopf nach `CLAUDE.md`:
-- Erfolgsdefinition und aufgelöste Abweichungen aus dem Narrativ-Inventar
-- Story-Canvas (Default, Wandel, Gewinner/Verlierer, Analogie, gelobtes Land, Fähigkeiten, Belege, Haltung, Aufruf)
-- Fassungen: 1 Satz, 30 Sekunden, 2 Minuten, 10-Folien-Gerüst
-- Drei Flughöhen und Kompass-Beispiele
-- Testergebnisse, offene Punkte
-- Abschnitt „Änderungsvorschläge für den Wissenskern“: Story als neuer Abschnitt in `02-positioning-messaging.md`
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+`outputs/strategic-narrative/YYYY-MM-DD-core-story.md` with the standard header:
 
-Geschäftsführung und Senior PMM. Danach leiten `sales-narrative`, `story-bank`, `market-moment-campaign` und `thought-leadership` aus der freigegebenen Fassung ab.
+- definition of success and the gaps from the narrative inventory it resolves
+- story canvas (default, shift, winners and losers, analogy, promised land, capabilities, proof, stance, call)
+- versions: one sentence, 30 seconds, two minutes, ten-slide outline
+- three altitudes and Compass examples
+- test results, open points
+- "Proposed changes to the knowledge core": the story as a new section in `02-positioning-messaging.md`
+
+## Approval
+
+**Level 3:** leadership and the PMM lead. Run the Compass first (quick check with `messaging-check`). Then `sales-narrative`, `story-bank`, `market-moment-campaign` and `thought-leadership` derive from the approved version.
 
 ---
-Inspiriert von der öffentlich dokumentierten Challenger-Kampagnenarbeit von Robin Karakash (u. a. Firefox „Challenge the Default“, Interview onlinemarketing.de vom 24.07.2024, GTM10 Awards 2025) sowie der Methode „Own Your Narrative“ (Schritte Locate und Own, Flughöhen-Modell; curiousaltitudes.org/methode, abgerufen 05.12.2026) und Andy Raskins öffentlich beschriebenem „Strategic Narrative“. Eigene Formulierung, für B2B-Software übertragen. Nicht mit den genannten Personen verbunden.
+Inspired by Robin Karakash's publicly documented challenger campaign work (including Firefox "Challenge the Default"; interview on onlinemarketing.de, 24 July 2024), the "Own Your Narrative" method (Locate and Own steps, altitude model; curiousaltitudes.org/methode) and Andy Raskin's publicly described "strategic narrative". Our own wording, adapted to B2B software. Not affiliated with the people named.

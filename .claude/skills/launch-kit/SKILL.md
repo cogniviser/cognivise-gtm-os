@@ -1,43 +1,49 @@
 ---
 name: launch-kit
-description: Erstellt aus Release-Notes und Wissenskern ein Launch-Kit (Tiering, Botschaft, Pitch, FAQ, Enablement, Kanalplan). Verwenden bei Produktlaunch, Feature-Launch, Release-Kommunikation oder Launch-Planung.
+description: Creates a launch kit from release notes and the knowledge core - tiering, message, pitch, FAQ, enablement for sales and CS, and a channel plan. Use for a product launch, feature launch, release communication or launch planning.
 ---
 
-# Launch-Kit
+# Launch kit
 
-## Auslöser
-Pro Release, spätestens 3 Wochen vor dem Termin (Tier 1) bzw. 1 Woche (Tier 2/3).
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Per release; at least three weeks before the date for tier 1, one week for tiers 2 and 3.
 
 ## Inputs
-- Release-Notes / Produktspezifikation
+
+- Release notes or product specification
 - `05-product-roadmap.md`, `02-positioning-messaging.md`, `01-icp-personas.md`, `04-proof-library.md`
-- Relevante Wettbewerberprofile
+- Relevant competitor profiles
 
-## Schritte
-1. **Tier bestimmen**: 1 = neue Kategorie oder großes Produkt; 2 = wichtige Funktion für ein Segment; 3 = Verbesserung. Begründen.
-2. Botschaft ableiten: Welches Problem, für wen, welcher Nutzen, welche Säule wird gestärkt?
-3. Assets je nach Tier erstellen (siehe Output).
-4. Vertriebsrelevanz: Welche offenen Deals profitieren? Welche Einwände entfallen?
-5. Mit `messaging-check` gegenprüfen.
+## Steps
 
-## Qualitätsregeln
-- Keine Funktion versprechen, die nicht im Release ist.
-- Nutzen vor Funktion; Kundensprache aus `voice-of-customer` nutzen.
+1. **Set the tier:** 1 = new category or major product; 2 = an important capability for one segment; 3 = an improvement. Give the reason.
+2. Derive the message: which problem, for whom, which benefit, which pillar it strengthens.
+3. Create the assets for the tier (see output).
+4. Sales relevance: which open deals benefit? Which objections fall away?
+5. Check against `messaging-check`.
+
+## Quality rules
+
+- Never promise a capability that isn't in the release.
+- Benefit before feature; use customer language from `voice-of-customer`.
 
 ## Output
-`outputs/launch-kit/JJJJ-MM-TT-<release>.md`
+
+`outputs/launch-kit/YYYY-MM-DD-<release>.md`
 
 ```
-## Tier und Begründung
-## Botschaft in einem Satz · Säule
-## Für den Vertrieb: Pitch in 3 Sätzen, betroffene Deals, Einwände
-## Für CS: Was Bestandskunden wissen müssen
-## Für Marketing: Kanalplan (Tier 1: Website, PR, Kampagne, Webinar; Tier 2: Blog, E-Mail; Tier 3: Release-Notes)
-## FAQ (intern / extern)
-## Erfolgsmessung
+## Tier and reasoning
+## Message in one sentence · pillar
+## For sales: pitch in three sentences, affected deals, objections
+## For CS: what existing customers need to know
+## For marketing: channel plan (tier 1: website, PR, campaign, webinar; tier 2: blog, email; tier 3: release notes)
+## FAQ (internal / external)
+## How we measure success
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM und Produktverantwortliche.
+**Level 2:** PMM lead and product owner. Run the Compass first (quick check with `messaging-check`).

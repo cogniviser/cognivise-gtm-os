@@ -1,31 +1,36 @@
-# Positionierungs-Workshop
+# Positioning workshop
 
-## Teilnehmende (max. 8)
-Geschäftsführung, Vertriebsleitung, 1–2 erfahrene Vertriebler, Produktleitung, Marketing, Customer Success, Senior PMM (Moderation).
+## Participants (max. 8)
 
-## Vorbereitung (1 Woche vorher)
-- Versand: Synthese der Kundenforschung, ICP-Entwurf, Wettbewerberprofile, Belegliste
-- Jede Person beantwortet vorab schriftlich: „Was würde unser bester Kunde tun, wenn es uns nicht gäbe?“ und „Was können nur wir?“
-- Antworten anonym sammeln und Unterschiede sichtbar machen – sie sind der eigentliche Workshop-Stoff
+Leadership, head of sales, 1–2 experienced reps, head of product, marketing, customer success, PMM lead (facilitator).
 
-## Ablauf (4 Stunden)
-| Zeit | Block | Ergebnis |
+## Preparation (one week ahead)
+
+- Send out: customer research synthesis, ICP draft, competitor profiles, proof list.
+- Everyone answers in writing beforehand: "What would our best customer do if we didn't exist?" and "What can only we do?"
+- Collect the answers anonymously and make the differences visible. They are the real material of the workshop.
+
+## Agenda (four hours)
+
+| Time | Block | Result |
 |---|---|---|
-| 0:00 | Ziel und Spielregeln: Wir positionieren für die besten Kunden, nicht für alle | Einigung auf Ziel |
-| 0:15 | Kundenstimme: 10 Kernzitate, Auslöser, Alternativen | gemeinsames Bild |
-| 0:45 | 1 · Wettbewerbsalternativen | priorisierte Liste |
-| 1:15 | 2 · Einzigartige Eigenschaften | Liste mit Beleg |
-| 1:45 | Pause | |
-| 2:00 | 3 · Wert (Eigenschaft → Nutzen → Beleg) | 3–5 Wertthemen |
-| 2:30 | 4 · Für wen dieser Wert am meisten zählt | Segment |
-| 2:50 | 5 · Marktkategorie und Strategie | Kategorie + Begründung |
-| 3:20 | Kernaussage und Säulen skizzieren | Entwurf |
-| 3:45 | Offene Fragen, Tests, nächste Schritte | Owner und Termine |
+| 0:00 | Goal and ground rules: we position for the best customers, not for everyone | agreement on the goal |
+| 0:15 | Customer voice: ten key quotes, triggers, alternatives | a shared picture |
+| 0:45 | 1 · Competitive alternatives | prioritized list |
+| 1:15 | 2 · Unique attributes | list with proof |
+| 1:45 | Break | |
+| 2:00 | 3 · Value (attribute → benefit → proof) | 3–5 value themes |
+| 2:30 | 4 · Who cares most about this value | segment |
+| 2:50 | 5 · Market category and strategy | category and reasoning |
+| 3:20 | Sketch the core message and pillars | draft |
+| 3:45 | Open questions, tests, next steps | owners and dates |
 
-## Regeln für die Moderation
-- Erst Alternativen, dann Eigenschaften – nie umgekehrt.
-- Bei Streit: zurück zu Kundenzitaten und Daten.
-- Keine Formulierungsarbeit im Workshop; Texte entstehen danach.
+## Rules for the facilitator
 
-## Nach dem Workshop (48 Stunden)
-Entwurf `02-positioning-messaging.md`, Test planen, Freigabetermin.
+- Alternatives first, then attributes. Never the other way round.
+- When people disagree: go back to customer quotes and data.
+- No wordsmithing in the workshop. The copy is written afterwards.
+
+## After the workshop (48 hours)
+
+Draft of `02-positioning-messaging.md`, a test plan and an approval date.

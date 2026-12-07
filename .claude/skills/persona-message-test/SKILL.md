@@ -1,38 +1,44 @@
 ---
 name: persona-message-test
-description: Testet Botschaften, Headlines oder Kampagnentexte gegen die Personas aus dem Buying Center und simuliert deren Reaktion als Vorab-Test. Verwenden bei Messaging-Test, A/B-Vorauswahl von Headlines oder "wie wirkt das auf CFO/IT/Champion".
+description: Tests messages, headlines or campaign copy against the personas of the buying group and simulates their reaction as a pre-test. Use for message testing, pre-selecting headlines for an A/B test, or "how does this land with the CFO, IT or the champion".
 ---
 
-# Persona-Message-Test
+# Persona message test
 
-## Auslöser
-Vor Kampagnen, Launches oder Website-Änderungen, wenn mehrere Varianten zur Auswahl stehen.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Before campaigns, launches or website changes, when several variants are on the table.
 
 ## Inputs
-- 2–5 Varianten der Botschaft
-- `01-icp-personas.md` (Ziele, Sorgen, Einwände je Rolle)
-- `voice-of-customer`-Outputs (echte Kundensprache)
 
-## Schritte
-1. Für jede relevante Persona die Variante aus deren Sicht lesen: Verstehe ich in 5 Sekunden, was es ist? Ist es für mich relevant? Glaube ich es? Was fehlt?
-2. Je Variante und Persona Klarheit, Relevanz und Glaubwürdigkeit (1–5) mit kurzer Begründung bewerten.
-3. Stärkste Variante je Persona und gesamt benennen; eine verbesserte Variante vorschlagen.
+- 2–5 variants of the message
+- `01-icp-personas.md` (goals, concerns, objections per role)
+- `voice-of-customer` outputs (real customer language)
 
-## Qualitätsregeln
-- **Simulation ersetzt keinen echten Test.** Ergebnis immer als Vorauswahl kennzeichnen und einen echten Test empfehlen (Kundeninterviews, A/B-Test, Message-Testing-Panel).
-- Bewertungen an konkreten Persona-Merkmalen festmachen, nicht an Geschmack.
+## Steps
+
+1. For each relevant persona, read the variant from their point of view: Do I understand within five seconds what this is? Is it relevant to me? Do I believe it? What's missing?
+2. Score clarity, relevance and credibility (1–5) per variant and persona, with a short reason.
+3. Name the strongest variant per persona and overall; propose an improved variant.
+
+## Quality rules
+
+- **A simulation doesn't replace a real test.** Always label the result as a pre-selection and recommend a real test (customer interviews, A/B test, message-testing panel).
+- Tie every score to concrete persona traits, not taste.
 
 ## Output
-`outputs/persona-message-test/JJJJ-MM-TT-<thema>.md`
+
+`outputs/persona-message-test/YYYY-MM-DD-<topic>.md`
 
 ```
-| Variante | Persona | Klarheit | Relevanz | Glaubwürdigkeit | Begründung |
-## Empfehlung
-## Verbesserte Variante
-## Vorschlag für den echten Test
+| Variant | Persona | Clarity | Relevance | Credibility | Reason |
+## Recommendation
+## Improved variant
+## Proposal for the real test
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-PMM entscheidet, welche Varianten in den echten Test gehen.
+**Level 0.** Run the Compass first (quick check with `messaging-check`). PMM decides which variants go into the real test.

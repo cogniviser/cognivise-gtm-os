@@ -1,70 +1,81 @@
 ---
 name: icp-builder
-description: Erstellt 01-icp-personas.md - ICP aus den besten Kunden mit CRM-Belegen, Situation und Auslösern, getrennte Werte für Passung und Kaufbereitschaft, Anti-ICP, Brückenkopf-Segment, fünf Einsichten zur Kaufentscheidung, Kaufaufgaben, Wechselkräfte und qualitative Personas aus Käuferinterviews. Verwenden bei ICP, Zielkunden definieren, Buyer Personas, Buying Center, Segmentierung, ICP-Scoring oder "wer ist unser bester Kunde".
+description: Builds 01-icp-personas.md - an ICP drawn from the best customers with CRM evidence, situation and triggers, separate scores for fit and buying readiness, an anti-ICP, a beachhead segment, five buying insights, buying jobs, forces of switching and qualitative personas from buyer interviews. Use for ICP, defining target customers, buyer personas, buying groups, segmentation, ICP scoring or "who is our best customer".
 ---
 
-# ICP, Kaufentscheidung und Buying Center
+# ICP, buying decision and buying group
 
-Zwei Fragen, zwei Datenquellen:
-- **Wer passt am besten?** → aus CRM-Daten der besten Kunden (Teil A der Vorlage)
-- **Wie und warum kaufen sie?** → aus Interviews mit echten Käufern (Teil B und C)
+Two questions, two data sources:
 
-Ein ICP nur aus Daten bleibt flach, Personas nur aus Workshops sind erfunden. Beides zusammen ergibt die Vorlage `knowledge-core/01-icp-personas.md`.
+- **Who fits best?** From CRM data on the best customers (part A of the template).
+- **How and why do they buy?** From interviews with real buyers (parts B and C).
+
+An ICP built from data alone stays flat. Personas built in workshops alone are invented. Together they fill `knowledge-core/01-icp-personas.md`.
+
+Read `knowledge-core/governance.md` first.
 
 ## Inputs
-- CRM-Export 12–24 Monate: gewonnene, verlorene, „keine Entscheidung“ und abgewanderte Deals mit Branche, Größe, Region, Quelle, Deal-Größe, Zyklusdauer, Wettbewerber, Verlustgrund; Bestandskunden mit Umsatz, Ausbau, Kündigung, Supportaufwand
-- Synthese aus `customer-research` und mindestens 6–10 Käuferinterviews (Leitfaden: [references/buyer-interview.md](references/buyer-interview.md))
-- Win/Loss-Ergebnisse, Call-Transkripte, Signale aus Outbound-Tests
-- `00-company.md` (Strategie: wo wir spielen und wo bewusst nicht)
 
-## Schritte
+- CRM export for 12–24 months: won, lost, "no decision" and churned deals with industry, size, region, source, deal size, cycle length, competitor and loss reason; existing customers with revenue, expansion, cancellation and support load
+- The synthesis from `customer-research` and at least 6–10 buyer interviews (guide: [references/buyer-interview.md](references/buyer-interview.md))
+- Win/loss results, call transcripts, signals from outbound tests
+- `00-company.md` (strategy: where we play and where we deliberately don't)
 
-### Teil A · Wer passt
-1. **„Beste Kunden“ definieren**, bevor Daten ausgewertet werden: schneller Abschluss, schneller erster Nutzen, Ausbau, keine Kündigung, referenzbereit, normaler Supportaufwand. Nicht nur nach Umsatz.
-2. **Die zehn Besten benennen.** Vertrieb, CS und Marketing nennen je 5–10 Kunden; Schnittmenge mit den Kennzahlen abgleichen. Pro Kunde: warum, Auslöser, Gemeinsamkeiten.
-3. **Merkmale testen.** 20–40 Kandidaten (Branche, Größe, Systeme, Reifegrad, Organisationsform, Eigentümer, Wachstum) gegen Win-Rate, Zyklus, Bindung vergleichen. Behalten, was die Besten deutlich unterscheidet. Ziel: **3–5 beobachtbare Muss-Merkmale**.
-4. **Situation beschreiben**, nicht nur Firmografie: In welcher Lage ist ein Unternehmen, wenn wir besonders wertvoll sind?
-5. **Auslöser und Signale.** Was ging den Käufen voraus? Für jeden Auslöser: wie man ihn von außen sieht, mit welchem Tool, in welchem Zeitfenster.
-6. **Passung und Kaufbereitschaft getrennt bewerten**, Ausschlussregeln festlegen, Matrix Aktivieren / Pflegen / Beobachten / Aussortieren, Tiers mit Schwellen.
-7. **Anti-ICP mit Alternative.** Wer kauft, wird aber nicht erfolgreich? Beleg aus Daten und eine Empfehlung, was diese Interessenten stattdessen tun sollen.
-8. **Brückenkopf wählen.** Das engste Segment, in dem wir mit Referenzen untereinander dominieren können – abgestimmt mit „wo wir spielen“ in 00.
+## Steps
 
-### Teil B · Wie gekauft wird
-9. **Die Kaufentscheidung konkret formulieren**, die wir beeinflussen wollen.
-10. **Fünf Einsichten** aus den Interviews verdichten: auslösende Priorität, Erfolgsfaktoren, wahrgenommene Hürden, Entscheidungskriterien, Kaufweg. Jede mit wörtlichen Belegen.
-11. **Kaufaufgaben** zuordnen: Problem erkennen, Lösungen erkunden, Anforderungen festlegen, Anbieter auswählen, absichern, Konsens herstellen. Pro Aufgabe: Beteiligte, Quellen, unser Asset, Lücke.
-12. **Wechselkräfte und Default** aus `customer-research` übernehmen oder ergänzen.
-13. **DACH-Formalien** erfassen: IT-Sicherheitsfragebogen, AVV, Betriebsrat, Einkauf, Ausschreibungsgrenzen, Budgetzyklus.
+### Part A · Who fits
 
-### Teil C · Wer im Buying Center was braucht
-14. **Rollen mit unterschiedlicher Kaufeinsicht** bestimmen (meist 3–5). Zwei Rollen mit gleichen Einsichten sind eine Persona.
-15. **Persona-Profil** je Rolle nach Vorlage: Auslöser, Erfolg, Hürden, Kriterien, Rolle im Kaufweg, Skepsis-Profil, Champion-Eignung, Quellen, Sprachbank, Einwände, Bedarf je Kaufaufgabe, eine Szene aus dem Alltag.
-16. **Mit dem Vertrieb prüfen**: 45 Minuten, drei Reps. Frage: „Erkennt ihr eure letzten fünf Deals wieder? Was fehlt?“
+1. **Define "best customers"** before analyzing data: fast close, fast first value, expansion, no churn, willing to be a reference, normal support load. Not revenue alone.
+2. **Name the top ten.** Sales, CS and marketing each name 5–10 customers; match the overlap against the metrics. Per customer: why, trigger, what they share.
+3. **Test attributes.** Compare 20–40 candidates (industry, size, systems, maturity, organization, ownership, growth) against win rate, cycle and retention. Keep what clearly separates the best. Target: **3–5 observable must-have attributes**.
+4. **Describe the situation**, not only firmographics: what situation is a company in when we are especially valuable?
+5. **Triggers and signals.** What preceded the purchases? For each trigger: how to see it from outside, with which tool, in which time window.
+6. **Score fit and buying readiness separately.** Set exclusion rules, the activate / nurture / watch / disqualify matrix and tiers with thresholds.
+7. **Anti-ICP with an alternative.** Who buys but doesn't succeed? Evidence from data, and a recommendation for what these prospects should do instead.
+8. **Choose the beachhead.** The narrowest segment where we can dominate, with customers referencing each other, aligned with "where to play" in 00.
 
-## Modus „Laufend nachschärfen“
-Bei neuen Call-Transkripten, Win/Loss-Ergebnissen oder Kampagnenzahlen:
-1. Signale extrahieren: ICP-Merkmale, Auslöser, Kriterien, Einwände, Kundensprache
-2. Mit 01 abgleichen: bestätigt, widerspricht, neu
-3. Hypothesen-Tabelle in Teil D aktualisieren (im Test / bestätigt / verworfen)
-4. Als „Änderungsvorschläge für den Wissenskern“ ausgeben – nie direkt in 01 schreiben
+### Part B · How they buy
 
-## Qualitätsregeln
-- Jedes ICP-Merkmal mit Kennzahl, n und Quelle („Win-Rate 42 % vs. 21 % gesamt, CRM 2025–2026, n = 64“).
-- Konfidenz je Aussage: B (Daten oder ≥ 5 Interviews), I (2–4 Interviews, kleine Stichprobe), A (Annahme). n < 15 je Segment ist höchstens I.
-- **Personas ohne Interviews sind Annahmen** und werden so markiert, nicht als fertig ausgegeben.
-- Keine fiktiven Namen, Fotos, Hobbys. Rollen und Einsichten statt Lebensläufe.
-- Kundensprache wörtlich, kurz, ohne Personennamen. Personenbezogene Daten nur aggregiert.
-- Ausschlussregeln und Anti-ICP fair formulieren: Sie sind eine Empfehlung, keine Abwertung.
+9. **State the buying decision** we want to influence, specifically.
+10. **Five insights** condensed from the interviews: priority initiative, success factors, perceived barriers, decision criteria, buyer's journey. Each with verbatim evidence.
+11. **Map the buying jobs:** problem identification, solution exploration, requirements building, supplier selection, validation, consensus creation. Per job: who is involved, sources, our asset, the gap.
+12. **Forces of switching and the default** from `customer-research`, completed where needed.
+13. **Formal steps** in the buying process: IT security questionnaire, data processing agreement, works council where relevant, procurement, tender thresholds, budget cycle.
+
+### Part C · Who in the buying group needs what
+
+14. **Identify roles with different buying insights** (usually 3–5). Two roles with the same insights are one persona.
+15. **Persona profile** per role, following the template: trigger, success, barriers, criteria, role in the journey, skepticism profile, champion potential, sources, language bank, objections, needs per buying job, a scene from their day.
+16. **Check with sales:** 45 minutes, three reps. Ask: "Do you recognize your last five deals? What's missing?"
+
+## Mode: ongoing refinement
+
+When new call transcripts, win/loss results or campaign numbers arrive:
+
+1. Extract signals: ICP attributes, triggers, criteria, objections, customer language.
+2. Compare with 01: confirms, contradicts, new.
+3. Update the hypotheses table in part D (testing / confirmed / rejected).
+4. Output them as "Proposed changes to the knowledge core". Never write into 01 directly.
+
+## Quality rules
+
+- Every ICP attribute has a metric, n and a source ("win rate 42% vs. 21% overall, CRM 2025–2026, n = 64").
+- Confidence per statement: E (data or ≥ 5 interviews), I (2–4 interviews, small sample), A (assumption). n < 15 per segment is at most I.
+- **Personas without interviews are assumptions** and are labeled as such, never presented as finished.
+- No fictional names, photos or hobbies. Roles and insights, not biographies.
+- Customer language verbatim, short, without names. Personal data only in aggregate.
+- Write exclusion rules and the anti-ICP fairly. They are a recommendation, not a judgment.
 
 ## Output
-Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-01-icp.md` nach der Vorlage `knowledge-core/01-icp-personas.md` (Teile A–D), plus:
-- Merkmalsanalyse (Tabelle aller getesteten Merkmale mit Kennzahlen)
-- Liste der Annahmen mit Plan zur Prüfung (wen interviewen, welche Daten fehlen)
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-01-icp.md` following the template (parts A–D), plus:
 
-Senior PMM mit Vertriebsleitung; Personas zusätzlich mit zwei Reps geprüft.
+- attribute analysis (a table of all tested attributes with metrics)
+- a list of assumptions with a plan to test them (whom to interview, which data is missing)
+
+## Approval
+
+**Level 3:** PMM lead with the head of sales; personas also checked by two reps. Run the Compass first (quick check with `messaging-check`).
 
 ---
-Inspiriert von: Adele Revellas öffentlich beschriebenen „5 Rings of Buying Insight“ (Buyer Persona Institute; Begriff ist eine Marke des Instituts); Gartners öffentlich beschriebenen sechs Buying Jobs; April Dunfords Ansatz „beste Kunden sind die, denen unser besonderer Wert am meisten bedeutet“; Geoffrey Moores Brückenkopf-Segment („Crossing the Chasm“). Skills: `ideal-customer-profile` (phuryn/pm-skills, MIT); `icp-builder` (openclaudia/openclaudia-skills, MIT); `icp-scoring` und `icp-targeting-tiers` (LeadMagic/gtm-skills, MIT) – Ausschlussregeln, Sprachbank, Champion-Merkmale; Idee „Passung und Kaufbereitschaft getrennt“ aus `positioning-icp` (chadboyda/agent-gtm-skills) und Rückfluss aus Calls und Kampagnen aus `context-building` (extruct-ai/gtm-skills) – beide ohne angegebene Lizenz, daher nur als Ideenquelle, kein Text übernommen. Nicht mit den genannten Personen oder Organisationen verbunden.
+Inspired by: Adele Revella's "5 Rings of Buying Insight" as publicly described (Buyer Persona Institute; the term is the institute's trademark); Gartner's six buying jobs as publicly described; April Dunford's idea that the best customers are those who care most about our distinctive value; Geoffrey Moore's beachhead segment ("Crossing the Chasm"). Skills: `ideal-customer-profile` (phuryn/pm-skills, MIT); `icp-builder` (openclaudia/openclaudia-skills, MIT); `icp-scoring` and `icp-targeting-tiers` (LeadMagic/gtm-skills, MIT) for exclusion rules, language bank and champion traits. The ideas of scoring fit and readiness separately (`positioning-icp`, chadboyda/agent-gtm-skills) and of feeding call and campaign insights back (`context-building`, extruct-ai/gtm-skills) come from repositories without a stated license, so they are used as ideas only; no text was taken. Not affiliated with the people or organizations named.

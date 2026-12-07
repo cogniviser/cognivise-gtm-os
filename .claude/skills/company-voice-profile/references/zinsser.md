@@ -1,56 +1,64 @@
-# Schreiben nach Zinsser – Regeln für jeden Text im GTM OS
+# Writing after Zinsser: rules for every text
 
-Diese Regeln übertragen die Grundsätze aus William Zinssers „On Writing Well“ auf B2B-Texte. Eigene Formulierung, keine Zitate. Sie gelten für jeden Skill, der Text erzeugt, und für die Ton-Prüfung in `messaging-check`.
+These rules apply the principles of William Zinsser's "On Writing Well" to B2B texts. Our own wording, no quotes. They apply to every skill that produces text and to the voice check in `messaging-check`. When the output language is not English, apply them to that language.
 
-## Die vier Grundsätze
+## The four principles
 
-1. **Klarheit.** Wer unklar schreibt, hat unklar gedacht. Erst den einen Gedanken finden, dann schreiben.
-2. **Einfachheit.** Das kurze Wort schlägt das lange, das deutsche das englische, das konkrete das abstrakte.
-3. **Kürze.** Jedes Wort muss arbeiten. Was nichts tut, fliegt raus.
-4. **Menschlichkeit.** Ein Mensch schreibt an einen Menschen. Ich-Form, eigene Haltung, eigene Erfahrung.
+1. **Clarity.** Unclear writing comes from unclear thinking. Find the one thought first, then write.
+2. **Simplicity.** The short word beats the long one, the plain word the borrowed one, the concrete word the abstract one.
+3. **Brevity.** Every word has to work. What does nothing goes.
+4. **Humanity.** A person writes to a person. First person, a real stance, real experience.
 
-## Prüfliste für jeden Satz
+## Checklist for every sentence
 
-- **Ein Gedanke pro Satz.** Richtwert: höchstens 15 Wörter, selten mehr als 20.
-- **Verben statt Substantive.** „Wir prüfen“ statt „Durchführung einer Prüfung“.
-- **Aktiv statt passiv.** Wer tut was?
-- **Keine Füllwörter und Weichmacher:** wirklich, genau, eigentlich, grundsätzlich, gewissermaßen, durchaus, sehr, ganz, ziemlich, gewisse, quasi.
-- **Keine Substantivketten.** Drei Fachbegriffe hintereinander sind eine Aufzählung, kein Satz.
-- **Keine Doppelungen.** „Gemeinsam zusammenarbeiten“, „neu innovativ“, „klar und deutlich“.
-- **Gedankenstriche sparsam.** Lieber zwei Sätze als ein Einschub.
-- **Konkret statt allgemein.** Eine Szene, eine Zahl, ein Beispiel statt einer Kategorie.
-- **Kein Jargon, den der Leser nicht selbst benutzt.** GTM, PMM und Win-Rate ja, Buzzwords nein.
+- **One thought per sentence.** Rule of thumb: at most 15 words, rarely more than 20.
+- **Verbs, not nouns.** "We check" instead of "the performance of a check".
+- **Active, not passive.** Who does what?
+- **No fillers or hedges:** really, very, quite, actually, basically, essentially, somewhat, rather, kind of, in order to.
+- **No noun stacks.** Three technical terms in a row are a list, not a sentence.
+- **No redundancy.** "Collaborate together", "new innovation", "end result".
+- **Dashes sparingly.** Two sentences beat one interruption.
+- **Concrete, not general.** A scene, a number, an example instead of a category.
+- **No jargon the reader doesn't use.** GTM, PMM and win rate yes; buzzwords no.
 
-## Natürlich statt konstruiert
+## About the reader, not about us
 
-Kurz heißt nicht abgehackt. Zinsser verlangt Klarheit, keine Werbesprache.
-- **Vollständige Sätze** als Normalfall. Satzfragmente („Auf Zeit.“) höchstens einmal pro Seite.
-- **Antithesen sparsam.** Das Muster „Nicht X. Sondern Y.“ wirkt einmal stark, in jedem Abschnitt konstruiert und nach KI-Text.
-- **Erklären statt zuspitzen.** Schreiben, wie ein erfahrener Praktiker einem anderen einen Sachverhalt erklärt.
-- **Keine Pauschalurteile** über Alternativen oder Wettbewerber. Das eigene Angebot überzeugt durch seinen Nutzen, nicht durch Abwertung.
-- **Begriffe nicht überdehnen.** „Story“ ist kein Synonym für Positionierung, Kundennutzen oder Marktwissen.
+- Write about the reader's company and situation: "your teams", "your buyers", "your pipeline".
+- Generic statements about "software companies" or "the market" lose the reader. Turn them into the reader's situation.
+- Quotes and examples speak in the reader's own voice ("we", "our").
 
-## Aufbau
+## Natural, not constructed
 
-- **Der erste Satz entscheidet.** Er muss den Leser in den zweiten ziehen: eine Beobachtung, eine Szene, ein Widerspruch.
-- **Einheit.** Eine Perspektive (ich), eine Anrede (Sie oder du), ein Tempus, ein Ton – im ganzen Text.
-- **Das Ende.** Aufhören, wenn alles gesagt ist. Keine Zusammenfassung dessen, was gerade da stand.
+Short does not mean choppy. Zinsser asks for clarity, not ad copy.
 
-## Überarbeiten
+- **Complete sentences** are the norm. Fragments ("For good.") at most once per page.
+- **Antitheses sparingly.** "Not X. But Y." works once. In every section it sounds constructed and machine-written.
+- **Explain rather than sharpen.** Write the way an experienced practitioner explains something to a peer.
+- **No sweeping judgments** about alternatives or competitors. The offer convinces through its value, not by putting others down.
+- **Don't overstretch terms.** "Story" is not a synonym for positioning, customer value or market knowledge.
 
-Der erste Entwurf ist immer zu lang. Beim Überarbeiten:
-1. Jeden Satz fragen: Was tut er? Nichts → streichen.
-2. Jedes Adjektiv fragen: Belegt? Nein → streichen oder durch eine Zahl ersetzen.
-3. Laut lesen. Wo man stolpert, ist der Satz zu lang.
-4. Ziel: 20–30 % kürzer als der Entwurf.
+## Structure
 
-## Vorher / Nachher
+- **The first sentence decides.** It has to pull the reader into the second: an observation, a scene, a contradiction.
+- **Unity.** One point of view, one form of address, one tense, one tone throughout.
+- **The ending.** Stop when everything is said. No summary of what was just written.
 
-| Vorher | Nachher |
+## Revising
+
+The first draft is always too long. When revising:
+
+1. Ask every sentence: what does it do? Nothing: delete it.
+2. Ask every adjective: is it proven? No: delete it or replace it with a number.
+3. Read it aloud. Where you stumble, the sentence is too long.
+4. Target: 20–30% shorter than the draft.
+
+## Before / after
+
+| Before | After |
 |---|---|
-| Bevor zusätzliche Investitionen in Vertrieb, Marketing oder KI wirken, braucht es Klarheit über Ihren Wert und Ihre Zielgruppe. | Mehr Vertrieb hilft Ihnen noch nicht. Erst müssen Wert und Zielgruppe klar sein. |
-| Positionierung, Zielkunden und Story entscheiden, ob Vertrieb und Kampagnen wirken. | Vertrieb und Kampagnen verstärken, was da ist. Ist die Story unklar, verstärken sie die Unklarheit. |
-| Ich arbeite auf Deutsch und Englisch, auch mit internationalen Führungsteams. | Auf Deutsch und Englisch, auch mit internationalen Führungsteams. |
+| Before additional investments in sales, marketing or AI can be effective, clarity about your value and your target audience is required. | More sales won't help you yet. First, your value and your audience need to be clear. |
+| As software businesses grow, go-to-market becomes more complex. | As your company grows, more people need to understand your product, your customers and your market. |
+| We offer a comprehensive solution for the optimization of processes. | Your team closes the month in three days instead of eight. |
 
 ---
-Inspiriert von William Zinssers „On Writing Well“ (1976, zahlreiche Neuauflagen). Eigene Übertragung auf deutsche B2B-Texte.
+Inspired by William Zinsser, "On Writing Well" (1976, many later editions). Our own adaptation to B2B texts.

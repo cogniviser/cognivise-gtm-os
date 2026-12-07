@@ -1,48 +1,54 @@
 ---
 name: battlecard-update
-description: Erstellt oder aktualisiert eine Battlecard gegen einen Wettbewerber auf Basis von Wettbewerberprofil, Radar und Win/Loss. Verwenden bei Battlecard, Wettbewerbsvergleich für den Vertrieb oder "wie gewinnen wir gegen X".
+description: Creates or updates a one-page battlecard against a competitor, based on the competitor profile, the radar and win/loss evidence. Use for a battlecard, a competitive comparison for sales, or "how do we win against X".
 ---
 
-# Battlecard-Update
+# Battlecard update
 
-## Auslöser
-Nach einem Radar-Signal mit hoher Relevanz, nach dem monatlichen Win/Loss-Review oder auf Anfrage.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+After a high-relevance radar signal, after the monthly win/loss review, or on request.
 
 ## Inputs
+
 - `knowledge-core/03-competitors/<name>.md`
-- Neueste Outputs aus `outputs/competitive-radar/` und `outputs/win-loss-analysis/`
+- Latest outputs in `outputs/competitive-radar/` and `outputs/win-loss-analysis/`
 - `02-positioning-messaging.md`, `04-proof-library.md`
-- Bisherige Battlecard (falls vorhanden)
+- The previous battlecard, if any
 
-## Schritte
-1. Was hat sich seit der letzten Version geändert? Nur diese Teile anpassen.
-2. Battlecard in fester Struktur aufbauen (siehe Output), maximal 1 Seite.
-3. „Wie wir gewinnen“ ausschließlich aus Win/Loss-Belegen ableiten.
-4. Einwände des Wettbewerbers mit kurzer, belegter Antwort; Gegenfragen für Discovery ergänzen.
-5. Fallen markieren: Aussagen, die der Vertrieb **nicht** machen soll (nicht belegbar, rechtlich heikel).
+## Steps
 
-## Qualitätsregeln
-- Fair und faktenbasiert, keine Abwertung.
-- Jede Behauptung über den Wettbewerber mit Quelle und Datum.
-- In 2 Minuten lesbar.
+1. What changed since the last version? Update only those parts.
+2. Build the battlecard in the fixed structure below, one page at most.
+3. Derive "When we win" from win/loss evidence only.
+4. Answer the competitor's claims briefly and with proof; add discovery questions.
+5. Flag traps: statements sales should **not** make (unprovable, legally sensitive).
+
+## Quality rules
+
+- Fair and fact-based, no disparagement.
+- Every statement about the competitor has a source and a date.
+- Readable in two minutes.
 
 ## Output
-`outputs/battlecard-update/JJJJ-MM-TT-<wettbewerber>.md`
+
+`outputs/battlecard-update/YYYY-MM-DD-<competitor>.md`
 
 ```
-# Battlecard: [Wir] vs. [Wettbewerber] · Stand [Datum] · Version [n]
-## In 30 Sekunden
-## Wann wir gewinnen (Belege)
-## Wann wir verlieren (ehrlich)
-## Ihre Stärken – und wie wir damit umgehen
-## Einwände und Antworten
-| Sie sagen | Wir sagen | Beleg |
-## Discovery-Fragen, die unsere Stärken sichtbar machen
-## Nicht sagen
-## Änderungen gegenüber der letzten Version
+# Battlecard: [us] vs. [competitor] · as of [date] · version [n]
+## In 30 seconds
+## When we win (evidence)
+## When we lose (honestly)
+## Their strengths, and how we handle them
+## Objections and answers
+| They say | We say | Proof |
+## Discovery questions that surface our strengths
+## Don't say
+## Changes since the last version
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM, danach Verteilung über das Enablement-Tool oder CRM.
+**Level 2:** PMM lead. Run the Compass first (quick check with `messaging-check`). Then distribute through the enablement tool or CRM.

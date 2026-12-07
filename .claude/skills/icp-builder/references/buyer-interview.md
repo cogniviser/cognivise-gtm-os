@@ -1,63 +1,67 @@
-# Käuferinterview für ICP und Personas
+# Buyer interview for ICP and personas
 
-Ziel: herausfinden, **wie und warum** eine konkrete Kaufentscheidung gefallen ist. Nicht: Meinungen zum Produkt sammeln.
+Goal: find out **how and why** a specific buying decision was made. Not: collect opinions about the product.
 
-## Wen interviewen
-- 3–5 Käufer, die in den letzten 6 Monaten **gekauft** haben
-- 2–3, die sich für einen **anderen Anbieter** entschieden haben
-- 2–3, die beim **Status quo** geblieben sind
-- Möglichst die Person, die die Entscheidung vorangetrieben hat, nicht nur den Nutzer
-- Durchführung durch PMM oder neutrale Person, nicht durch den Account Owner
+## Whom to interview
 
-Ab etwa 6–8 Interviews je Persona wiederholen sich die Muster. Dann aufhören.
+- 3–5 buyers who **bought** in the last six months
+- 2–3 who chose **another vendor**
+- 2–3 who stayed with the **status quo**
+- Ideally the person who drove the decision, not only the user
+- Run by PMM or a neutral person, not by the account owner
 
-## Gesprächsregeln
-1. Über ihr Leben und ihre Entscheidung sprechen, nicht über unsere Idee.
-2. Nach Vergangenem und Konkretem fragen („Was ist dann passiert?“), nicht nach Zukunft und Meinung („Würden Sie …?“).
-3. Wenig reden, viel zuhören. Nachfragen statt erklären.
-4. Komplimente ignorieren, Fakten suchen: Was haben sie getan, wen gefragt, was hat es gekostet?
-5. Bei jeder Antwort mindestens einmal tiefer: „Was meinen Sie mit …?“, „Woran haben Sie das gemerkt?“
-6. Nie verkaufen, nie Einwände entkräften.
+After about 6–8 interviews per persona, patterns repeat. Stop there.
 
-## Ablauf (45 Minuten)
+## Rules for the conversation
 
-**Einstieg (5 Min.)** – Zweck, Aufzeichnung mit Einwilligung, Anonymität zusichern.
+1. Talk about their life and their decision, not about our idea.
+2. Ask about the past and the specific ("What happened next?"), not the future and opinions ("Would you …?").
+3. Talk little, listen a lot. Ask follow-ups instead of explaining.
+4. Ignore compliments, look for facts: what did they do, whom did they ask, what did it cost?
+5. Go one level deeper on every answer: "What do you mean by …?", "How did you notice?"
+6. Never sell, never counter objections.
 
-**Der Auslöser (10 Min.)** – auslösende Priorität
-- Wann haben Sie zum ersten Mal gedacht, dass sich etwas ändern muss? Was war da los?
-- Was ist passiert, dass es genau dann dringend wurde und nicht ein Jahr früher?
-- Was hätte passieren müssen, damit Sie es weiter so gemacht hätten wie bisher?
+## Agenda (45 minutes)
 
-**Das erwartete Ergebnis (5 Min.)** – Erfolgsfaktoren
-- Woran wollten Sie erkennen, dass sich die Investition lohnt?
-- Was hätte Ihnen persönlich ein gutes Ergebnis gebracht?
+**Opening (5 min):** purpose, recording with consent, anonymity assured.
 
-**Die Suche (10 Min.)** – Kaufweg
-- Wie sind Sie vorgegangen? Wen haben Sie zuerst gefragt?
-- Welche Quellen haben Sie genutzt (Kollegen, Analysten, Bewertungsportale, Messen, Partner)?
-- Wer kam wann dazu? Wer hätte das Projekt stoppen können?
-- Welche formalen Schritte gab es (IT-Sicherheit, Datenschutz, Betriebsrat, Einkauf)?
+**The trigger (10 min):** priority initiative
+- When did you first think something had to change? What was going on?
+- What happened that made it urgent right then, and not a year earlier?
+- What would have had to happen for you to keep doing it the old way?
 
-**Die Bedenken (8 Min.)** – wahrgenommene Hürden
-- Was hat Sie zögern lassen, an der Lösungsart oder an einzelnen Anbietern?
-- Welche Zweifel hatten andere im Team? Wie wurden sie ausgeräumt?
-- Gab es einen Moment, in dem das Projekt fast gescheitert wäre?
+**The expected result (5 min):** success factors
+- How did you want to recognize that the investment paid off?
+- What would a good result have meant for you personally?
 
-**Die Entscheidung (7 Min.)** – Entscheidungskriterien
-- Welche Optionen standen am Ende zur Wahl, inklusive „nichts tun“?
-- Was hat den Ausschlag gegeben? Was war Ihnen weniger wichtig als gedacht?
-- Wie haben Sie die anderen überzeugt?
+**The search (10 min):** buyer's journey
+- How did you go about it? Whom did you ask first?
+- Which sources did you use (colleagues, analysts, review sites, AI assistants, events, partners)?
+- Who joined when? Who could have stopped the project?
+- Which formal steps were there (IT security, data protection, works council, procurement)?
 
-**Abschluss** – Wen sollten wir noch fragen? Dürfen wir uns bei Rückfragen melden?
+**The concerns (8 min):** perceived barriers
+- What made you hesitate, about the type of solution or about individual vendors?
+- What doubts did others on the team have? How were they resolved?
+- Was there a moment when the project almost failed?
 
-## Auswertung je Interview
-| Einsicht | Kernaussage | Wörtliches Zitat (kurz) | Rolle | Ergebnis (gewonnen / verloren / Status quo) |
+**The decision (7 min):** decision criteria
+- Which options were on the table at the end, including "do nothing"?
+- What tipped the balance? What mattered less than you expected?
+- How did you convince the others?
+
+**Close:** Whom else should we ask? May we get back to you with questions?
+
+## Analysis per interview
+
+| Insight | Key statement | Verbatim quote (short) | Role | Outcome (won / lost / status quo) |
 |---|---|---|---|---|
 
-Danach je Persona über alle Interviews verdichten: Was kommt in mindestens der Hälfte vor (B)? Was nur zwei- bis dreimal (I)?
+Then condense per persona across all interviews: what appears in at least half (E)? What only two or three times (I)?
 
-## Datenschutz
-Einwilligung zur Aufzeichnung dokumentieren, Transkripte nur in freigegebenen Systemen, in Outputs keine Personennamen, Löschfrist festlegen (siehe `docs/governance.md`).
+## Data protection
+
+Document consent to record, keep transcripts in approved systems only, no personal names in outputs, set a deletion date (see `knowledge-core/governance.md`).
 
 ---
-Inspiriert von Adele Revellas öffentlich beschriebener Interviewmethode (Buyer Persona Institute) und Rob Fitzpatricks Regeln aus „The Mom Test“ sowie dem Skill `mom-test` (wondelai/skills, MIT). Eigene Formulierung.
+Inspired by Adele Revella's interview method as publicly described (Buyer Persona Institute), Rob Fitzpatrick's rules in "The Mom Test" and the skill `mom-test` (wondelai/skills, MIT). Our own wording.

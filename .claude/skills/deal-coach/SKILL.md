@@ -1,44 +1,50 @@
 ---
 name: deal-coach
-description: Bereitet einen konkreten Deal vor oder nach - Story für das Buying Center, Einwände, Wettbewerber, nächste Schritte - auf Basis von CRM, Calls und Wissenskern. Verwenden bei Dealvorbereitung, Einwandbehandlung oder "wie gewinnen wir Account X".
+description: Prepares or debriefs a specific deal - the story for each member of the buying group, objections, competitors and next steps - based on the CRM, calls and the knowledge core. Use for deal prep, objection handling or "how do we win account X".
 ---
 
-# Deal-Coach
+# Deal coach
 
-## Auslöser
-Auf Anfrage eines Vertriebsmitarbeitenden vor einem wichtigen Termin oder nach einem Call.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+On request from a rep, before an important meeting or after a call.
 
 ## Inputs
-- Deal im CRM (Stage, Betrag, Kontakte und Rollen, Wettbewerber, Notizen)
-- Transkripte der bisherigen Calls
-- `01-icp-personas.md`, `02-positioning-messaging.md`, `03-competitors/`, `04-proof-library.md`, aktuelle Battlecard
 
-## Schritte
-1. Deal-Lage zusammenfassen: Auslöser, Schmerz in Worten des Kunden, Entscheidungsprozess, Buying Center, Risiken.
-2. Je Rolle im Buying Center: Was ist ihr wichtigstes Ziel, welche Säule und welcher Beleg passen?
-3. Gefallene und erwartbare Einwände mit Antwort und Beleg.
-4. Wettbewerbssituation mit Verweis auf die Battlecard.
-5. Nächste Schritte und 3 Discovery-Fragen für den nächsten Termin.
+- The deal in the CRM (stage, amount, contacts and roles, competitor, notes)
+- Transcripts of previous calls
+- `01-icp-personas.md`, `02-positioning-messaging.md`, `03-competitors/`, `04-proof-library.md`, the current battlecard
 
-## Qualitätsregeln
-- Nur Belege mit Status „freigegeben“ für kundengerichtete Aussagen.
-- Keine Roadmap-Versprechen, die laut `05-product-roadmap.md` nicht genannt werden dürfen.
-- Lücken im Deal (fehlender Economic Buyer, unklarer Prozess) klar benennen.
+## Steps
+
+1. Summarize the deal: trigger, pain in the customer's words, decision process, buying group, risks.
+2. For each role in the buying group: what is their main goal, which pillar and which proof fit?
+3. Objections raised and to be expected, with answer and proof.
+4. The competitive situation, with a pointer to the battlecard.
+5. Next steps and three discovery questions for the next meeting.
+
+## Quality rules
+
+- Customer-facing statements use proof with status "approved" only.
+- No roadmap promises that `05-product-roadmap.md` doesn't allow.
+- Name the gaps in the deal clearly (missing economic buyer, unclear process).
 
 ## Output
-`outputs/deal-coach/JJJJ-MM-TT-<account>.md` (nur intern)
+
+`outputs/deal-coach/YYYY-MM-DD-<account>.md` (internal only)
 
 ```
-## Lage in 5 Sätzen
-## Buying Center
-| Rolle | Ziel | Säule | Beleg | Status im Deal |
-## Einwände und Antworten
-## Wettbewerb
-## Risiken und Lücken
-## Nächste Schritte und Discovery-Fragen
+## The situation in five sentences
+## Buying group
+| Role | Goal | Pillar | Proof | Status in the deal |
+## Objections and answers
+## Competition
+## Risks and gaps
+## Next steps and discovery questions
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Keine formale Freigabe (intern, deal-spezifisch); Vertriebsleitung kann stichprobenartig prüfen.
+**Level 0.** Run the Compass first (quick check with `messaging-check`). No formal approval (internal, deal-specific); the head of sales may spot-check.

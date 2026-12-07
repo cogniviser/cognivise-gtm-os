@@ -1,17 +1,16 @@
 # Outputs
 
-Hier legen die Skills ihre Ergebnisse als Entwurf ab:
+Skills save their results here as drafts:
 
 ```
-outputs/<skill-name>/JJJJ-MM-TT-<thema>.md
+outputs/<skill-name>/YYYY-MM-DD-<topic>.md
 ```
 
-Jeder Output beginnt mit dem Kopf aus `CLAUDE.md` (Skill, Datum, Status, Quellen, Freigabe).
+Every output starts with the standard header from `knowledge-core/governance.md` (skill, date, status, sources, Compass, approval).
 
-- Status `Entwurf` → wartet auf Freigabe
-- Status `Freigegeben` → darf in Zielsysteme (CRM, Slack, Ablage) übertragen werden
+- Status `Draft`: waiting for approval
+- Status `Approved`: may be moved to target systems (CRM, Slack, file storage)
 
-Keine Rohdaten mit Personenbezug in diesem Ordner ablegen.
+Don't store raw personal data in this folder.
 
-
-> In der Blaupause bleibt dieser Ordner leer. Outputs entstehen nur in Installationen (`<firma>-pmm-os`).
+> This folder stays empty in the template. Outputs are created in your own installation.

@@ -1,52 +1,58 @@
 ---
 name: customer-story
-description: Erstellt eine belegte Kundenstory oder Fallstudie für B2B-Software - Interviewleitfaden, Vorher/Nachher, Zahlen mit Freigabe, Fassungen für Website, Vertrieb, LinkedIn und Analysten. Verwenden bei Case Study, Fallstudie, Referenzstory, Success Story, Kundenreferenz oder Anwenderbericht.
+description: Creates an evidenced customer story or case study for B2B software - interview guide, before and after, approved numbers, and versions for website, sales, story bank, LinkedIn and analysts. Use for a case study, reference story, success story or customer reference.
 ---
 
-# Kundenstory
+# Customer story
 
-Eine gute Kundenstory erzählt, wie ein Unternehmen den bequemen Standard hinter sich gelassen hat – mit dem Kunden als Held und dem Anbieter als Begleiter. Sie ist der stärkste Beleg im Wissenskern, wenn sie freigegeben ist.
+A good customer story tells how a company left the comfortable default behind, with the customer as the hero and the vendor as the guide. Once approved, it is the strongest proof in the knowledge core.
 
-## Auslöser
-- Kunde mit messbarem Ergebnis, Referenzbereitschaft laut CS oder `proof-harvest`
-- Lücke in der Story-Bank oder im Analysten-Referenzprogramm
-- Neues Segment ohne Referenz
+Read `knowledge-core/governance.md` first.
+
+## Triggers
+
+- A customer with a measurable result who is willing to be a reference (per CS or `proof-harvest`)
+- A gap in the story bank or the analyst reference program
+- A new segment without a reference
 
 ## Inputs
-- Belegeintrag in `04-proof-library.md` (Status mindestens „angefragt“)
-- CRM-Daten zum Deal, CS-Notizen, Nutzungsdaten (wenn freigegeben)
-- Interview mit dem Kunden (30–45 Minuten), Kern-Story und 02
 
-## Schritte
-1. **Eignung prüfen.** Passt der Kunde zum ICP? Gibt es eine Zahl? Ist die Freigabe realistisch? Wenn nein: als anonyme Story für die Story-Bank planen.
-2. **Interview vorbereiten.** Leitfaden mit vier Blöcken:
-   - Vorher: Wie lief es? Was war der Default? Was hat es gekostet?
-   - Auslöser: Was hat die Suche ausgelöst? Welche Alternativen wurden geprüft?
-   - Entscheidung: Warum diese Wahl? Welche Bedenken gab es?
-   - Nachher: Was ist anders? Welche Zahl belegt es? Was würden Sie anderen raten?
-3. **Interview führen oder auswerten.** Wörtliche Zitate markieren, Zahlen mit Quelle und Zeitraum notieren.
-4. **Story bauen.** Held (Kunde, Rolle) → Default → Auslöser → Wahl → Weg (inkl. Hürden) → Ergebnis → Ausblick. Hürden ehrlich nennen: das schafft Glaubwürdigkeit.
-5. **Fassungen ableiten:**
-   - Website: 400–600 Wörter, Zitat, 3 Zahlen
-   - Vertrieb: 1 Seite, Situation/Lösung/Ergebnis, passende Persona
-   - Story-Bank: 60-Sekunden-Fassung in Stichworten
-   - LinkedIn: kurzer Post aus Kundensicht, Freigabe durch den Kunden
-   - Analysten: Referenzprofil für `analyst-radar`
-6. **Freigabe einholen.** Text, Zitate, Zahlen, Logo – schriftlich, mit Datum. Status in 04 aktualisieren.
+- The proof entry in `04-proof-library.md` (status at least "requested")
+- CRM data on the deal, CS notes, usage data (if approved)
+- An interview with the customer (30–45 minutes), the core story and 02
 
-## Qualitätsregeln
-- Zitate wörtlich, kurz, vom Kunden freigegeben.
-- Zahlen mit Zeitraum und Messmethode; keine Hochrechnungen ohne Kennzeichnung.
-- Keine Herabsetzung des vorherigen Anbieters.
-- DSGVO: Personennamen nur mit Einwilligung; sonst Rolle.
+## Steps
+
+1. **Check suitability.** Does the customer fit the ICP? Is there a number? Is approval realistic? If not, plan an anonymous story for the story bank.
+2. **Prepare the interview.** Four blocks:
+   - Before: How did it work? What was the default? What did it cost?
+   - Trigger: What started the search? Which alternatives were considered?
+   - Decision: Why this choice? What concerns were there?
+   - After: What's different? Which number proves it? What would you advise others?
+3. **Run or analyze the interview.** Mark verbatim quotes; note numbers with source and period.
+4. **Build the story.** Hero (customer, role) → default → trigger → choice → the way there (including obstacles) → result → outlook. Name obstacles honestly; it builds credibility.
+5. **Derive the versions:**
+   - Website: 400–600 words, a quote, three numbers
+   - Sales: one page, situation / solution / result, matching persona
+   - Story bank: a 60-second version in bullets
+   - LinkedIn: a short post from the customer's point of view, approved by the customer
+   - Analysts: a reference profile for `analyst-radar`
+6. **Get approval.** Text, quotes, numbers, logo: in writing, with a date. Update the status in 04.
+
+## Quality rules
+
+- Quotes verbatim, short, approved by the customer.
+- Numbers with period and measurement method; no extrapolation without labeling it.
+- Don't disparage the previous vendor.
+- Personal names only with consent; otherwise the role.
 
 ## Output
-`outputs/customer-story/JJJJ-MM-TT-<kunde-oder-branche>.md` mit allen Fassungen, Interviewnotizen (intern), Freigabestatus und „Änderungsvorschläge für den Wissenskern“ (neuer oder aktualisierter Beleg in 04).
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+`outputs/customer-story/YYYY-MM-DD-<customer-or-industry>.md` with all versions, interview notes (internal), approval status and "Proposed changes to the knowledge core" (new or updated proof in 04).
 
-Kunde (schriftlich), CS-Verantwortliche, Senior PMM.
+## Approval
+
+**Level 3:** the customer (in writing), the CS owner and the PMM lead. Run the Compass first (quick check with `messaging-check`).
 
 ---
-Inspiriert vom Skill `customer-research` und den Fallstudien-Abschnitten in `sales-enablement` (coreyhaines31/marketingskills, MIT) sowie dem Prinzip „Kunde als Held“. Eigene Formulierung.
+Inspired by the skill `customer-research` and the case-study sections in `sales-enablement` (coreyhaines31/marketingskills, MIT), and the principle of the customer as the hero. Our own wording.

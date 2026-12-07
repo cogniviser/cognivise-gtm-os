@@ -1,55 +1,62 @@
 ---
 name: story-bank
-description: Baut und pflegt eine Story-Bank mit kurzen, belegten Geschichten für Vertrieb und CS - 30 Sekunden bis 2 Minuten, je Situation, Persona und Einwand. Verwenden bei Sales Stories, Storytelling im Vertrieb, Anekdoten für Gespräche, Referenzgeschichten, "welche Geschichte erzähle ich, wenn…".
+description: Builds and maintains a story bank of short, evidenced stories for sales and CS - 30 seconds to two minutes, mapped to situation, persona and objection. Use for sales stories, storytelling in sales, anecdotes for calls, reference stories, or "which story do I tell when…".
 ---
 
-# Story-Bank
+# Story bank
 
-Reps erzählen ohnehin Geschichten – die Frage ist, ob sie Deals voranbringen. Ziel ist die kleinste Zahl an Geschichten, die die meisten Gesprächssituationen abdeckt, jede belegt und in eigenen Worten erzählbar.
+Reps tell stories anyway. The question is whether those stories move deals forward. The goal is the smallest number of stories that covers most conversations, each one evidenced and easy to tell in your own words.
 
-## Auslöser
-- Quartalsweise Pflege
-- Neue Kundenstory, neuer Beleg, wiederkehrender Einwand aus `win-loss-analysis`
-- Onboarding neuer Reps
+Read `knowledge-core/governance.md` first.
+
+## Triggers
+
+- Quarterly upkeep
+- A new customer story, new proof, a recurring objection from `win-loss-analysis`
+- Onboarding new reps
 
 ## Inputs
-- `04-proof-library.md`, freigegebene `customer-story`-Outputs
-- Win/Loss, VoC, Call-Transkripte (Zitate nur wörtlich, kurz, mit Quelle)
-- `01-icp-personas.md` (Einwände, Auslöser), Kern-Story
 
-## Story-Typen
-| Typ | Wann | Länge |
+- `04-proof-library.md`, approved `customer-story` outputs
+- Win/loss, VoC, call transcripts (quotes verbatim, short, sourced)
+- `01-icp-personas.md` (objections, triggers), the core story
+
+## Story types
+
+| Type | When | Length |
 |---|---|---|
-| Ursprung | Erstgespräch: „Warum gibt es euch?“ | 30 s |
-| Default-Story | Käufer hält den Status quo für ausreichend | 60 s |
-| Kunde wie Sie | Gleiche Branche oder Größe, ähnlicher Auslöser | 60–90 s |
-| Einwand-Story | Preis, Risiko, Aufwand, „wir bauen selbst“ | 60 s |
-| Wechsel-Story | Kunde kam vom Wettbewerber oder Eigenbau | 90 s |
-| Scheitern und Lernen | Vertrauen durch Ehrlichkeit: was nicht passte | 60 s |
-| Vision | Wo der Kunde in 2 Jahren stehen kann | 2 min |
+| Origin | first call: "Why do you exist?" | 30 s |
+| Default story | the buyer thinks the status quo is good enough | 60 s |
+| A customer like you | same industry or size, similar trigger | 60–90 s |
+| Objection story | price, risk, effort, "we'll build it ourselves" | 60 s |
+| Switching story | the customer came from a competitor or an in-house build | 90 s |
+| Failure and learning | trust through honesty: what didn't fit | 60 s |
+| Vision | where the customer can be in two years | 2 min |
 
-## Schritte
-1. **Sammeln.** Kandidaten aus Belegen, Calls, CS-Notizen. Pro Kandidat: Quelle, Freigabestatus, Segment.
-2. **Auswählen.** Matrix Situation × Persona. Lücken markieren, Doppelungen streichen.
-3. **Strukturieren.** Jede Story: Ausgangslage (Held und Default) → Wendepunkt (Auslöser, Entscheidung) → Ergebnis (Zahl mit Proof-ID) → Brücke zum Gegenüber („Wie ist das bei Ihnen?“).
-4. **Anonymisieren.** Ohne Kundenfreigabe: Branche, Größe, Region statt Name. Keine Personennamen auf Kundenseite.
-5. **Erzählbar machen.** Stichworte statt Fließtext, damit Reps frei erzählen. Ein Satz, den man sich merkt.
-6. **Zuordnen.** Pro Story: Persona, Phase, Einwand, Wettbewerber (falls relevant).
-7. **Prüfen.** Ablaufdaten der Belege, Freigaben, veraltete Produktstände.
+## Steps
 
-## Qualitätsregeln
-- Keine Story ohne Quelle. Erfundene „typische Kunden“ sind verboten.
-- Zahlen nur aus 04, mit Ablaufdatum.
-- Höchstens 12 Stories aktiv. Mehr merkt sich niemand.
-- Der Kunde ist der Held, nicht der Rep und nicht das Produkt.
+1. **Collect.** Candidates from proof, calls and CS notes. Per candidate: source, approval status, segment.
+2. **Select.** A situation × persona matrix. Mark gaps, remove duplicates.
+3. **Structure.** Every story: starting point (hero and default) → turning point (trigger, decision) → result (a number with proof ID) → bridge to the listener ("How is that for you?").
+4. **Anonymize.** Without customer approval: industry, size and region instead of a name. No customer-side personal names.
+5. **Make it tellable.** Bullet points instead of prose, so reps tell it freely. One sentence people remember.
+6. **Map.** Per story: persona, stage, objection, competitor (if relevant).
+7. **Check.** Proof expiry dates, approvals, outdated product states.
+
+## Quality rules
+
+- No story without a source. Invented "typical customers" are not allowed.
+- Numbers only from 04, with expiry date.
+- At most twelve active stories. Nobody remembers more.
+- The customer is the hero, not the rep and not the product.
 
 ## Output
-`outputs/story-bank/JJJJ-MM-TT-story-bank.md`: Matrix, Stories im Stichwortformat, Lückenliste, Änderungsvorschläge für 04.
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2 für die Story-Bank; einzelne Stories erzählen ist Stufe 0**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+`outputs/story-bank/YYYY-MM-DD-story-bank.md`: matrix, stories in bullet form, gap list, proposed changes to 04.
 
-Senior PMM; Stories mit Kundennamen zusätzlich mit Kundenfreigabe laut 04.
+## Approval
+
+**Level 2 for the story bank; telling a single story is level 0.** Run the Compass first (quick check with `messaging-check`). PMM lead; stories with customer names also need customer approval per 04.
 
 ---
-Inspiriert vom öffentlich beschriebenen Fünf-Schritte-Ansatz für Sales Storytelling von Scale Venture Partners („Selling through stories“, 2025) und dem Prinzip „Kunde als Held“. Eigene Formulierung.
+Inspired by the five-step approach to sales storytelling publicly described by Scale Venture Partners ("Selling through stories", 2025) and the principle of the customer as the hero. Our own wording.

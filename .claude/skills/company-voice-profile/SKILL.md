@@ -1,57 +1,63 @@
 ---
 name: company-voice-profile
-description: Erstellt 00-company.md - Steckbrief, Geschäftsmodell und GTM-Motion mit Kennzahlen, Strategie (Diagnose, fünf Entscheidungen, Annahmen), Ursprung und Haltung, Werte als Verhalten, Stimme und Ton je Kontext, Ziele, Entscheidungswege und Rahmenbedingungen - aus Website, Daten, echten Texten und einem Interview mit der Geschäftsführung. Verwenden bei Unternehmensprofil, Strategie erfassen, Brand Voice, Tonalität, Styleguide oder als erster Schritt beim Aufbau des Wissenskerns.
+description: Builds 00-company.md, the file every other skill reads first - profile, business model and GTM motion with numbers, strategy (diagnosis, five choices, assumptions), origin and stance, values as behavior, voice and tone by context, goals, decision rights and constraints. Sources are public data, real texts and a leadership interview. Use for company profile, capturing strategy, brand voice, tone of voice, style guide, or as the first step of building the knowledge core.
 ---
 
-# Unternehmensprofil, Strategie und Tonalität
+# Company profile, strategy and voice
 
-`00-company.md` ist die Datei, die jeder Skill zuerst liest. Ist sie oberflächlich, werden alle Outputs generisch. Deshalb drei Quellen mit klarer Zuständigkeit:
+`00-company.md` is the file every skill reads first. If it is shallow, every output becomes generic. So it draws on three sources, each with a clear job:
 
-| Teil der Vorlage | Quelle | Nie |
+| Part of the template | Source | Never |
 |---|---|---|
-| 1 Steckbrief, 2 Geschäftsmodell, 10 Systeme | öffentliche Quellen, CRM, Finanzen | schätzen ohne Kennzeichnung |
-| 3 Strategie, 4 Ursprung und Haltung, 7 Ziele, 8 Entscheidungen | Interview mit der Geschäftsführung | aus der Website ableiten |
-| 6 Stimme und Ton | echte, erfolgreiche Texte | aus Adjektiven im Meeting |
+| 1 Profile, 2 Business model, 10 Systems | public sources, CRM, finance | estimate without labeling it |
+| 3 Strategy, 4 Origin and stance, 7 Goals, 8 Decisions | interview with leadership | infer from the website |
+| 6 Voice and tone | real texts that worked | adjectives from a meeting |
+
+Read `knowledge-core/governance.md` first.
 
 ## Inputs
-- Website (Start, Produkt, Preise, Über uns, Karriere, Blog), Pitch-, Vertriebs- und Investorendecks, Stellenanzeigen
-- CRM-Kennzahlen (Zyklus, Win-Rate, ACV, Quellen), Finanzbänder, Bindungskennzahlen
-- Texte, die nachweislich gut funktioniert haben; Texte der Gründer; 2–3 gute Vertriebsgespräche
-- Narrativ-Inventar aus `knowledge-core-setup`
-- 60–90 Minuten mit der Geschäftsführung (Leitfaden: [references/strategy-interview.md](references/strategy-interview.md))
 
-## Schritte
-1. **Fakten sammeln** (Teile 1, 2, 9, 10): jede Angabe mit Quelle und Konfidenz B/I/A. Kategorie so, wie Kunden suchen würden. GTM-Motion mit Zahlen: Anteile der Kanäle und Pipeline-Quellen, ACV und Zyklus je Segment, Land-and-Expand-Muster.
-2. **Interview mit der Geschäftsführung vorbereiten**: Fakten, Narrativ-Inventar und Widersprüche vorab zusammenfassen, damit das Gespräch über Entscheidungen geht, nicht über Daten.
-3. **Strategie erfassen** (Teil 3):
-   - Kern: Diagnose → Leitlinie → abgestimmte Maßnahmen
-   - Fünf Entscheidungen: woran wir Gewinnen messen, wo wir spielen (und bewusst nicht), wie wir gewinnen, welche Fähigkeiten, welche Steuerung
-   - „Was müsste wahr sein?“: 3–5 Annahmen mit Prüfweg
-   - Auf schwache Strategie prüfen: Ziele statt Entscheidungen, Floskeln, fehlender Verzicht → nachfragen
-4. **Ursprung und Haltung** (Teil 4): Gründungsgeschichte mit dem Default, gegen den das Unternehmen angetreten ist; Werte nur als beobachtbares Verhalten mit Beispiel aus dem Alltag; was das Unternehmen nicht tut, auch wenn es Umsatz bringt.
-5. **Stimme und Ton aus echten Texten** (Teil 6):
-   - 3–5 Merkmale „Wir sind / Das heißt konkret / Wir sind nicht“, je mit Originalsatz als Beleg
-   - Ton je Kontext (Website, Vertrieb extern und intern, Support, Wettbewerbsvergleich, Analysten, LinkedIn)
-   - Ein Vorher/Nachher-Beispiel, Wortliste mit Gründen, Sprachregeln (Gendern, Anglizismen, Zahlen)
-   - Schreibregeln nach Zinsser übernehmen und an die Stimme anpassen: [references/zinsser.md](references/zinsser.md)
-   - Wenn erfolgreiche Texte das Profil immer wieder auf dieselbe Weise brechen, ist eher das Profil falsch: als offene Frage vorlegen
-6. **Ziele und Entscheidungswege** (Teile 7, 8): nur von der Geschäftsführung, mit Ausgangswert, Owner, Messquelle; wer entscheidet über Positionierung, Preise, Roadmap, Budget, Analysten; Owner je Wissenskern-Datei.
-7. **Lücken und Widersprüche** in Teil 11 sammeln, mit Owner und Termin.
+- Website (home, product, pricing, about, careers, blog), pitch, sales and investor decks, job ads
+- CRM metrics (cycle, win rate, ACV, sources), revenue bands, retention metrics
+- Texts that demonstrably worked; texts written by the founders; 2–3 good sales calls
+- The narrative inventory from `knowledge-core-setup`
+- 60–90 minutes with leadership (guide: [references/strategy-interview.md](references/strategy-interview.md))
 
-## Qualitätsregeln
-- Keine Strategieaussage ohne Quelle aus der Geschäftsführung oder einem freigegebenen Dokument.
-- Werte ohne Verhaltensbeispiel werden gestrichen, nicht geglättet.
-- Widersprüche zwischen Quellen (Website duzt, Deck siezt; Website sagt Plattform, Vertrieb sagt Einzelprodukt) offen benennen.
-- Spannungsfelder in Teil 8 als Hypothese, nie als Bewertung einzelner Personen.
-- Im Wettbewerbskontext: selbstbewusst, fair, belegt.
+## Steps
+
+1. **Collect the facts** (parts 1, 2, 9, 10). Every entry gets a source and a confidence level E/I/A. Name the category the way customers would search for it. Describe the GTM motion with numbers: channel and pipeline-source shares, ACV and cycle by segment, the land-and-expand pattern.
+2. **Prepare the leadership interview.** Summarize facts, narrative inventory and contradictions beforehand, so the conversation is about choices, not data.
+3. **Capture the strategy** (part 3):
+   - Kernel: diagnosis → guiding policy → coherent actions
+   - Five choices: how we measure winning, where we play (and deliberately don't), how we win, which capabilities, which management systems
+   - "What would have to be true?": 3–5 assumptions, each with a way to test it
+   - Check for bad strategy: goals instead of choices, fluff, nothing given up. Then ask again.
+4. **Origin and stance** (part 4): the founding story with the default the company set out to beat; values only as observable behavior with an everyday example; what the company doesn't do, even if it brings revenue.
+5. **Voice and tone from real texts** (part 6):
+   - Set the output language and spelling, and the language per audience.
+   - 3–5 traits as "We are / What that means / We are not", each with an original sentence as evidence.
+   - Tone per context (website, sales external and internal, support, competitive comparison, analysts, LinkedIn).
+   - One before/after example, a word list with reasons, language rules.
+   - Adopt the writing rules in [references/zinsser.md](references/zinsser.md) and adapt them to the voice.
+   - If successful texts keep breaking the profile in the same way, the profile is probably wrong. Raise it as an open question.
+6. **Goals and decision rights** (parts 7, 8): only from leadership, with baseline, owner and data source. Who decides on positioning, pricing, roadmap, budget and analysts. An owner for each knowledge core file.
+7. **Gaps and contradictions** go into part 11, with owner and date.
+
+## Quality rules
+
+- No statement about strategy without a source from leadership or an approved document.
+- Values without a behavioral example are deleted, not polished.
+- Name contradictions between sources openly (the website is informal, the deck formal; the website says platform, sales sells a single product).
+- Tensions in part 8 are hypotheses, never judgments of individual people.
+- In competitive contexts: confident, fair, evidenced.
 
 ## Output
-Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-00-company.md` nach der Vorlage `knowledge-core/00-company.md` (Teile 1–11), plus Interviewnotizen (intern) und Liste offener Fragen.
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the template (parts 1–11), plus interview notes (internal) and a list of open questions.
 
-Geschäftsführung und Senior PMM. Danach Übernahme nach `knowledge-core/00-company.md` (Version 1.0).
+## Approval
+
+**Level 3:** leadership and the PMM lead. Run the Compass first (quick check with `messaging-check`). After approval, move it to `knowledge-core/00-company.md` as version 1.0.
 
 ---
-Inspiriert von: William Zinssers „On Writing Well“ (Schreibregeln); Lafley und Martins öffentlich beschriebener „Strategic Choice Cascade“ („Playing to Win“); Richard Rumelts „Kernel“ aus Diagnose, Leitlinie und abgestimmten Maßnahmen („Good Strategy Bad Strategy“) und dem Skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` / `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) – Wir sind / Wir sind nicht, Stimme vs. Ton; `product-marketing` und Referenz `brand-voice` (coreyhaines31/marketingskills, MIT) – Profil aus Belegen, Vorher/Nachher; `gtm-context` (LeadMagic/gtm-skills, MIT) – GTM-Motion und Kennzahlen im Kontext. Eigene Formulierung. Nicht mit den genannten Personen verbunden.
+Inspired by: William Zinsser, "On Writing Well" (writing rules); Lafley and Martin's "Strategic Choice Cascade" ("Playing to Win"); Richard Rumelt's kernel of diagnosis, guiding policy and coherent actions ("Good Strategy Bad Strategy") and the skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` and `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) for "we are / we are not" and voice vs. tone; `product-marketing` and its `brand-voice` reference (coreyhaines31/marketingskills, MIT) for a profile built from evidence and before/after; `gtm-context` (LeadMagic/gtm-skills, MIT) for GTM motion and metrics. Our own wording. Not affiliated with the people named.

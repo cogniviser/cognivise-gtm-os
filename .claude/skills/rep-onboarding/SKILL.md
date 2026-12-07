@@ -1,39 +1,45 @@
 ---
 name: rep-onboarding
-description: Erstellt einen Onboarding-Plan mit Lernpfad, Pitch-Übungen und Wissenscheck für neue Vertriebs- oder CS-Mitarbeitende aus dem Wissenskern. Verwenden bei Onboarding, Einarbeitung, Ramp-up oder Zertifizierung neuer Reps.
+description: Creates an onboarding plan for new sales or CS hires from the knowledge core - a four-week learning path, pitch exercises, role plays and a knowledge check. Use for onboarding, ramp-up or certifying new reps.
 ---
 
-# Rep-Onboarding
+# Rep onboarding
 
-## Auslöser
-Pro neuer Person in Vertrieb oder Customer Success; erneut nach jedem Messaging-Refresh als Auffrischung.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+For every new person in sales or customer success; again as a refresher after every messaging refresh.
 
 ## Inputs
-- `knowledge-core/` komplett
-- Freigegebene Battlecards und Launch-Kits
-- Rolle und Segment der neuen Person
 
-## Schritte
-1. Lernpfad für 30 Tage nach Woche: Woche 1 Markt, ICP und Story; Woche 2 Produkt und Belege; Woche 3 Wettbewerb und Einwände; Woche 4 Deal-Praxis.
-2. Pro Woche: Lesestoff (Dateien), 1 Übung (z. B. Pitch an CFO aufnehmen), 5 Wissensfragen.
-3. Rollenspiel-Szenarien aus echten (pseudonymisierten) Win/Loss-Fällen.
-4. Abschlusscheck: Elevator Pitch, 3 Einwände, 1 Wettbewerbsvergleich.
+- The full `knowledge-core/`
+- Approved battlecards and launch kits
+- Role and segment of the new person
 
-## Qualitätsregeln
-- Nur freigegebenes Wissen; aktuelle Versionsnummer des Wissenskerns nennen.
-- Übungen an der Rolle und dem Segment der Person ausrichten.
+## Steps
+
+1. A 30-day learning path by week: week 1 market, ICP and story; week 2 product and proof; week 3 competition and objections; week 4 deal practice.
+2. Per week: reading (files), one exercise (e.g. record a pitch to a CFO), five knowledge questions.
+3. Role-play scenarios from real (pseudonymized) win/loss cases.
+4. Final check: elevator pitch, three objections, one competitive comparison.
+
+## Quality rules
+
+- Approved knowledge only; state the current version number of the knowledge core.
+- Match exercises to the person's role and segment.
 
 ## Output
-`outputs/rep-onboarding/JJJJ-MM-TT-<rolle>.md`
+
+`outputs/rep-onboarding/YYYY-MM-DD-<role>.md`
 
 ```
-## Lernpfad (4 Wochen)
-## Übungen und Rollenspiele
-## Wissenscheck mit Lösungen (separater Abschnitt für Führungskraft)
-## Abschlusskriterien
+## Learning path (four weeks)
+## Exercises and role plays
+## Knowledge check with answers (separate section for the manager)
+## Completion criteria
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 1**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Vertriebsleitung und PMM.
+**Level 1:** head of sales and PMM. Run the Compass first (quick check with `messaging-check`).

@@ -1,47 +1,49 @@
-# Interview mit der Geschäftsführung (60–90 Minuten)
+# Leadership interview (60–90 minutes)
 
-Ziel: die Entscheidungen erfassen, die nur die Führung treffen kann. Daten und Website-Inhalte sind vorher gesammelt und werden nur zur Bestätigung gezeigt.
+Goal: capture the choices only leadership can make. Data and website content are collected beforehand and shown only for confirmation.
 
-## Vorbereitung (an die Geschäftsführung, 2 Tage vorher)
-- Einseiter: Fakten aus Teil 1 und 2, drei größte Abweichungen aus dem Narrativ-Inventar, offene Widersprüche
-- Bitte: drei Kunden nennen, die „genau richtig“ sind, und einen, den man heute nicht mehr gewinnen würde
+## Preparation (sent to leadership two days ahead)
 
-## Ablauf
+- A one-pager: facts from parts 1 and 2, the three biggest gaps from the narrative inventory, open contradictions
+- A request: name three customers who are "exactly right" and one you wouldn't want to win today
 
-**1. Ursprung (10 Min.)**
-- Warum gibt es das Unternehmen? Welches Problem haben die Gründer selbst erlebt?
-- Was war damals der Standard, mit dem sich alle abgefunden hatten?
-- Was ist von dieser Gründungsidee heute noch wahr, was nicht mehr?
+## Agenda
 
-**2. Diagnose (15 Min.)**
-- Was ist die eine größte Herausforderung im Markt in den nächsten 2 Jahren?
-- Was hält uns selbst am meisten zurück?
-- Woran würden wir merken, dass wir sie falsch einschätzen?
+**1. Origin (10 min)**
+- Why does the company exist? Which problem did the founders experience themselves?
+- What was the standard back then that everyone had accepted?
+- What is still true of the founding idea today, and what isn't?
 
-**3. Entscheidungen (25 Min.)**
-- Woran messen wir in 3 Jahren, ob wir gewonnen haben? (eine Aussage, keine Liste)
-- Wo spielen wir: Segmente, Regionen, Kanäle, Anwendungsfälle? **Wo bewusst nicht** – und welche Anfrage lehnen wir ab?
-- Warum wählen Kunden uns statt der Alternativen, inklusive „nichts tun“? Was davon kann kein anderer?
-- Welche Fähigkeiten müssen wir dafür haben oder aufbauen?
-- Wie steuern wir das: welche Kennzahl, welches Gremium, welcher Rhythmus?
-- Was müsste wahr sein, damit das aufgeht? Welche Annahme macht Ihnen am meisten Sorgen?
+**2. Diagnosis (15 min)**
+- What is the single biggest challenge in the market over the next two years?
+- What holds us back most?
+- How would we notice that we've misjudged it?
 
-**4. Haltung und Werte (10 Min.)**
-- Wofür stehen wir öffentlich ein, auch wenn es etwas kostet?
-- Nennen Sie eine Situation, in der wir einen Wert gelebt haben, obwohl es unbequem war.
-- Was tun wir nicht, auch wenn es Umsatz bringen würde?
+**3. Choices (25 min)**
+- How will we know in three years that we've won? (One statement, not a list.)
+- Where do we play: segments, regions, channels, use cases? **Where deliberately not**, and which request do we turn down?
+- Why do customers choose us over the alternatives, including "do nothing"? Which part of that can nobody else offer?
+- Which capabilities do we need to have or build?
+- How do we steer it: which metric, which body, which rhythm?
+- What would have to be true for this to work? Which assumption worries you most?
 
-**5. Ziele und Entscheidungswege (10 Min.)**
-- Die drei GTM-Ziele dieses Jahres mit Ausgangswert und Zielwert. Was ist ausdrücklich kein Ziel?
-- Wer entscheidet über Positionierung, Preise, Roadmap, Budget, Analysten?
+**4. Stance and values (10 min)**
+- What do we stand for in public, even when it costs us something?
+- Describe a situation where we lived a value although it was uncomfortable.
+- What don't we do, even if it would bring revenue?
 
-**6. Abschluss (5 Min.)**
-- Was haben wir nicht gefragt, das ein neuer Vertriebsleiter am ersten Tag wissen müsste?
+**5. Goals and decision rights (10 min)**
+- This year's three GTM goals with baseline and target. What is explicitly not a goal?
+- Who decides on positioning, pricing, roadmap, budget and analysts?
 
-## Auswertung
-- Antworten den Teilen 3, 4, 7 und 8 der Vorlage zuordnen, Quelle: „Interview GF, Datum“
-- Auf schwache Strategie prüfen: Ziele statt Entscheidungen, Floskeln, kein Verzicht → als offene Frage zurückspielen
-- Entwurf binnen 3 Tagen zur Korrektur an die Geschäftsführung
+**6. Close (5 min)**
+- What haven't we asked that a new head of sales would need to know on day one?
+
+## After the interview
+
+- Map the answers to parts 3, 4, 7 and 8 of the template. Source: "Leadership interview, date".
+- Check for bad strategy: goals instead of choices, fluff, nothing given up. Return these as open questions.
+- Send the draft to leadership for correction within three days.
 
 ---
-Inspiriert von der „Strategic Choice Cascade“ (Lafley/Martin, „Playing to Win“) und Rumelts „Kernel“ (Diagnose, Leitlinie, abgestimmte Maßnahmen). Eigene Formulierung.
+Inspired by the "Strategic Choice Cascade" (Lafley and Martin, "Playing to Win") and Rumelt's kernel (diagnosis, guiding policy, coherent actions). Our own wording.

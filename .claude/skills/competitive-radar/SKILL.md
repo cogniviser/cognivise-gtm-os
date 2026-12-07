@@ -1,48 +1,54 @@
 ---
 name: competitive-radar
-description: Wöchentlicher Wettbewerbs-Radar für B2B-Software. Verwenden, wenn nach Wettbewerber-Bewegungen, Competitive Intelligence, Wettbewerbs-Update oder dem wöchentlichen GTM-Radar gefragt wird.
+description: Weekly competitive radar for B2B software - collects competitor moves from public sources, rates their relevance and recommends a response. Use for competitor moves, competitive intelligence, a competitive update or the weekly GTM radar.
 ---
 
-# Wettbewerbs-Radar
+# Competitive radar
 
-## Auslöser
-Wöchentlich (vor dem GTM-Radar-Termin) oder auf Anfrage für einen bestimmten Wettbewerber.
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Weekly (before the GTM radar meeting) or on request for one competitor.
 
 ## Inputs
-- `knowledge-core/03-competitors/*.md` (Liste der Wettbewerber und bekannte Signale)
-- `knowledge-core/02-positioning-messaging.md` (unsere Säulen)
-- Öffentliche Quellen der letzten 7 Tage: Website und Preisseite, Release-Notes und Blog, Pressemitteilungen, Stellenanzeigen, Bewertungen (G2, Gartner Peer Insights), LinkedIn-Unternehmensseite
-- Optional: CRM-Erwähnungen des Wettbewerbers in offenen Deals
 
-## Schritte
-1. Für jeden Wettbewerber: Änderungen der letzten 7 Tage sammeln. Nur Fundstellen mit URL und Datum.
-2. Jedes Signal einordnen: **Produkt**, **Preis/Packaging**, **Messaging**, **Personal/Expansion**, **Kunden/Partner**, **Analysten**.
-3. Relevanz bewerten (hoch/mittel/niedrig): Berührt es eine unserer Messaging-Säulen, unser ICP oder laufende Deals?
-4. Für jedes Signal mit hoher Relevanz: Was bedeutet es für uns, und was ist die empfohlene Reaktion (Battlecard, Messaging, Produkt, keine)?
-5. Bestehende Signale in den Wettbewerberprofilen nicht doppelt melden.
+- `knowledge-core/03-competitors/*.md` (the list of competitors and known signals)
+- `knowledge-core/02-positioning-messaging.md` (our pillars)
+- Public sources from the last seven days: website and pricing page, release notes and blog, press releases, job ads, reviews (G2, Gartner Peer Insights), LinkedIn company page
+- Optional: CRM mentions of the competitor in open deals
 
-## Qualitätsregeln
-- Keine Spekulation als Fakt; Vermutungen als „Hypothese“ markieren.
-- Wettbewerber fair beschreiben; Stärken nicht kleinreden.
-- Maximal 5 Top-Signale insgesamt; der Rest in die Anlage.
+## Steps
+
+1. For each competitor, collect changes from the last seven days. Only findings with URL and date.
+2. Classify every signal: **product**, **pricing and packaging**, **messaging**, **people and expansion**, **customers and partners**, **analysts**.
+3. Rate relevance (high / medium / low): does it touch one of our messaging pillars, our ICP or open deals?
+4. For every high-relevance signal: what does it mean for us, and what's the recommended response (battlecard, messaging, product, none)?
+5. Don't report signals already recorded in the competitor profiles.
+
+## Quality rules
+
+- No speculation as fact; label assumptions as "hypothesis".
+- Describe competitors fairly. Don't play down their strengths.
+- At most five top signals; the rest go into the appendix.
 
 ## Output
-`outputs/competitive-radar/JJJJ-MM-TT-radar.md`
+
+`outputs/competitive-radar/YYYY-MM-DD-radar.md`
 
 ```
-## Top-Signale der Woche
-1. [Wettbewerber] – [Signal] – Relevanz: hoch – Quelle: [URL, Datum]
-   Bedeutung für uns: …
-   Empfehlung: [Battlecard-Update / Messaging prüfen / an Produkt / keine]
+## Top signals of the week
+1. [competitor] · [signal] · relevance: high · source: [URL, date]
+   What it means for us: …
+   Recommendation: [battlecard update / review messaging / to product / none]
 
-## Anlage: alle Signale
-| Wettbewerber | Kategorie | Signal | Quelle | Relevanz |
+## Appendix: all signals
+| Competitor | Category | Signal | Source | Relevance |
 
-## Änderungsvorschläge für den Wissenskern
-- 03-competitors/[name].md → Abschnitt „Signale“: …
+## Proposed changes to the knowledge core
+- 03-competitors/[name].md → section "Signals": …
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM vor dem Radar-Termin. Battlecard-Updates werden mit `battlecard-update` umgesetzt.
+**Level 2:** PMM lead, before the radar meeting. Run the Compass first (quick check with `messaging-check`). Battlecard updates go through `battlecard-update`.

@@ -1,44 +1,51 @@
 ---
 name: proof-harvest
-description: Sammelt und pflegt Belege für 04-proof-library.md - Kennzahlen, Zitate, Referenzen, Zertifikate, Analystenerwähnungen - mit Freigabestatus und Ablaufdatum, inkl. Anfrage zur Freigabe beim Kunden. Verwenden bei Proof Points, Referenzen, Case Studies, Kundenzitaten, Belegen für Claims.
+description: Collects and maintains proof for 04-proof-library.md - metrics, quotes, references, certifications and analyst mentions - with approval status and expiry date, including the approval request to the customer. Use for proof points, references, case studies, customer quotes or evidence for claims.
 ---
 
-# Belege sammeln
+# Harvest proof
+
+Read `knowledge-core/governance.md` first.
 
 ## Inputs
-- Case Studies, Kundenlogos und Testimonials auf der Website
-- Öffentliche Reviews, Analystenerwähnungen, Zertifikate
-- Synthese aus `customer-research` (Belegkandidaten), CRM (Referenzbereitschaft), CS (Erfolgszahlen)
-- Vorlage: `knowledge-core/04-proof-library.md`
 
-## Schritte
-1. **Kandidaten sammeln** und typisieren: Kennzahl, Zitat, Referenz, Logo, Analyst, Zertifikat.
-2. **Zuordnen**: Jeder Beleg stützt mindestens eine Messaging-Säule und eine Persona; Lücken je Säule sichtbar machen.
-3. **Status setzen**:
-   - `freigegeben` – schriftliche Zustimmung des Kunden oder öffentlich vom Kunden selbst
-   - `intern` – nur für interne Nutzung und Analystenbriefings unter Vertraulichkeit
-   - `angefragt` – Freigabe läuft
-4. **Ablaufdatum** setzen (Standard: 24 Monate; Kennzahlen 12 Monate).
-5. **Freigabe-Anfrage** für wichtige Kandidaten entwerfen (siehe unten).
+- Case studies, customer logos and testimonials on the website
+- Public reviews, analyst mentions, certifications
+- The synthesis from `customer-research` (proof candidates), CRM (reference readiness), CS (success numbers)
+- Template: `knowledge-core/04-proof-library.md`
 
-## Vorlage Freigabe-Anfrage (kurz, an den Kundenkontakt)
-> Betreff: Kurze Freigabe für ein Zitat
-> Im Gespräch am [Datum] haben Sie gesagt: „[Zitat]“. Dürfen wir das mit [Name/Rolle, Firma | anonym: Branche, Größe] auf unserer Website und in Präsentationen verwenden? Gern passen wir die Formulierung an.
+## Steps
 
-## Qualitätsregeln
-- Kennzahlen nur mit Basis und Zeitraum („Durchlaufzeit −30 % über 6 Monate, 1 Kunde“), keine Hochrechnungen.
-- Keine Namen ohne Freigabe.
-- Abgelaufene Belege markieren, nicht löschen.
+1. **Collect candidates** and type them: metric, quote, reference, logo, analyst, certification.
+2. **Map them:** every piece of proof supports at least one messaging pillar and one persona. Make the gaps per pillar visible.
+3. **Set the status:**
+   - `approved`: written consent from the customer, or published by the customer
+   - `internal`: internal use and confidential analyst briefings only
+   - `requested`: approval in progress
+4. **Set an expiry date** (default 24 months; metrics 12 months).
+5. **Draft the approval request** for important candidates (see below).
+
+## Approval request template (short, to the customer contact)
+
+> Subject: Quick approval for a quote
+> In our conversation on [date] you said: "[quote]". May we use this with [name/role, company | anonymous: industry, size] on our website and in presentations? We're happy to adjust the wording.
+
+## Quality rules
+
+- Metrics only with base and period ("cycle time −30% over 6 months, one customer"). No extrapolation.
+- No names without approval.
+- Mark expired proof; don't delete it.
 
 ## Output
-Entwurf in `outputs/knowledge-core-setup/JJJJ-MM-TT-04-proof.md`:
+
+Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-04-proof.md`:
+
 ```
-| ID | Typ | Aussage | Kunde | Säule | Quelle | Status | Gültig bis |
-## Lücken je Säule
-## Offene Freigabe-Anfragen
+| ID | Type | Statement | Customer | Pillar | Source | Status | Valid until |
+## Gaps per pillar
+## Open approval requests
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 3**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM; Kundenfreigaben dokumentiert ablegen.
+**Level 3:** PMM lead. File customer approvals where they can be found. Run the Compass first (quick check with `messaging-check`).

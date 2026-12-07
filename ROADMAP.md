@@ -1,39 +1,32 @@
-# Roadmap (Vorlage für GitHub Issues und Project Board)
+# Rollout backlog (template for GitHub issues or a project board)
 
-Spalten-Vorschlag für das Board: `Backlog` · `In Arbeit` · `Review (Senior PMM)` · `Live`
+Suggested board columns: `Backlog` · `In progress` · `Review (PMM lead)` · `Live`
 
-## Meilenstein 1 · Fundament (Tag 1–30)
-- [ ] Interviewleitfaden und Termine (Führung, Vertrieb, Produkt, CS, Kunden, verlorene Deals)
-- [ ] `00-company.md` befüllen
-- [ ] `01-icp-personas.md` befüllen
-- [ ] Fundament-Check durchgeführt (`foundation-check`), Ergebnis-Workshop mit Führung
-- [ ] `02-positioning-messaging.md` erarbeiten und freigeben
-- [ ] `04-proof-library.md` mit freigegebenen Belegen
-- [ ] Skill `messaging-check` produktiv
-- [ ] Kern-Story mit `strategic-narrative` erarbeiten und freigeben
-- [ ] KPI-Baseline festlegen
+## Milestone 1 · Foundation (days 1–30)
 
-## Meilenstein 2 · Insights (Tag 31–60)
-- [ ] DSGVO-Klärung für CRM- und Call-Daten
-- [ ] Connectors / Exporte für CRM und Calls
-- [ ] `03-competitors/` je Hauptwettbewerber
-- [ ] Skill `competitive-radar` wöchentlich
-- [ ] Skill `win-loss-analysis` monatlich
-- [ ] Skill `voice-of-customer` monatlich
-- [ ] Skill `battlecard-update` und erste Battlecards
-- [ ] Erstes Win/Loss-Review durchgeführt
+- [ ] GTM Foundation Check (`foundation-check`) and results workshop with leadership
+- [ ] Interview guide and dates (leadership, sales, product, CS, customers, lost deals)
+- [ ] `knowledge-core-setup`: structure, sources, discovery report
+- [ ] `00-company.md`, `01-icp-personas.md`, `04-proof-library.md`, `05-product-roadmap.md`
+- [ ] `02-positioning-messaging.md` developed and approved
+- [ ] Core story with `strategic-narrative` developed and approved
+- [ ] `messaging-check` in daily use
+- [ ] KPI baseline set
 
-## Meilenstein 3 · Enablement & Übergabe (Tag 61–90)
-- [ ] Skills `deal-coach`, `sales-qa`, `rep-onboarding` produktiv
-- [ ] Skills `launch-kit`, `persona-message-test` beim nächsten Release
-- [ ] `sales-narrative` und `story-bank` im Vertrieb eingeführt
-- [ ] Erste `customer-story` freigegeben
-- [ ] Erster `abm-play` für Tier-1-Accounts
-- [ ] Optional: `market-moment-campaign`, `thought-leadership`, `business-case-narrative`
-- [ ] Optional: `analyst-radar` + `06-analyst-landscape.md`
-- [ ] Übergabe an internes PMM, Review der KPIs
+## Milestone 2 · Insights (days 31–60)
 
-## Ideen (später)
-- [x] Setup-Skill, der den Wissenskern aus Website und Interviews vorbefüllt → umgesetzt als `knowledge-core-setup` plus 7 Builder-Skills
-- [ ] Paketierung als Plugin für Kundenumgebungen
-- [ ] Englische Version der Skills
+- [ ] Data protection cleared for CRM and call data
+- [ ] Connectors or exports for CRM and calls
+- [ ] `03-competitors/` for each main competitor
+- [ ] `competitive-radar` weekly, `win-loss-analysis` and `voice-of-customer` monthly
+- [ ] `battlecard-update` and the first battlecards
+- [ ] First win/loss review held
+
+## Milestone 3 · Enablement and handover (days 61–90)
+
+- [ ] `deal-coach`, `sales-qa`, `rep-onboarding` in use
+- [ ] `launch-kit` and `persona-message-test` at the next release
+- [ ] `sales-narrative` and `story-bank` rolled out to sales
+- [ ] First approved `customer-story`
+- [ ] As needed: `abm-play`, `market-moment-campaign`, `thought-leadership`, `business-case-narrative`, `analyst-radar`, `pricing-packaging`, `adoption-expansion`
+- [ ] Handover to the internal team, KPI review against the baseline

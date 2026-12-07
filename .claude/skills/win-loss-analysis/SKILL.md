@@ -1,52 +1,58 @@
 ---
 name: win-loss-analysis
-description: Monatliche Win/Loss-Analyse aus CRM-Deals und Call-Transkripten mit belegten Gründen. Verwenden bei Fragen wie "warum verlieren wir Deals", Win/Loss, Verlustgründe, Win-Rate gegen Wettbewerber.
+description: Monthly win/loss analysis from CRM deals and call transcripts, with every reason backed by a quote. Use for "why do we lose deals", win/loss, loss reasons, or win rate against competitors.
 ---
 
-# Win/Loss-Analyse
+# Win/loss analysis
 
-## Auslöser
-Monatlich vor dem Win/Loss-Review oder nach Abschluss eines strategischen Deals (gewonnen oder verloren).
+Read `knowledge-core/governance.md` first.
+
+## Trigger
+
+Monthly before the win/loss review, or after a strategic deal closes (won or lost).
 
 ## Inputs
-- CRM: abgeschlossene Deals im Zeitraum (Stage, Betrag, Segment, Wettbewerber-Feld, Verlustgrund, Notizen)
-- Call-Transkripte zu diesen Deals (Discovery, Demo, Verhandlung)
+
+- CRM: closed deals in the period (stage, amount, segment, competitor field, loss reason, notes)
+- Call transcripts for these deals (discovery, demo, negotiation)
 - `knowledge-core/01-icp-personas.md`, `02-positioning-messaging.md`, `03-competitors/`
 
-## Schritte
-1. Deals segmentieren: gewonnen / verloren / „No Decision“; nach Wettbewerber und Segment.
-2. Für jeden Deal die echten Gründe aus den Transkripten ableiten – das CRM-Feld „Verlustgrund“ ist oft unvollständig.
-3. Jeden Grund mit **mindestens einem wörtlichen Zitat** belegen (Deal-ID, Call-Datum).
-4. Gründe zu Mustern bündeln: Produkt-Lücke, Preis/Wert, Messaging/Verständnis, Vertriebsprozess, Vertrauen/Referenzen, Timing.
-5. Muster mit der Messaging-Architektur abgleichen: Wo kommt eine Säule nicht an? Wo argumentiert der Wettbewerber besser?
-6. Je Muster eine Empfehlung mit Owner: PMM, Vertrieb, Produkt oder CS.
+## Steps
 
-## Qualitätsregeln
-- Kein Grund ohne Zitat. Zitate kurz und wörtlich.
-- Namen von Personen auf Kundenseite pseudonymisieren („CFO, Maschinenbau, 800 MA“).
-- Stichprobengröße nennen; bei < 10 Deals als Tendenz kennzeichnen.
+1. Segment the deals: won / lost / no decision; by competitor and segment.
+2. Derive the real reasons for each deal from the transcripts. The CRM loss-reason field is often incomplete.
+3. Back every reason with **at least one verbatim quote** (deal ID, call date).
+4. Group reasons into patterns: product gap, price and value, messaging and understanding, sales process, trust and references, timing.
+5. Compare the patterns with the messaging architecture: where does a pillar not land? Where does a competitor argue better?
+6. One recommendation per pattern, with an owner: PMM, sales, product or CS.
+
+## Quality rules
+
+- No reason without a quote. Quotes short and verbatim.
+- Pseudonymize customer-side people ("CFO, machinery, 800 employees").
+- State the sample size; with fewer than ten deals, label results as a tendency.
 
 ## Output
-`outputs/win-loss-analysis/JJJJ-MM-win-loss.md`
+
+`outputs/win-loss-analysis/YYYY-MM-win-loss.md`
 
 ```
-## Auf einen Blick
-Zeitraum · Deals gewonnen/verloren/No Decision · Win-Rate gesamt und je Hauptwettbewerber
+## At a glance
+period · deals won / lost / no decision · win rate overall and per main competitor
 
-## Die 3 wichtigsten Muster
-1. [Muster] – betroffen: x Deals – Beleg: „…“ (Deal-ID, Datum)
-   Empfehlung: … · Owner: …
+## The three most important patterns
+1. [pattern] · affects x deals · evidence: "…" (deal ID, date)
+   Recommendation: … · owner: …
 
-## Je Wettbewerber
-| Wettbewerber | Gewonnen | Verloren | Hauptgrund | Beleg |
+## Per competitor
+| Competitor | Won | Lost | Main reason | Evidence |
 
-## Änderungsvorschläge
-- Wissenskern: …
+## Proposed changes
+- Knowledge core: …
 - Battlecards: …
-- Produkt: …
+- Product: …
 ```
 
-## Freigabe
-Freigabestufe laut `docs/governance.md`: **Stufe 2**. Vorher GTM-Kompass prüfen (Schnellcheck mit `messaging-check`).
+## Approval
 
-Senior PMM; Ergebnisse werden im monatlichen Win/Loss-Review mit Vertrieb und Produkt entschieden.
+**Level 2:** PMM lead. Run the Compass first (quick check with `messaging-check`). Decisions are taken in the monthly win/loss review with sales and product.

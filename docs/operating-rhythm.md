@@ -1,30 +1,34 @@
-# Betriebsrhythmus
+# Operating rhythm
 
-| Rhythmus | Termin | Teilnehmende | Skill-Inputs | Ergebnis |
+| Rhythm | Meeting | Participants | Skill inputs | Result |
 |---|---|---|---|---|
-| Wöchentlich (30 Min.) | GTM-Radar | PMM, Vertriebsleitung, Produkt | `competitive-radar` | Top-3-Bewegungen, Battlecard-Updates beauftragt |
-| Monatlich (60 Min.) | Win/Loss-Review | PMM, Vertrieb, Produkt, CS | `win-loss-analysis`, `voice-of-customer` | Entscheidungen zu Messaging, Produkt, Enablement |
-| Monatlich | GTM-Report an Führung | PMM → Geschäftsführung | alle Insight-Skills | 1 Seite: Signale, Entscheidungen, KPIs |
-| Quartalsweise (2 Std.) | Messaging-Refresh | PMM, Marketing, Vertrieb, Produkt | Quartalsergebnisse | Aktualisierter Wissenskern (Version +1) |
-| Pro Release | Launch-Readiness | PMM, Produkt, Marketing, Vertrieb, CS | `launch-kit`, `persona-message-test` | Freigegebenes Launch-Kit |
-| Vor Analysten-Zyklen | AR-Check | PMM, Führung | `analyst-radar` | Briefing-Plan |
+| Weekly (30 min) | GTM radar | PMM, head of sales, product | `competitive-radar` | top three moves, battlecard updates assigned |
+| Monthly (60 min) | Win/loss review | PMM, sales, product, CS | `win-loss-analysis`, `voice-of-customer` | decisions on messaging, product, enablement |
+| Monthly | GTM report to leadership | PMM → leadership | all insight skills | one page: signals, decisions, KPIs |
+| Quarterly (2 h) | Messaging refresh | PMM, marketing, sales, product | quarterly results | updated knowledge core (version +1) |
+| Quarterly | Adoption and expansion review | PMM, CS, sales | `adoption-expansion` | stalls, expansion paths, value review updates |
+| Per release | Launch readiness | PMM, product, marketing, sales, CS | `launch-kit`, `persona-message-test` | approved launch kit |
+| Before analyst cycles | AR check | PMM, leadership | `analyst-radar` | briefing plan |
+| Yearly or on demand | Pricing review | PMM, leadership, sales, finance | `pricing-packaging` | pricing decision |
 
 ## KPIs
 
-| KPI | Quelle | Ziel festlegen in |
+| KPI | Source | Set target in |
 |---|---|---|
-| Win-Rate gesamt und je Hauptwettbewerber | CRM | Woche 1 |
-| Länge des Sales-Zyklus | CRM | Woche 1 |
-| Nutzung von Battlecards und Assets | Enablement-Tool / Ablage | Tag 60 |
-| Zeit von Release bis Launch-Kit | Projektmanagement | Tag 60 |
-| Anteil Outputs mit vollständigen Quellen | Stichprobe PMM | laufend |
+| Win rate overall and per main competitor | CRM | week 1 |
+| Sales cycle length | CRM | week 1 |
+| Net revenue retention | CRM, finance | week 1 |
+| Usage of battlecards and assets | enablement tool / file storage | day 60 |
+| Time from release to launch kit | project management | day 60 |
+| Share of outputs with complete sources | PMM spot check | ongoing |
 
-## Rollen
+## Roles
 
-| Rolle | Verantwortung |
+| Role | Responsibility |
 |---|---|
-| Senior PMM (Cognivise) | Wissenskern, Prioritäten, Freigaben, Moderation der Termine, Übergabe |
-| Internes PMM | Betreibt Skills, pflegt Daten, setzt um |
-| Vertriebsleitung | Sponsor für Enablement, liefert Deal-Kontext |
-| Produkt | Liefert Roadmap und Release-Notes, nutzt Insights |
-| RevOps | Datenqualität CRM, Anbindung der Connectors |
+| PMM lead (internal or fractional) | knowledge core, priorities, approvals, running the meetings |
+| Product marketer | runs the skills, maintains data, executes |
+| Head of sales | sponsor for enablement, provides deal context |
+| Product | provides roadmap and release notes, uses insights |
+| Customer success | provides adoption data, runs value reviews |
+| RevOps | CRM data quality, connectors |
