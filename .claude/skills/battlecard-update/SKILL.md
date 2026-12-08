@@ -5,6 +5,8 @@ description: Creates or updates a one-page battlecard against a competitor, base
 
 # Battlecard update
 
+**Step 2 · Derive the foundations**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -76,8 +78,8 @@ After a high-relevance radar signal, after the monthly win/loss review, or on re
 
 ## Works with
 
-- **Builds on:** `competitor-profile`, `competitive-radar` and `win-loss-analysis`.
-- **Hands off to:** `deal-coach`, `sales-qa`, `rep-onboarding`, `sales-narrative` (objections).
+- **Builds on:** `competitor-profile`, `competitive-radar` and `win-loss-analysis`; also `knowledge-core-refresh`.
+- **Hands off to:** `deal-coach`, `sales-qa`, `rep-onboarding`, `sales-narrative` (objections); also `team-playbooks`.
 
 ## Approval
 

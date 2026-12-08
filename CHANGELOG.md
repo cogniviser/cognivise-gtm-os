@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.6.0 · 2026-12-08
+
+The skills now follow three steps and a loop, in the same order as the website: build the knowledge core, derive the foundations, use them every day, learn.
+
+- **Every skill names its step** under its title. `governance.md`, `README.md` and `docs/architecture.md` group the skills by step; the "research, validate, apply, learn" loop maps onto the steps.
+- **Four new skills (35 in total):**
+  - `market-landscape` (step 1): builds `07-market.md`, the category in buyers' words, shifts with sources, how buyers buy, regional specifics, moments calendar. `company-voice-profile` no longer drafts 07.
+  - `team-playbooks` (step 2): one page per team with what we say and never say, assets, recurring tasks mapped to skills and approval levels, and where it lives in the team's tools.
+  - `knowledge-core-refresh` (learn): collects every proposed change, checks freshness and expired proof, weighs conflicts and prepares the next version of the core.
+  - `pmm-navigator` (across all steps): shows where a company stands and which skill comes next; routes requests.
+- **Hand-offs mirrored:** `scripts/lint-skills.py` now checks the step line and that every "Works with" link appears on both sides; 41 missing back-links were added.
+- New README diagram in `docs/assets/how-it-works.png`.
+
 ## 1.5.0 · 2026-12-08
 
 Every skill was compared with the matching skills in eleven open-source libraries (see `docs/inspiration.md`) and improved in our own words.

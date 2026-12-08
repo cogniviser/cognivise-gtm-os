@@ -5,6 +5,8 @@ description: Builds 01-icp-personas.md - an ICP drawn from the best customers wi
 
 # ICP, buying decision and buying group
 
+**Step 1 · Build the knowledge core**
+
 Two questions, two data sources:
 
 - **Who fits best?** From CRM data on the best customers (part A of the template).
@@ -114,7 +116,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-01-icp.md` following the templ
 ## Works with
 
 - **Builds on:** `customer-research`, the CRM and `win-loss-analysis`; 00 for where to play; also `adoption-expansion`, `knowledge-core-setup`.
-- **Hands off to:** `positioning-workshop`, `abm-play` (selection and signals), `deal-coach` and `sales-narrative` (buying group), `persona-message-test` (personas), RevOps (scoring in the CRM).
+- **Hands off to:** `positioning-workshop`, `abm-play` (selection and signals), `deal-coach` and `sales-narrative` (buying group), `persona-message-test` (personas), RevOps (scoring in the CRM); also `pricing-packaging`.
 
 ## Approval
 

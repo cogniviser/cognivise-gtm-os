@@ -5,6 +5,8 @@ description: Weekly competitive radar for B2B software - collects competitor mov
 
 # Competitive radar
 
+**Learn · Feeding results back**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -66,8 +68,8 @@ Weekly (before the GTM radar meeting) or on request for one competitor.
 
 ## Works with
 
-- **Builds on:** competitor profiles (03) and public sources.
-- **Hands off to:** `battlecard-update`, `competitor-profile` (signals section), 07 (market signals), `analyst-radar`, `market-moment-campaign` (moments).
+- **Builds on:** competitor profiles (03) and public sources; also `market-landscape`.
+- **Hands off to:** `battlecard-update`, `competitor-profile` (signals section), 07 (market signals), `analyst-radar`, `market-moment-campaign` (moments); also `knowledge-core-refresh`, `thought-leadership`.
 
 ## Approval
 

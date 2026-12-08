@@ -5,6 +5,8 @@ description: Develops a point of view and LinkedIn content for founders, executi
 
 # Thought leadership
 
+**Step 3 · Use it every day**
+
 Thought leadership means a reasoned opinion on a problem the audience has, one you can defend when someone disagrees. The core story supplies the stance, customer signals supply the proof, the person supplies their own experience.
 
 Read `knowledge-core/governance.md` first.
@@ -66,7 +68,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `strategic-narrative`, 07, `voice-of-customer`, `win-loss-analysis` and `competitive-radar`; also `market-moment-campaign`, `story-bank`.
+- **Builds on:** `strategic-narrative`, 07, `voice-of-customer`, `win-loss-analysis` and `competitive-radar`; also `market-moment-campaign`, `story-bank`, `launch-kit`, `market-landscape`.
 - **Hands off to:** `market-moment-campaign` (voices for a campaign), `messaging-check`.
 
 ## Approval

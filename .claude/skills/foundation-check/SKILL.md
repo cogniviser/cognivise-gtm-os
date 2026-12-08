@@ -5,6 +5,8 @@ description: GTM Foundation Check before any major GTM investment - tests from t
 
 # GTM Foundation Check
 
+**Before step 1 · Diagnose**
+
 Before a company puts more money into sales, campaigns or AI, this skill tests whether the foundation holds. It is the diagnosis before the build: what it finds, the builder skills fix afterwards. It works with or without a knowledge core.
 
 It starts from the three questions buyers ask. Each one is a job for product marketing.
@@ -92,8 +94,8 @@ Plus a one-page version for the leadership team.
 
 ## Works with
 
-- **Builds on:** whatever exists in the knowledge core; conversations, CRM and assets otherwise; `messaging-check` for the asset review.
-- **Hands off to:** `knowledge-core-setup` and the builder skill named for each gap in the 90-day plan.
+- **Builds on:** whatever exists in the knowledge core; conversations, CRM and assets otherwise; `messaging-check` for the asset review; also `market-landscape`.
+- **Hands off to:** `knowledge-core-setup` and the builder skill named for each gap in the 90-day plan; also `pmm-navigator`.
 
 ## Approval
 

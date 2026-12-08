@@ -5,6 +5,8 @@ description: Plans, runs and synthesizes customer research - interview guide, an
 
 # Customer research
 
+**Step 1 · Build the knowledge core**
+
 Read `knowledge-core/governance.md` first.
 
 ## Start with the decision
@@ -102,7 +104,7 @@ For the ICP and personas, `icp-builder` has its own guide focused on the buying 
 ## Works with
 
 - **Builds on:** transcripts, reviews and tickets; `knowledge-core-setup` for the source list.
-- **Hands off to:** `icp-builder` (buying insights), `positioning-workshop` (alternatives, value, language), `proof-harvest` (proof candidates), `strategic-narrative` (the default and the shift).
+- **Hands off to:** `icp-builder` (buying insights), `positioning-workshop` (alternatives, value, language), `proof-harvest` (proof candidates), `strategic-narrative` (the default and the shift); also `market-landscape`.
 
 ## Approval
 

@@ -4,71 +4,27 @@
 
 Your AI is only as good as what it knows about your business. These open-source skills put your market, customer and product knowledge to work across your go-to-market teams: one shared understanding, applied to the work your teams do every day.
 
-31 skills for Claude, built for B2B software companies. They work from one versioned **knowledge core** and follow clear **governance**, so every output is evidenced, on message and safe to use.
+35 skills for Claude, built for B2B software companies. Most AI skills start with a prompt and write copy right away. These start with your knowledge: first a versioned **knowledge core**, then the foundations derived from it, then the everyday work of your go-to-market teams. Clear **governance** keeps every output evidenced, on message and safe to use.
 
 ---
 
 ## How it works
 
-![Your shared knowledge feeds the Cognivise PMM AI Skills, which your go-to-market teams use. What the teams learn flows back: research, validate, apply, learn.](docs/assets/how-it-works.png)
+![Three steps: build the knowledge core, derive the foundations, use them every day. What teams learn flows back into the knowledge core.](docs/assets/how-it-works.png)
+
+| Step | What happens | Result | Skills |
+|---|---|---|---|
+| **1 · Build the knowledge core** | Capture what you know about your market, buyers, competitors, product and proof, from CRM, calls, interviews and your website | One approved, versioned source of truth in `knowledge-core/` | `knowledge-core-setup`, `company-voice-profile`, `market-landscape`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `analyst-radar` |
+| **2 · Derive the foundations** | Turn that knowledge into the decisions and assets every team needs | One story, approved once, used everywhere | `positioning-workshop`, `strategic-narrative`, `pricing-packaging`, `sales-narrative`, `battlecard-update`, `story-bank`, `customer-story`, `launch-kit`, `team-playbooks` |
+| **3 · Use it every day** | Teams apply it to everyday tasks, on their own and within the approved story | Everyday tasks done faster, on message, checked before they go out | `deal-coach`, `business-case-narrative`, `sales-qa`, `content-writer`, `messaging-check`, `persona-message-test`, `market-moment-campaign`, `abm-play`, `thought-leadership`, `rep-onboarding`, `adoption-expansion` |
+| **Learn** | Won and lost deals, customer feedback and competitor moves flow back as proposed changes | A knowledge core that stays current | `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `knowledge-core-refresh` |
+
+Before step 1, `foundation-check` tells you where the gaps are. At any point, `pmm-navigator` shows where you stand and which skill comes next.
 
 - **Knowledge core** (`knowledge-core/`): Markdown files for the company, customers (ICP and personas), positioning and messaging, competition, proof, product and pricing, analysts and the market. Every skill reads it first.
-- **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast while new and risky content goes to the PMM lead.
-- **Skills** (`.claude/skills/`): each with triggers, inputs, steps, quality rules, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
-- **Handoffs:** every skill ends with "Works with": what it builds on and whom it hands off to.
-- **The loop:** research, validate, apply, learn. Research skills gather evidence, validation turns it into approved knowledge, teams apply it every day, and what they learn flows back as proposed changes. The full mapping is in `governance.md`.
-
-## Install
-
-### Option 1 · Ask Claude to install it (easiest)
-
-Paste this prompt into Claude Code, or into Claude on the web or desktop:
-
-```text
-Install the Cognivise PMM AI Skills: https://github.com/cogniviser/cognivise-gtm-os/blob/main/INSTALL.md
-```
-
-Claude reads [`INSTALL.md`](INSTALL.md) and does the rest. In a project folder it copies the skills into `.claude/skills/`. In the Claude app it packages them for upload. Use the same prompt with "Update" instead of "Install" to get new versions later.
-
-### Option 2 · Claude Code plugin
-
-```text
-/plugin marketplace add cogniviser/cognivise-gtm-os
-/plugin install pmm-skills@cognivise
-```
-
-Start a new session afterwards. Skills are available as `/pmm-skills:<skill-name>`, and Claude also picks them up automatically when a task matches.
-
-**Try it for one session first.** Clone the repository and start Claude Code with the plugin loaded, without installing anything:
-
-```sh
-git clone https://github.com/cogniviser/cognivise-gtm-os.git
-claude --plugin-dir ./cognivise-gtm-os
-```
-
-### Option 3 · Codex
-
-The same skills work in OpenAI Codex. Clone the repository into a permanent folder and add it as a local marketplace:
-
-```sh
-git clone https://github.com/cogniviser/cognivise-gtm-os.git
-codex plugin marketplace add "/absolute/path/to/cognivise-gtm-os"
-codex plugin add pmm-skills@cognivise
-```
-
-If your Codex version has no `plugin add` command, select `cognivise` in the plugin interface, enable `pmm-skills` and start a new session. See the [OpenAI plugin documentation](https://developers.openai.com/plugins/build/plugins).
-
-### Option 4 · Use this repository as your workspace
-
-Click **Use this template** (or fork it), clone your copy and open it in Claude Code. The skills in `.claude/skills/` load automatically and `CLAUDE.md` sets the working rules. Pull updates from this repository later with `git fetch` and `git merge`.
-
-### Option 5 · Claude on the web or desktop
-
-Zip each skill folder you want (the folder name must match the skill name) and upload it under **Customize → Skills → Upload a skill**. Keep your knowledge core files in a Claude Project so the skills can read them.
-
-```bash
-mkdir -p dist && cd .claude/skills && for d in */; do zip -qr "../../dist/${d%/}.zip" "$d"; done
-```
+- **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast in step 3 while steps 1 and 2 are approved by the people who own them.
+- **Skills** (`.claude/skills/`): each names its step and has triggers, a "Not for" section, steps, quality rules, a "Done when" list, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
+- **Handoffs:** every skill ends with "Works with": what it builds on and whom it hands off to, checked in both directions by `scripts/lint-skills.py`.
 
 ## Start with a task
 
@@ -77,7 +33,10 @@ Describe what you want to achieve. Claude picks the matching skill, or you name 
 | You want to | Start with |
 |---|---|
 | Know whether your GTM foundation holds before you scale | `foundation-check` |
+| Find out where you stand and what to do next | `pmm-navigator` |
 | Set up the shared knowledge every skill reads | `knowledge-core-setup` |
+| Bring the approved story to every team | `team-playbooks` |
+| Keep the knowledge core current | `knowledge-core-refresh` |
 | Sharpen positioning and the story your teams tell | `positioning-workshop`, `strategic-narrative` |
 | Prepare a deal, a pitch or a business case | `deal-coach`, `sales-narrative`, `business-case-narrative` |
 | Keep up with competitors and win more often | `competitor-profile`, `battlecard-update`, `win-loss-analysis` |
@@ -109,39 +68,43 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 
 ## Skills
 
-| Category | Skill | Use it for |
+| Step | Skill | Use it for |
 |---|---|---|
-| **Market and customer intelligence** | `customer-research` | interview guides, transcript analysis, jobs to be done, customer language |
-| | `icp-builder` | ICP from your best customers, buying group, personas from buyer interviews |
-| | `voice-of-customer` | monthly synthesis of calls, tickets, NPS and reviews, with a brief for the product team |
-| | `win-loss-analysis` | why you win and lose, every reason backed by a quote |
-| **Competitive intelligence** | `competitor-profile` | evidenced competitor profiles: observed, interpreted, what it means |
-| | `competitive-radar` | weekly competitor moves with relevance and response |
-| | `battlecard-update` | one-page battlecards from radar and win/loss evidence |
-| **Positioning and messaging** | `company-voice-profile` | company profile, strategy and voice (`00-company.md`) |
-| | `positioning-workshop` | positioning and messaging architecture after April Dunford |
-| | `strategic-narrative` | the core story: the default, the shift, the promised land, proof |
-| | `messaging-check` | review any asset against Compass, story, proof and voice |
-| | `persona-message-test` | pre-test messages against the personas in your buying group |
-| **Pricing and packaging** | `pricing-packaging` | value metric, packages built on willingness to pay, discount guardrails, price story |
-| **GTM and product launches** | `foundation-check` | diagnosis before you scale: three buyer questions, gaps ranked by impact |
-| | `product-intake` | product knowledge and what may be said about the roadmap |
-| | `launch-kit` | tiering, message, sales and CS enablement, channel plan |
-| | `market-moment-campaign` | campaigns around regulation, reports or industry events |
-| **Sales and marketing enablement** | `sales-narrative` | sales pitch and deck derived from the core story |
-| | `deal-coach` | deal prep: buying group, objections, competition, next steps |
-| | `business-case-narrative` | a one-page business case your champion can take to the CFO |
-| | `story-bank` | twelve short, evidenced stories for sales and CS |
-| | `customer-story` | case studies with customer approval, in every format you need |
-| | `sales-qa` | answers for sales and CS, strictly from the knowledge core |
-| | `content-writer` | web pages, landing pages, emails and one-pagers in your voice, built on approved proof |
-| | `rep-onboarding` | a four-week ramp plan with exercises and a knowledge check |
-| | `abm-play` | account-based plays with signals, buying group map and sequence |
-| | `thought-leadership` | point of view and LinkedIn content without AI clichés |
-| **Adoption and expansion** | `adoption-expansion` | desired outcomes, value milestones, feature adoption, expansion paths, value reviews |
-| **Analyst relations** | `analyst-radar` | report calendar, readiness and briefing storyline for Gartner, Forrester and others |
-| **Knowledge core** | `knowledge-core-setup` | creates and maintains the knowledge core, runs the builder skills |
-| | `proof-harvest` | proof library with approval status and expiry dates |
+| **Before step 1** | `foundation-check` | diagnosis before you scale: three buyer questions, gaps ranked by impact |
+| **Across all steps** | `pmm-navigator` | where you stand in the three steps and which skill comes next |
+| **1 · Build the knowledge core** | `knowledge-core-setup` | creates the knowledge core and runs the builder skills in order |
+|  | `company-voice-profile` | company profile, strategy and voice (`00-company.md`) |
+|  | `market-landscape` | category, shifts, how buyers buy, regional specifics, moments calendar (`07-market.md`) |
+|  | `product-intake` | product knowledge and what may be said about the roadmap (`05`) |
+|  | `customer-research` | interview guides, transcript analysis, jobs to be done, customer language |
+|  | `icp-builder` | ICP from your best customers, buying group, personas from buyer interviews (`01`) |
+|  | `competitor-profile` | evidenced competitor profiles: observed, interpreted, what it means (`03`) |
+|  | `proof-harvest` | proof library with approval status, expiry dates and the reference program (`04`) |
+|  | `analyst-radar` | report calendar, readiness and briefing storyline for Gartner, Forrester and others (`06`) |
+| **2 · Derive the foundations** | `positioning-workshop` | positioning and messaging architecture after April Dunford (`02`) |
+|  | `strategic-narrative` | the core story: the default, the shift, the promised land, proof |
+|  | `pricing-packaging` | value metric, packages built on willingness to pay, discount guardrails, price story |
+|  | `sales-narrative` | sales pitch, deck and demo story derived from the core story |
+|  | `battlecard-update` | one-page battlecards from profile, radar and win/loss evidence |
+|  | `story-bank` | twelve short, evidenced stories for sales and CS |
+|  | `customer-story` | case studies with customer approval, in every format you need |
+|  | `launch-kit` | tier, readiness by function, go/no-go, enablement, metrics and reviews |
+|  | `team-playbooks` | one page per team: what we say, the assets, the tasks and which skill does them |
+| **3 · Use it every day** | `deal-coach` | deal prep and review: buying group, qualification with evidence, next steps |
+|  | `business-case-narrative` | a one-page business case your champion can take to the CFO |
+|  | `sales-qa` | answers for sales and CS, strictly from the knowledge core |
+|  | `content-writer` | web pages, landing pages, emails and one-pagers in your voice, built on approved proof |
+|  | `messaging-check` | review any asset against Compass, story, proof and voice before it goes out |
+|  | `persona-message-test` | pre-test messages against the personas in your buying group |
+|  | `market-moment-campaign` | campaigns around regulation, reports or industry events |
+|  | `abm-play` | account-based plays with signals, buying group map and sequence |
+|  | `thought-leadership` | point of view and LinkedIn content without AI clichés |
+|  | `rep-onboarding` | a ramp plan with gates at 30, 60 and 90 days |
+|  | `adoption-expansion` | desired outcomes, value milestones, feature adoption, expansion paths, value reviews |
+| **Learn** | `win-loss-analysis` | why you win and lose, every reason backed by a quote |
+|  | `voice-of-customer` | monthly synthesis of calls, tickets, NPS and reviews, with a brief for the product team |
+|  | `competitive-radar` | weekly competitor moves with relevance and response |
+|  | `knowledge-core-refresh` | collects proposed changes, checks freshness and prepares the next version of the core |
 
 ## Troubleshooting
 
@@ -174,7 +137,7 @@ python3 scripts/lint-skills.py
 
 | Path | Content |
 |---|---|
-| `.claude/skills/` | the 31 skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
+| `.claude/skills/` | the 35 skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
 | `.claude-plugin/` | the Claude Code plugin and marketplace manifests |
 | `.codex-plugin/`, `.agents/` | the Codex plugin and marketplace manifests |
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |

@@ -5,6 +5,8 @@ description: Builds and maintains a story bank of short, evidenced stories for s
 
 # Story bank
 
+**Step 2 · Derive the foundations**
+
 Reps tell stories anyway. The question is whether those stories move deals forward. The goal is the smallest number of stories that covers most conversations, each one evidenced and easy to tell in your own words.
 
 Read `knowledge-core/governance.md` first.
@@ -71,7 +73,7 @@ Read `knowledge-core/governance.md` first.
 ## Works with
 
 - **Builds on:** `customer-story`, `proof-harvest`, `win-loss-analysis` and `voice-of-customer`; also `sales-narrative`.
-- **Hands off to:** `deal-coach`, `sales-narrative`, `rep-onboarding`, `abm-play`, `thought-leadership`.
+- **Hands off to:** `deal-coach`, `sales-narrative`, `rep-onboarding`, `abm-play`, `thought-leadership`; also `team-playbooks`.
 
 ## Approval
 

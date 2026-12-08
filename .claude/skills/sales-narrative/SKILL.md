@@ -5,6 +5,8 @@ description: Derives a sales pitch and sales deck for B2B software from the appr
 
 # Sales narrative
 
+**Step 2 · Derive the foundations**
+
 Marketing tells stories to win attention. Sales tells stories to make a decision possible inside the buying group. This skill turns the core story into a pitch reps can run in a conversation, with pauses for questions and proof for skeptics.
 
 Prerequisite: an approved core story from `strategic-narrative`, or at least `02-positioning-messaging.md`.
@@ -77,8 +79,8 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `strategic-narrative` or 02, `icp-builder`, `battlecard-update`, 04 and 07; also `market-moment-campaign`, `positioning-workshop`, `story-bank`.
-- **Hands off to:** `deal-coach`, `story-bank`, `rep-onboarding`, `content-writer` (sales one-pagers).
+- **Builds on:** `strategic-narrative` or 02, `icp-builder`, `battlecard-update`, 04 and 07; also `market-moment-campaign`, `positioning-workshop`, `story-bank`, `knowledge-core-refresh`, `market-landscape`.
+- **Hands off to:** `deal-coach`, `story-bank`, `rep-onboarding`, `content-writer` (sales one-pagers); also `abm-play`, `messaging-check`, `team-playbooks`.
 
 ## Approval
 

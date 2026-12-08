@@ -5,6 +5,8 @@ description: Collects and maintains proof for 04-proof-library.md - metrics, quo
 
 # Harvest proof
 
+**Step 1 · Build the knowledge core**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers

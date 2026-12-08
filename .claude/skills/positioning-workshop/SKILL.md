@@ -5,6 +5,8 @@ description: Develops positioning and the messaging architecture for 02-position
 
 # Positioning and messaging
 
+**Step 2 · Derive the foundations**
+
 Positioning is a decision. Messaging expresses that decision. Most weak messaging is not a writing problem. It is a positioning decision nobody made, or one without evidence.
 
 Prerequisite: drafts of 00, 01, 03 and 04 and a synthesis from `customer-research`. No customer voice, no positioning.
@@ -107,8 +109,8 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-02-positioning.md` following t
 
 ## Works with
 
-- **Builds on:** drafts of 00, 01, 03 and 04, and `customer-research`; `persona-message-test` as a pre-test; also `competitor-profile`, `icp-builder`, `knowledge-core-setup`, `win-loss-analysis`.
-- **Hands off to:** `strategic-narrative`, `sales-narrative`, `content-writer`, `messaging-check` (pillars, claims, glossary), `pricing-packaging` (value).
+- **Builds on:** drafts of 00, 01, 03 and 04, and `customer-research`; `persona-message-test` as a pre-test; also `competitor-profile`, `icp-builder`, `knowledge-core-setup`, `win-loss-analysis`, `knowledge-core-refresh`.
+- **Hands off to:** `strategic-narrative`, `sales-narrative`, `content-writer`, `messaging-check` (pillars, claims, glossary), `pricing-packaging` (value); also `persona-message-test`.
 
 ## Approval
 

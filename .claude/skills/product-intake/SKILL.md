@@ -5,6 +5,8 @@ description: Builds 05-product-roadmap.md from product documentation, release no
 
 # Capture product knowledge
 
+**Step 1 · Build the knowledge core**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers

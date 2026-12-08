@@ -5,6 +5,8 @@ description: Plans an account-based play for B2B software - account selection by
 
 # ABM play
 
+**Step 3 · Use it every day**
+
 An ABM play tells one buying group the same story from several directions, with the right entry point for each role, and combines automated touches with personal conversations.
 
 Read `knowledge-core/governance.md` first.

@@ -5,6 +5,8 @@ description: Tests messages, headlines or campaign copy against the personas of 
 
 # Persona message test
 
+**Step 3 · Use it every day**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -66,7 +68,7 @@ Before campaigns, launches or website changes, when several variants are on the 
 ## Works with
 
 - **Builds on:** variants from `content-writer`, `market-moment-campaign` or `positioning-workshop`; personas from `icp-builder`; also `messaging-check`.
-- **Hands off to:** the real test (interviews or A/B), then `content-writer` for the winning variant.
+- **Hands off to:** the real test (interviews or A/B), then `content-writer` for the winning variant; also `positioning-workshop`.
 
 ## Approval
 

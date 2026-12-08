@@ -5,6 +5,8 @@ description: Develops the core strategic story of a B2B software company in a "c
 
 # Core story (challenge the default)
 
+**Step 2 · Derive the foundations**
+
 The core story is the one story from which pitch, website, campaigns, analyst briefings and onboarding are derived. It doesn't tell the product. It tells a shift in the market and invites the buyer to make a deliberate choice against the comfortable default.
 
 Prerequisite: a draft or version of `02-positioning-messaging.md`. No positioning, no story; otherwise it becomes advertising. If 02 is missing, run `positioning-workshop` first.
@@ -101,8 +103,8 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `positioning-workshop` (02), 07 for the shift, `customer-research` or `voice-of-customer` for the default; also `company-voice-profile`.
-- **Hands off to:** `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `content-writer`, `analyst-radar` (briefing storyline), `rep-onboarding`.
+- **Builds on:** `positioning-workshop` (02), 07 for the shift, `customer-research` or `voice-of-customer` for the default; also `company-voice-profile`, `knowledge-core-refresh`, `market-landscape`.
+- **Hands off to:** `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `content-writer`, `analyst-radar` (briefing storyline), `rep-onboarding`; also `abm-play`, `team-playbooks`.
 
 ## Approval
 

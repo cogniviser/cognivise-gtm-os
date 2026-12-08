@@ -5,6 +5,8 @@ description: Creates a launch kit from release notes and the knowledge core - a 
 
 # Launch kit
 
+**Step 2 · Derive the foundations**
+
 A launch succeeds when customers adopt the new capability and sales can sell it. A launch day with noise and no adoption is not a success.
 
 Read `knowledge-core/governance.md` first.
@@ -84,7 +86,7 @@ Guardrails:
 ## Works with
 
 - **Builds on:** `product-intake` (05), `pricing-packaging`, 02 and 04; also `competitor-profile`, `voice-of-customer`.
-- **Hands off to:** `content-writer` (assets), `sales-qa` and `rep-onboarding` (enablement), `adoption-expansion` (feature adoption), `thought-leadership` (the second wave), `messaging-check`; the reviews feed 02, 04 and 05.
+- **Hands off to:** `content-writer` (assets), `sales-qa` and `rep-onboarding` (enablement), `adoption-expansion` (feature adoption), `thought-leadership` (the second wave), `messaging-check`; the reviews feed 02, 04 and 05; also `knowledge-core-refresh`, `team-playbooks`.
 
 ## Approval
 

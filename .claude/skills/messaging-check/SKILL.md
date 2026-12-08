@@ -5,6 +5,8 @@ description: Reviews texts and assets (website, deck, email, post, campaign, whi
 
 # Messaging check
 
+**Step 3 · Use it every day**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -101,7 +103,7 @@ Scores (1–5): clarity · specificity · proof · voice · persona fit
 ## Works with
 
 - **Builds on:** any asset, often from `content-writer`, `launch-kit`, `sales-narrative` or `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `positioning-workshop`, `thought-leadership`, `voice-of-customer`.
-- **Hands off to:** the approver at the level it sets; `persona-message-test` when variants need a pre-test; proposed changes back to 02 and 04.
+- **Hands off to:** the approver at the level it sets; `persona-message-test` when variants need a pre-test; proposed changes back to 02 and 04; also `foundation-check`.
 
 ## Approval
 

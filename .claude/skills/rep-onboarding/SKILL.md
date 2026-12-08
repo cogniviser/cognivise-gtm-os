@@ -5,6 +5,8 @@ description: Creates an onboarding plan for new sales or CS hires from the knowl
 
 # Rep onboarding
 
+**Step 3 · Use it every day**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -68,7 +70,7 @@ Ramp is graduated by evidence, not by elapsed time. A rep is ready when they can
 
 ## Works with
 
-- **Builds on:** the knowledge core, `sales-narrative`, `battlecard-update`, `story-bank` and `win-loss-analysis` (role plays); also `launch-kit`, `strategic-narrative`.
+- **Builds on:** the knowledge core, `sales-narrative`, `battlecard-update`, `story-bank` and `win-loss-analysis` (role plays); also `launch-kit`, `strategic-narrative`, `team-playbooks`.
 - **Hands off to:** the manager (certification); questions from new reps go to the `sales-qa` gap list.
 
 ## Approval

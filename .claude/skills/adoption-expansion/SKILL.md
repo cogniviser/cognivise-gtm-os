@@ -5,6 +5,8 @@ description: Helps product marketing drive adoption and expansion in the custome
 
 # Adoption and expansion
 
+**Step 3 · Use it every day**
+
 Recurring revenue follows recurring value. Customers renew and expand when they reach the outcome they bought for, in a way that suits them. Product marketing makes sure the promise made in sales carries into onboarding, adoption and the next purchase.
 
 Read `knowledge-core/governance.md` first.
@@ -85,8 +87,8 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `business-case-narrative` (the promised outcome), `launch-kit`, 02, 04 and 05; also `pricing-packaging`, `voice-of-customer`.
-- **Hands off to:** `customer-story` and `proof-harvest` (results), `win-loss-analysis` (churn reasons), `icp-builder` (anti-ICP), `pricing-packaging` (expansion paths).
+- **Builds on:** `business-case-narrative` (the promised outcome), `launch-kit`, 02, 04 and 05; also `pricing-packaging`, `voice-of-customer`, `team-playbooks`.
+- **Hands off to:** `customer-story` and `proof-harvest` (results), `win-loss-analysis` (churn reasons), `icp-builder` (anti-ICP), `pricing-packaging` (expansion paths); also `knowledge-core-refresh`.
 
 ## Approval
 

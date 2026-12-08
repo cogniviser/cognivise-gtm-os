@@ -7,7 +7,8 @@ Checks per SKILL.md:
   - frontmatter with name (equal to the folder name) and a description of 50-1024 characters
   - the sections every skill needs: Triggers (or Three modes / Two modes), Not for,
     Done when, Works with, Approval
-  - "Works with" names only skills that exist
+  - a step line under the title (Step 1, 2 or 3, Learn, Before step 1, Across all steps)
+  - "Works with" names only skills that exist, and hand-offs are mirrored on both sides
   - links to references/ files that exist
 Exit code 1 if any error is found.
 """
@@ -37,6 +38,8 @@ def main():
                 problems.append("frontmatter name differs from folder name")
             if not desc or not (50 <= len(desc.group(1)) <= 1024):
                 problems.append("description missing or not 50-1024 characters")
+        if not re.search(r"^\*\*(Step [123] · |Before step 1 · |Learn · |Across all steps · )", text, re.M):
+            problems.append("no step line (Step 1/2/3, Learn, Before step 1, Across all steps)")
         heads = set(re.findall(r"^## (.+?)\s*$", text, re.M))
         if not any(h == "Triggers" or "modes" in h for h in heads):
             problems.append("no Triggers section")
@@ -56,6 +59,23 @@ def main():
             print(f"{d.name}:")
             for p in problems:
                 print("   ", p)
+    works_map = {}
+    for d in skills:
+        t = (d / "SKILL.md").read_text(encoding="utf-8")
+        w = re.search(r"^## Works with\n(.*?)(?=^## |\Z)", t, re.M | re.S)
+        b = re.search(r"\*\*Builds on:\*\*(.*)", w.group(1)) if w else None
+        h = re.search(r"\*\*Hands off to:\*\*(.*)", w.group(1)) if w else None
+        works_map[d.name] = (set(re.findall(r"`([a-z0-9-]+)`", b.group(1))) if b else set(),
+                             set(re.findall(r"`([a-z0-9-]+)`", h.group(1))) if h else set())
+    for n, (b, h) in sorted(works_map.items()):
+        for x in sorted(h):
+            if x in works_map and n not in works_map[x][0]:
+                errors += 1
+                print(f"{n}: hands off to {x}, but {x} doesn't list it under Builds on")
+        for x in sorted(b):
+            if x in works_map and n not in works_map[x][1]:
+                errors += 1
+                print(f"{n}: builds on {x}, but {x} doesn't list it under Hands off to")
     print(f"\n{len(skills)} skills checked, {errors} problems")
     sys.exit(1 if errors else 0)
 

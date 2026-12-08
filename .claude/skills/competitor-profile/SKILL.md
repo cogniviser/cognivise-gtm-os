@@ -5,6 +5,8 @@ description: Creates or refreshes a competitor profile in knowledge-core/03-comp
 
 # Competitor profile
 
+**Step 1 · Build the knowledge core**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -66,7 +68,7 @@ Draft in `outputs/competitor-profile/YYYY-MM-DD-<slug>.md` following the templat
 ## Works with
 
 - **Builds on:** public sources, deals and `win-loss-analysis`; signals from `competitive-radar`; also `knowledge-core-setup`, `product-intake`.
-- **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements).
+- **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements); also `launch-kit`.
 
 ## Approval
 

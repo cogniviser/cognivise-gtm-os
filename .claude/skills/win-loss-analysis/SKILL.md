@@ -5,6 +5,8 @@ description: Monthly win/loss analysis from CRM deals and call transcripts, with
 
 # Win/loss analysis
 
+**Learn · Feeding results back**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -100,7 +102,7 @@ period · deals won / lost / no decision · win rate overall and per main compet
 ## Works with
 
 - **Builds on:** the CRM, call transcripts, buyer interviews and `deal-coach` notes; also `adoption-expansion`, `business-case-narrative`.
-- **Hands off to:** `battlecard-update`, `voice-of-customer` (product brief), `proof-harvest`, `icp-builder` (anti-ICP), `pricing-packaging`, `positioning-workshop` (quarterly refresh), RevOps (loss reasons).
+- **Hands off to:** `battlecard-update`, `voice-of-customer` (product brief), `proof-harvest`, `icp-builder` (anti-ICP), `pricing-packaging`, `positioning-workshop` (quarterly refresh), RevOps (loss reasons); also `competitor-profile`, `knowledge-core-refresh`, `market-landscape`, `rep-onboarding`, `story-bank`, `thought-leadership`.
 
 ## Approval
 

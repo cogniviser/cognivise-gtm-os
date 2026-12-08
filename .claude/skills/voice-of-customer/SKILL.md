@@ -5,6 +5,8 @@ description: Monthly synthesis of the customer's voice from calls, support ticke
 
 # Voice of the customer
 
+**Learn · Feeding results back**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -74,8 +76,8 @@ When the company runs or plans a customer advisory board: select 8–12 customer
 
 ## Works with
 
-- **Builds on:** calls, tickets, NPS, reviews, the advisory board, `win-loss-analysis` and analyst feedback in 06; also `analyst-radar`.
-- **Hands off to:** the product team (product brief), `proof-harvest`, `content-writer` and `messaging-check` (customer language), `adoption-expansion`, `thought-leadership`.
+- **Builds on:** calls, tickets, NPS, reviews, the advisory board, `win-loss-analysis` and analyst feedback in 06; also `analyst-radar`, `market-landscape`.
+- **Hands off to:** the product team (product brief), `proof-harvest`, `content-writer` and `messaging-check` (customer language), `adoption-expansion`, `thought-leadership`; also `knowledge-core-refresh`, `launch-kit`, `story-bank`, `strategic-narrative`.
 
 ## Approval
 

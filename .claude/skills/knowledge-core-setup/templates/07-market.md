@@ -4,7 +4,7 @@ Version: 1.0 (template) · Owner: [PMM lead]
 
 The market the company sells into: how buyers name it, what is changing and which moments make buyers act. Every entry has a source and a date. Market statements without a source are hypotheses and are labeled as such.
 
-Read by: `strategic-narrative`, `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `analyst-radar`, `foundation-check`. Signals added by: `competitive-radar`, `analyst-radar`, `voice-of-customer`.
+Built by: `market-landscape`. Read by: `strategic-narrative`, `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `analyst-radar`, `foundation-check`. Signals added by: `competitive-radar`, `analyst-radar`, `voice-of-customer`.
 
 ## Category
 

@@ -1,6 +1,6 @@
 # Governance: how this knowledge core is used
 
-Version: 1.1 · Owner: [PMM lead] · Last review: [YYYY-MM-DD]
+Version: 1.2 · Owner: [PMM lead] · Last review: [YYYY-MM-DD]
 
 These rules apply to every skill and every output. They keep AI output accurate, on message and safe to use. This page is a working basis, not legal advice.
 
@@ -34,16 +34,19 @@ These standards make outputs checkable. The script `scripts/check-output.py` in 
 9. **Anonymize before searching outside.** Replace customer names with roles and exact figures with ranges before a web search or an external tool sees them.
 10. **No sensitive traits.** Never target, score or segment people on health, finances, politics, religion, sexuality or other protected characteristics.
 
-## The loop: research, validate, apply, learn
+## Three steps and the loop
 
-The knowledge core stays useful only if it keeps learning. Every skill belongs to one step of this loop.
+Every skill belongs to one step. The order matters: what teams use every day is only as good as the knowledge it is derived from.
 
-| Step | What happens | Skills |
-|---|---|---|
-| **Research** | Gather what the market, customers and competitors say, with sources | `customer-research`, `icp-builder`, `competitor-profile`, `competitive-radar`, `analyst-radar`, `product-intake`, `company-voice-profile` |
-| **Validate** | Turn findings into approved knowledge: proof, positioning, story, checks | `proof-harvest`, `positioning-workshop`, `strategic-narrative`, `pricing-packaging`, `messaging-check`, `persona-message-test`, `foundation-check` |
-| **Apply** | Use approved knowledge in everyday work across teams | `sales-narrative`, `deal-coach`, `business-case-narrative`, `battlecard-update`, `story-bank`, `customer-story`, `sales-qa`, `rep-onboarding`, `launch-kit`, `content-writer`, `market-moment-campaign`, `abm-play`, `thought-leadership`, `adoption-expansion` |
-| **Learn** | Feed results back as proposed changes to the knowledge core | `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `knowledge-core-setup` (quarterly refresh) |
+| Step | What happens | Who decides | Skills |
+|---|---|---|---|
+| Before step 1 · **Diagnose** | Does the GTM foundation hold? Where are the gaps? | Leadership | `foundation-check` |
+| 1 · **Build the knowledge core** | Capture what the company knows about market, buyers, competitors, product and proof, with sources (research) | PMM lead and leadership, level 3 | `knowledge-core-setup`, `company-voice-profile`, `market-landscape`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `analyst-radar` |
+| 2 · **Derive the foundations** | Turn the knowledge into approved decisions and assets for every team (validate) | PMM lead and owners, level 2–3 | `positioning-workshop`, `strategic-narrative`, `pricing-packaging`, `sales-narrative`, `battlecard-update`, `story-bank`, `customer-story`, `launch-kit`, `team-playbooks` |
+| 3 · **Use it every day** | Teams apply it to everyday tasks, on their own and within the approved story (apply) | Teams, level 0–1 | `deal-coach`, `business-case-narrative`, `sales-qa`, `content-writer`, `messaging-check`, `persona-message-test`, `market-moment-campaign`, `abm-play`, `thought-leadership`, `rep-onboarding`, `adoption-expansion` |
+| **Learn** | What teams learn flows back as proposed changes and keeps the core current | PMM lead | `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `knowledge-core-refresh` |
+
+`pmm-navigator` shows where a company stands in these steps and which skill comes next.
 
 ## The GTM Compass
 
@@ -86,7 +89,7 @@ Approval: Level <0–3> · <open | name, date>
 ## Quality checks
 
 - The PMM lead checks 10% of outputs against their sources every month, at least five per team for level 0.
-- The knowledge core gets a messaging refresh every quarter and a new version number.
+- The knowledge core gets a messaging refresh every quarter and a new version number (`knowledge-core-refresh`).
 
 ## Data protection
 

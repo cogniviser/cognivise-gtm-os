@@ -5,17 +5,19 @@ description: Sets up or updates the GTM knowledge core that every other skill re
 
 # Set up the knowledge core
 
+**Step 1 · Build the knowledge core**
+
 This skill orchestrates. The builder skills produce the content; this skill handles the order, the sources, the gaps and the approval.
 
 ## Triggers
 
 - The start of a client project, or a company without a knowledge core
-- A quarterly refresh of the knowledge core
 - "What's missing in the knowledge core?"
 
 ## Not for
 
 - Diagnosing whether the GTM foundation holds → `foundation-check`
+- Keeping an existing knowledge core current → `knowledge-core-refresh`
 - Writing the content of one file → the builder skill for that file
 
 ## Step 0 · Explain the process
@@ -83,14 +85,17 @@ Optional for teams: everyone answers in writing beforehand "What do we stand for
 
 | # | Skill | Result |
 |---|---|---|
-| 1 | `company-voice-profile` | 00-company.md, including language and voice, and a first draft of 07-market.md |
-| 2 | `product-intake` | 05-product-roadmap.md |
-| 3 | `customer-research` | interview synthesis (basis for 01, 02, 04) |
-| 4 | `icp-builder` | 01-icp-personas.md |
-| 5 | `competitor-profile` | 03-competitors/<name>.md per main competitor |
-| 6 | `proof-harvest` | 04-proof-library.md |
-| 7 | `positioning-workshop` | 02-positioning-messaging.md |
-| 8 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter, and the analyst view of the category in 07 |
+| 1 | `company-voice-profile` | 00-company.md, including language and voice |
+| 2 | `market-landscape` | 07-market.md: category, shifts, how buyers buy, regional specifics, moments |
+| 3 | `product-intake` | 05-product-roadmap.md |
+| 4 | `customer-research` | interview synthesis (basis for 01, 02, 04) |
+| 5 | `icp-builder` | 01-icp-personas.md |
+| 6 | `competitor-profile` | 03-competitors/<name>.md per main competitor |
+| 7 | `proof-harvest` | 04-proof-library.md |
+| 8 | `positioning-workshop` | 02-positioning-messaging.md |
+| 9 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter, and the analyst view of the category in 07 |
+
+Then `team-playbooks` brings the approved result to each team (step 2), and `knowledge-core-refresh` keeps it current (the loop).
 
 Positioning comes late on purpose. It needs the customer's voice, the ICP, the competition and the proof as its foundation.
 
@@ -115,8 +120,8 @@ Approval level per `knowledge-core/governance.md`: **level 3**.
 
 ## Works with
 
-- **Builds on:** `foundation-check` (which gaps to fix first); also `sales-qa`.
-- **Hands off to:** the builder skills in order: `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`, `analyst-radar`; every other skill reads the result.
+- **Builds on:** `foundation-check` (which gaps to fix first), `pmm-navigator`.
+- **Hands off to:** the builder skills in order: `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`, `analyst-radar`; every other skill reads the result; also `knowledge-core-refresh`, `market-landscape`, `team-playbooks`.
 
 ## Quality rules
 

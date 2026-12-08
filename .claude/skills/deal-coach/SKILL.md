@@ -5,6 +5,8 @@ description: Prepares or debriefs a specific deal - the story for each member of
 
 # Deal coach
 
+**Step 3 · Use it every day**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -82,7 +84,7 @@ Gaps:
 
 ## Works with
 
-- **Builds on:** 01, 02, 04, 07, the current battlecard, `story-bank` and `sales-narrative`; also `abm-play`, `battlecard-update`, `icp-builder`, `pricing-packaging`, `product-intake`, `proof-harvest`.
+- **Builds on:** 01, 02, 04, 07, the current battlecard, `story-bank` and `sales-narrative`; also `abm-play`, `battlecard-update`, `icp-builder`, `pricing-packaging`, `product-intake`, `proof-harvest`, `team-playbooks`.
 - **Hands off to:** `business-case-narrative` (no-decision risk), `proof-harvest` (reference calls), `win-loss-analysis` after the deal closes.
 
 ## Approval

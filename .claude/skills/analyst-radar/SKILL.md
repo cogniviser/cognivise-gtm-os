@@ -5,6 +5,8 @@ description: Analyst radar and briefing preparation for Gartner, Forrester, IDC,
 
 # Analyst radar
 
+**Step 1 · Build the knowledge core**
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -75,7 +77,7 @@ storyline · proof · references · Peer Insights · briefings
 
 ## Works with
 
-- **Builds on:** 02, 04, 06 and 07; `competitive-radar` for placements; `customer-story` for references; also `competitor-profile`, `knowledge-core-setup`, `product-intake`, `proof-harvest`, `strategic-narrative`.
+- **Builds on:** 02, 04, 06 and 07; `competitive-radar` for placements; `customer-story` for references; also `competitor-profile`, `knowledge-core-setup`, `product-intake`, `proof-harvest`, `strategic-narrative`, `market-landscape`.
 - **Hands off to:** the briefing; `market-moment-campaign` (report dates); `proof-harvest` (analyst mentions); `voice-of-customer` (analyst feedback for product).
 
 ## Approval

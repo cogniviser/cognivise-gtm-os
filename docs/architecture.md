@@ -29,22 +29,29 @@ Versioned Markdown files in your repository, created from templates by `knowledg
 
 ## 3. Skills (`.claude/skills/`)
 
-Four groups:
+Three steps and a loop, in this order:
 
-- **Diagnosis** (`foundation-check`) tests three areas from the buyer's point of view (positioning and customer value, target customers and buying triggers, differentiation and proof) and decides which builder skills run first.
-- **Builder skills** create and renew the knowledge core (start with `knowledge-core-setup`). They write drafts; `knowledge-core/` changes only after approval.
-- **Operating skills** use the knowledge core and deliver insights, messaging and enablement to the teams.
-- **Story skills** derive pitch, story bank, customer stories, business cases, campaigns, thought leadership and ABM plays from the approved core story (`strategic-narrative`).
+- **Before step 1 路 Diagnose** (`foundation-check`) tests three areas from the buyer's point of view and decides which builder skills run first.
+- **Step 1 路 Build the knowledge core.** Builder skills create the files in `knowledge-core/`, starting with `knowledge-core-setup`. They write drafts; `knowledge-core/` changes only after approval.
+- **Step 2 路 Derive the foundations.** Positioning, core story, pricing, pitch, battlecards, story bank, customer stories and launch kits are derived from the approved core. `team-playbooks` translates them into one page per team.
+- **Step 3 路 Use it every day.** Teams apply the foundations to everyday tasks: deals, business cases, sales questions, content, campaigns, ABM, thought leadership, onboarding and adoption. `messaging-check` and `persona-message-test` check before anything goes out.
+- **Learn.** `win-loss-analysis`, `voice-of-customer` and `competitive-radar` find what changed; `knowledge-core-refresh` collects every proposed change and prepares the next version of the core.
+
+`pmm-navigator` shows at any point where a company stands and which skill comes next. Every skill names its step under its title.
 
 Every skill follows the same structure:
 
 | Section | Purpose |
 |---|---|
+| Step | which of the three steps (or the loop) it belongs to |
 | Triggers | when the skill runs (rhythm or event) |
+| Not for | which other skill to use instead |
 | Inputs | which files and signals it reads |
 | Steps | the procedure |
 | Quality rules | what an output must meet |
+| Done when | the checklist before handing over |
 | Output | format and location |
+| Works with | what it builds on and whom it hands off to |
 | Approval | who reviews before it is shared |
 
 ## 4. Recipients
@@ -62,8 +69,8 @@ The PMM lead prioritizes, keeps the rhythm and approves anything new (levels 2鈥
 
 ## Feedback loop
 
-Results from deals (won, lost, objections) and from customers (adoption, churn, expansion) flow back through the CRM and calls as new signals. The system learns every quarter.
+Results from deals (won, lost, objections) and from customers (adoption, churn, expansion) flow back through the CRM and calls as new signals. Every output proposes changes to the knowledge core; `knowledge-core-refresh` collects them monthly and prepares a new version every quarter.
 
 ## How the skills hand off
 
-Every skill ends with a **Works with** section: what it builds on and whom it hands off to. Read together, they form one chain. Research skills fill the knowledge core, builder skills turn it into approved positioning, story and proof, the apply skills use it in daily work, and `win-loss-analysis`, `voice-of-customer` and the radars feed what they learn back as proposed changes. `governance.md` maps every skill to a step of this loop.
+Every skill ends with a **Works with** section: what it builds on and whom it hands off to. Read together, they form one chain. Research skills fill the knowledge core, builder skills turn it into approved positioning, story and proof, the apply skills use it in daily work, and `win-loss-analysis`, `voice-of-customer` and the radars feed what they learn back as proposed changes. `governance.md` maps every skill to its step.

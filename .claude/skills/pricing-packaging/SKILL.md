@@ -5,6 +5,8 @@ description: Prepares pricing and packaging decisions for B2B software from the 
 
 # Pricing and packaging
 
+**Step 2 · Derive the foundations**
+
 Price is part of positioning. It tells buyers what the product is worth and whom it is for. Product marketing prepares the decision with evidence; leadership makes it.
 
 Read `knowledge-core/governance.md` first.
@@ -108,8 +110,8 @@ Then compare four models, each with when it fits and what to watch: per agent (a
 
 ## Works with
 
-- **Builds on:** `win-loss-analysis` (price as a loss reason), `icp-builder` (segments), `positioning-workshop` (value), `competitor-profile` (price position); also `adoption-expansion`, `product-intake`.
-- **Hands off to:** `sales-qa` and `deal-coach` (price story, discount rules), `business-case-narrative` (investment), `launch-kit` (packaging of new capabilities), `adoption-expansion` (expansion paths).
+- **Builds on:** `win-loss-analysis` (price as a loss reason), `icp-builder` (segments), `positioning-workshop` (value), `competitor-profile` (price position); also `adoption-expansion`, `product-intake`, `knowledge-core-refresh`.
+- **Hands off to:** `sales-qa` and `deal-coach` (price story, discount rules), `business-case-narrative` (investment), `launch-kit` (packaging of new capabilities), `adoption-expansion` (expansion paths); also `team-playbooks`.
 
 ## Approval
 
