@@ -75,6 +75,11 @@ Read `knowledge-core/governance.md` first.
 - test results, open points
 - "Proposed changes to the knowledge core": the story as a new section in `02-positioning-messaging.md`
 
+## Works with
+
+- **Builds on:** `positioning-workshop` (02), 07 for the shift, `customer-research` or `voice-of-customer` for the default; also `company-voice-profile`.
+- **Hands off to:** `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `content-writer`, `analyst-radar` (briefing storyline), `rep-onboarding`.
+
 ## Approval
 
 **Level 3:** leadership and the PMM lead. Run the Compass first (quick check with `messaging-check`). Then `sales-narrative`, `story-bank`, `market-moment-campaign` and `thought-leadership` derive from the approved version.

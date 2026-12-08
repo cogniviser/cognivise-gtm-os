@@ -22,20 +22,28 @@ Read `knowledge-core/governance.md` first.
 
 ## Steps
 
-1. **List the core capabilities:** what each solves and for which persona. Translate capabilities into benefits, but name the capability itself correctly.
+1. **List the core capabilities:** what each solves and for which persona. Translate capabilities into benefits, but name the capability itself correctly. Use one row per capability: capability → job it gets done → benefit → persona → proof (proof ID or `[OPEN]`).
 2. **Mark differentiation provisionally** (yes / no / parity). Final only after `competitor-profile`.
 3. **Integrations** with type (native, API, partner) and status.
 4. **Release history** from the changelog: date, release, estimated launch tier.
 5. **Roadmap with a communication rule** per topic: may it be named externally? in a deal? only under NDA? The product team sets the rule, not the agent.
+6. **Security, compliance and AI claims:** list certifications with issuer and validity, data locations and sub-processors, and for AI capabilities what the model does, which data it uses and where a human decides. These claims go to legal or the security owner before they count as approved.
+7. **Limits and parity, honestly:** what the product doesn't do, and where it only matches the alternatives. Sales needs this as much as the strengths.
 
 ## Quality rules
 
 - No capability goes in unless documentation or release notes prove it.
 - Roadmap topics without a communication rule count as "not to be named".
+- Certifications and security claims only with a valid certificate or a named owner's approval; expired ones are marked, not deleted.
 
 ## Output
 
 Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-05-product.md`, plus a list of open questions for the product team.
+
+## Works with
+
+- **Builds on:** product documentation and the product team; 00 for the portfolio; also `knowledge-core-setup`.
+- **Hands off to:** `launch-kit`, `pricing-packaging`, `deal-coach`, `sales-qa` and `analyst-radar` (what may be said about the roadmap); `competitor-profile` confirms differentiation.
 
 ## Approval
 

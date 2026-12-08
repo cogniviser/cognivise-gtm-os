@@ -15,6 +15,7 @@ Your AI is only as good as what it knows about your business. These open-source 
 - **Knowledge core** (`knowledge-core/`): Markdown files for the company, customers (ICP and personas), positioning and messaging, competition, proof, product and pricing, analysts and the market. Every skill reads it first.
 - **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast while new and risky content goes to the PMM lead.
 - **Skills** (`.claude/skills/`): each with triggers, inputs, steps, quality rules, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
+- **Handoffs:** every skill ends with "Works with": what it builds on and whom it hands off to.
 - **The loop:** research, validate, apply, learn. Research skills gather evidence, validation turns it into approved knowledge, teams apply it every day, and what they learn flows back as proposed changes. The full mapping is in `governance.md`.
 
 ## Install

@@ -1,6 +1,6 @@
 ---
 name: voice-of-customer
-description: Monthly synthesis of the customer's voice from calls, support tickets, NPS, reviews, lost deals and analyst feedback - what customers value, what bothers them, the words they use compared with our messaging, and a brief the product team can act on. Use for customer feedback, voice of the customer, VoC, what customers like or criticize, or bringing the market into product decisions.
+description: Monthly synthesis of the customer's voice from calls, support tickets, NPS, reviews, lost deals, analyst feedback and the customer advisory board - what customers value, what bothers them, the words they use compared with our messaging, and a brief the product team can act on. Use for customer feedback, voice of the customer, VoC, a customer advisory board, what customers like or criticize, or bringing the market into product decisions.
 ---
 
 # Voice of the customer
@@ -10,6 +10,10 @@ Read `knowledge-core/governance.md` first.
 ## Triggers
 
 Monthly, or before a messaging refresh, a launch or roadmap planning.
+
+## Customer advisory board (optional mode)
+
+When the company runs or plans a customer advisory board: select 8–12 customers from the ICP across segments and roles (not only the happiest); set the purpose (strategy and roadmap feedback, not sales); prepare the agenda with 2–3 open questions per topic; after the meeting, synthesize the findings like any other source, tell members what happened with their input within 30 days, and feed the results into the product brief.
 
 ## Inputs
 
@@ -23,7 +27,7 @@ Monthly, or before a messaging refresh, a launch or roadmap planning.
 ## Steps
 
 1. Collect statements and cluster them by theme: value experienced, problems, wishes, reasons to switch, language used.
-2. For each cluster: frequency, segment, typical customer wording (verbatim).
+2. For each cluster: frequency, segment, typical customer wording (verbatim), and whether it rests on what customers said or on what they did (usage, renewal, expansion, churn, workarounds).
 3. Compare with the messaging architecture: do customers say what we say? Which words do they use that we don't?
 4. Mark new proof candidates for `04-proof-library.md` (with the note "request approval from the customer").
 5. **Write the product brief.** Translate the themes into problems, not feature requests: which job customers can't get done, for which segment, how often, how much revenue is affected (open pipeline lost, renewals at risk), and what the evidence is (verbatim quote, deal ID, ticket, analyst note). Mark what the roadmap in 05 already covers. Rank the problems by revenue affected and frequency.
@@ -48,6 +52,11 @@ Monthly, or before a messaging refresh, a launch or roadmap planning.
 | Problem (customer's words) | Segment | Frequency | Revenue affected | Evidence | On the roadmap? |
 ## Proposed changes to the knowledge core
 ```
+
+## Works with
+
+- **Builds on:** calls, tickets, NPS, reviews, the advisory board, `win-loss-analysis` and analyst feedback in 06; also `analyst-radar`.
+- **Hands off to:** the product team (product brief), `proof-harvest`, `content-writer` and `messaging-check` (customer language), `adoption-expansion`, `thought-leadership`.
 
 ## Approval
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.0 · 2026-12-08
+
+- Every skill has a **Works with** section: what it builds on and whom it hands off to, checked in both directions.
+- Governance: research before asking, at most three questions, the rest as `[OPEN]` or numbered assumptions; stated versus revealed reasons. Also in `CLAUDE.md`.
+- Reference program in `04-proof-library.md`, maintained by `proof-harvest` and fed by `customer-story`: matching, consent, fatigue.
+- `voice-of-customer`: customer advisory board mode.
+- `07-market.md`: regional buying specifics (DACH example: procurement, works council, data protection, form of address, references), used by `deal-coach`, `sales-narrative`, `content-writer` and `abm-play`.
+- `analyst-radar`: a full briefing kit.
+- `win-loss-analysis`, `customer-research`, `voice-of-customer`: label stated and revealed reasons.
+- Sharper: `sales-qa` (answer format, confidence, gap log), `product-intake` (capability map, security and AI claims, honest limits), `rep-onboarding` (certification rubric, ramp metrics), `battlecard-update` (landmines, expiry), `competitive-radar` (routing, silence as a signal), `messaging-check` (must / should / could), `persona-message-test` (downstream validation).
+
 ## 1.3.0 · 2026-12-08
 
 - New skill `content-writer`: web pages, landing pages, emails and one-pagers in the company's voice, built on approved proof.

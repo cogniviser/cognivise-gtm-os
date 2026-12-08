@@ -48,6 +48,11 @@ Per release; at least three weeks before the date for tier 1, one week for tiers
 ## 30-day review (filled in after launch)
 ```
 
+## Works with
+
+- **Builds on:** `product-intake` (05), `pricing-packaging`, 02 and 04.
+- **Hands off to:** `content-writer` (assets), `sales-qa` and `rep-onboarding` (enablement), `adoption-expansion` (feature adoption), `messaging-check`; the 30-day review feeds 02, 04 and 05.
+
 ## Approval
 
 **Level 2:** PMM lead and product owner. Run the Compass first (quick check with `messaging-check`).

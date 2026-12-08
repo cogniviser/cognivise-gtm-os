@@ -26,6 +26,7 @@ Before campaigns, launches or website changes, when several variants are on the 
 ## Quality rules
 
 - **A simulation doesn't replace a real test.** Always label the result as a pre-selection and recommend a real test (customer interviews, A/B test, message-testing panel).
+- **Judge the real test by what it produces downstream,** not by clicks: score the first 15–20 conversations each variant generates for fit (ICP), urgency and budget (0–3 each), and keep the variant whose conversations score highest.
 - Tie every score to concrete persona traits, not taste.
 
 ## Output
@@ -38,6 +39,11 @@ Before campaigns, launches or website changes, when several variants are on the 
 ## Improved variant
 ## Proposal for the real test
 ```
+
+## Works with
+
+- **Builds on:** variants from `content-writer`, `market-moment-campaign` or `positioning-workshop`; personas from `icp-builder`; also `messaging-check`.
+- **Hands off to:** the real test (interviews or A/B), then `content-writer` for the winning variant.
 
 ## Approval
 

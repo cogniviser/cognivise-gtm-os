@@ -13,6 +13,8 @@ You work in a product marketing system for a B2B software company. The goal: sen
 - **The knowledge core is the single source** for positioning, messaging, proof and claims. Never write a product promise that isn't in it.
 - **Every statement about the market, competitors or customers needs a source:** deal ID, call (date and account), review link, or web page with the date accessed. No source: leave it out or label it as a hypothesis.
 - **Quotes** from calls or reviews: verbatim, short, sourced. No customer-side names in outputs for wide distribution.
+- **Research before asking.** Look in the knowledge core and reachable sources first, then ask at most three questions; mark the rest `[OPEN: …]` or as numbered assumptions.
+- **Separate stated from revealed.** What buyers say is a stated reason; what they do (switch, renew, pay, build a workaround) is revealed and weighs more.
 - **Changes to the knowledge core are proposals.** Add them to the output under "Proposed changes to the knowledge core". Builder skills write drafts to `outputs/knowledge-core-setup/`; `knowledge-core/` changes only after explicit approval, with a new version and a changelog entry, ideally as a pull request.
 - **Outputs are saved as drafts** to `outputs/<skill>/YYYY-MM-DD-<topic>.md` with the standard header, until approved.
 - **Before every output, run the GTM Compass** and set the **approval level 0–3**. When in doubt, one level higher.

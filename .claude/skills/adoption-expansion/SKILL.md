@@ -61,6 +61,11 @@ Read `knowledge-core/governance.md` first.
 ## Proposed changes to the knowledge core (01 anti-ICP, 05 milestones and expansion paths)
 ```
 
+## Works with
+
+- **Builds on:** `business-case-narrative` (the promised outcome), `launch-kit`, 02, 04 and 05; also `pricing-packaging`, `voice-of-customer`.
+- **Hands off to:** `customer-story` and `proof-harvest` (results), `win-loss-analysis` (churn reasons), `icp-builder` (anti-ICP), `pricing-packaging` (expansion paths).
+
 ## Approval
 
 **Level 2** for campaigns and templates; changes to 01 and 05 are level 3. Run the Compass first (quick check with `messaging-check`). PMM lead and head of customer success.

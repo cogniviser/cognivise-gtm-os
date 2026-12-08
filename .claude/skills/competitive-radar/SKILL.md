@@ -24,7 +24,9 @@ Weekly (before the GTM radar meeting) or on request for one competitor.
 2. Classify every signal: **product**, **pricing and packaging**, **messaging**, **people and expansion**, **customers and partners**, **analysts**.
 3. Rate relevance (high / medium / low): does it touch one of our messaging pillars, our ICP or open deals?
 4. For every high-relevance signal: what does it mean for us, and what's the recommended response (battlecard, messaging, product, none)?
-5. Don't report signals already recorded in the competitor profiles.
+5. Don't report signals already recorded in the competitor profiles or in last week's radar.
+6. Watch for silence as well: a competitor that stops mentioning a product, a segment or a price point may be retreating. Report it as a hypothesis.
+7. Route each high-relevance signal to one owner with a date: PMM (messaging), sales (battlecard via `battlecard-update`), product (05), leadership (pricing or strategy).
 
 ## Quality rules
 
@@ -49,6 +51,11 @@ Weekly (before the GTM radar meeting) or on request for one competitor.
 - 03-competitors/[name].md → section "Signals": …
 - 07-market.md → section "Signals": market-level moves (a new category term, a regulation, a shift in how buyers buy)
 ```
+
+## Works with
+
+- **Builds on:** competitor profiles (03) and public sources.
+- **Hands off to:** `battlecard-update`, `competitor-profile` (signals section), 07 (market signals), `analyst-radar`, `market-moment-campaign` (moments).
 
 ## Approval
 

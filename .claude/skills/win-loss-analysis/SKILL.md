@@ -22,7 +22,7 @@ Monthly before the win/loss review, or after a strategic deal closes (won or los
 
 1. Segment the deals: won / lost / no decision; by competitor and segment. Treat "no decision" as its own outcome: the opponent there is the status quo, not a competitor.
 2. Derive the real reasons for each deal from the transcripts. The CRM loss-reason field is often incomplete.
-3. Back every reason with **at least one verbatim quote** (deal ID, call date).
+3. Back every reason with **at least one verbatim quote** (deal ID, call date). Label each reason as stated (what the buyer or the rep said) or revealed (what the buyer did: chose a competitor, stayed with the status quo, cut the scope, asked for a discount). Weight revealed reasons higher.
 4. Group reasons into patterns: product gap, price and value, messaging and understanding, sales process, trust and references, timing.
 5. Compare the patterns with the messaging architecture: where does a pillar not land? Where does a competitor argue better?
 6. One recommendation per pattern, with an owner: PMM, sales, product, CS or RevOps.
@@ -55,6 +55,11 @@ period · deals won / lost / no decision · win rate overall and per main compet
 - Product: …
 - CRM loss reasons (RevOps): …
 ```
+
+## Works with
+
+- **Builds on:** the CRM, call transcripts, buyer interviews and `deal-coach` notes; also `adoption-expansion`, `business-case-narrative`.
+- **Hands off to:** `battlecard-update`, `voice-of-customer` (product brief), `proof-harvest`, `icp-builder` (anti-ICP), `pricing-packaging`, `positioning-workshop` (quarterly refresh), RevOps (loss reasons).
 
 ## Approval
 

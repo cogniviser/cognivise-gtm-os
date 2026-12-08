@@ -43,6 +43,11 @@ Read `knowledge-core/governance.md` first.
 
 `outputs/thought-leadership/YYYY-MM-DD-<person>.md`: point of view, pillars, editorial plan, drafts with hook variants, measurement plan.
 
+## Works with
+
+- **Builds on:** `strategic-narrative`, 07, `voice-of-customer`, `win-loss-analysis` and `competitive-radar`; also `market-moment-campaign`, `story-bank`.
+- **Hands off to:** `market-moment-campaign` (voices for a campaign), `messaging-check`.
+
 ## Approval
 
 **Level 0 when a post passes the Compass and uses approved proof only; the person approves it. Otherwise level 2. Point of view and pillars: level 2.** Run the Compass first (quick check with `messaging-check`). The person and the PMM lead.

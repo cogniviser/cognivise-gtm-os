@@ -29,6 +29,19 @@ The changes that give the core story its "why now". Each one is backed by a sour
 |---|---|
 | [e.g. where buyers research, the role of AI search and analysts, typical buying group size, budget cycles] | |
 
+## Regional buying specifics
+
+How buying differs in the regions the company sells to. Example rows for DACH; replace or extend per region.
+
+| Topic | What applies | Consequence for sales and marketing | Source · date |
+|---|---|---|---|
+| Procurement | [e.g. formal RFPs from a certain deal size, framework agreements, public tenders] | | |
+| Works council and co-determination | [e.g. tools that can monitor employee performance need works council approval in Germany] | [plan time; prepare a works council brief] | |
+| Data protection and hosting | [e.g. GDPR, data processing agreement, EU or German hosting, BSI C5] | | |
+| Language and address | [e.g. German materials, formal "Sie" in first contact] | | |
+| References | [e.g. buyers expect references from their own country and industry] | | |
+| Events and channels | [trade fairs, associations, publications that matter] | | |
+
 ## Moments calendar (next 12 months)
 
 | Date | Moment | Type (regulation / analyst report / event / budget cycle) | Affected personas | Source · accessed |

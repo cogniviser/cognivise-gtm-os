@@ -43,6 +43,11 @@ Read `knowledge-core/governance.md` first.
 
 `outputs/business-case-narrative/YYYY-MM-DD-<account>.md`: one-pager, a calculation structure with assumptions, Q&A for the champion. Internal; shared with the customer only after approval.
 
+## Works with
+
+- **Builds on:** `deal-coach`, 04 and the customer's own numbers; `pricing-packaging` for terms.
+- **Hands off to:** the champion; `adoption-expansion` (the baseline for value reviews); `win-loss-analysis`.
+
 ## Approval
 
 **Level 1; level 2 if it uses numbers from 04 beyond their approval.** Run the Compass first (quick check with `messaging-check`). Account owner and PMM lead; prices by the head of sales.

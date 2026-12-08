@@ -25,6 +25,8 @@ After a high-relevance radar signal, after the monthly win/loss review, or on re
 3. Derive "When we win" from win/loss evidence only.
 4. Answer the competitor's claims briefly and with proof; add discovery questions.
 5. Flag traps: statements sales should **not** make (unprovable, legally sensitive).
+6. **Landmines:** two or three discovery questions that surface a weakness of the competitor honestly, without naming it, because they are about the buyer's needs.
+7. **Set an expiry date** (default three months, or the next major release of either side) and list what would trigger an earlier update.
 
 ## Quality rules
 
@@ -44,10 +46,16 @@ After a high-relevance radar signal, after the monthly win/loss review, or on re
 ## Their strengths, and how we handle them
 ## Objections and answers
 | They say | We say | Proof |
-## Discovery questions that surface our strengths
+## Discovery questions that surface our strengths (landmines)
 ## Don't say
 ## Changes since the last version
+## Valid until · update triggers
 ```
+
+## Works with
+
+- **Builds on:** `competitor-profile`, `competitive-radar` and `win-loss-analysis`.
+- **Hands off to:** `deal-coach`, `sales-qa`, `rep-onboarding`, `sales-narrative` (objections).
 
 ## Approval
 

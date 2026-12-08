@@ -78,6 +78,11 @@ The order is binding: without clear value, no target group helps; without a targ
 
 Plus a one-page version for the leadership team.
 
+## Works with
+
+- **Builds on:** whatever exists in the knowledge core; conversations, CRM and assets otherwise; `messaging-check` for the asset review.
+- **Hands off to:** `knowledge-core-setup` and the builder skill named for each gap in the 90-day plan.
+
 ## Approval
 
 **Level 2** (a finding for leadership); any knowledge core changes that follow are level 3. Run the Compass first (quick check with `messaging-check`). PMM lead; results workshop with leadership.

@@ -24,6 +24,7 @@ Read `knowledge-core/governance.md` first.
 - `04-proof-library.md` (approved proof only), `07-market.md` (shifts and moments, if the asset uses one)
 - Customer language from `voice-of-customer` or `customer-research`
 - The current version of the asset, if it exists
+- `07-market.md`, section "Regional buying specifics", for language, form of address and references per region
 
 ## Steps
 
@@ -59,6 +60,11 @@ reader · goal · action · channel · pillar
 ## Messaging check (quick)
 ## Open questions
 ```
+
+## Works with
+
+- **Builds on:** 00 (voice), 01, 02 and the core story, 04, 07; customer language from `voice-of-customer`; briefs from `launch-kit` and `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `customer-story`, `persona-message-test`, `positioning-workshop`, `sales-narrative`, `strategic-narrative`.
+- **Hands off to:** `messaging-check` (always), `persona-message-test` (when variants compete), the approver at the level set.
 
 ## Approval
 

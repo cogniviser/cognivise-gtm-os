@@ -32,6 +32,13 @@ These skills stand on the work of others. We adopted patterns and principles, no
 | [wondelai/skills](https://github.com/wondelai/skills) (MIT) | `mom-test`, `good-strategy-bad-strategy`, `monetizing-innovation` | interview rules, bad-strategy check, pricing principles |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) (MIT) | `icp-builder` | separating assumptions from evidence |
 | menkesu/awesome-pm-skills, guia-matthieu/clawfu-skills (MIT) | `positioning-craft`, `positioning` | Dunford's components, choosing a positioning strategy |
+| [product-on-purpose/pm-skills](https://github.com/product-on-purpose/pm-skills) (Apache-2.0) | the library structure | a template and a worked example per skill as a quality anchor (planned) |
+| [sidchaudhary/gtm-skills](https://github.com/sidchaudhary/gtm-skills) (MIT) | `win-loss-analysis` | stated versus revealed reasons; research first, then at most three questions |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) (MIT) | `analyst-relations-brief`, `customer-advisory-board` | the analyst briefing kit (one message, demo mapped to criteria, hard questions, follow-up); the advisory board mode |
+| [gtmagents/gtm-agents](https://github.com/gtmagents/gtm-agents) (Apache-2.0) | `reference-ops` | the reference program: matching, consent, fatigue, closing the loop with the customer |
+| [swan-gtm/gtm-skills](https://github.com/swan-gtm/gtm-skills) (MIT) | `message-validation` | judging messages by the quality of the conversations they produce, not by clicks |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (MIT) | `marketing-strategy-pmm` | regional playbooks, including DACH |
+| deanpeters/Product-Manager-Skills (CC BY-NC-SA 4.0) | `message-house`, `buying-journey-enablement` | ideas only, no text, because the license excludes commercial use; packaged downloads per client |
 | chadboyda/agent-gtm-skills, extruct-ai/gtm-skills (no license stated) | `positioning-icp`, `context-building` | ideas only, no text: scoring fit and readiness separately; feeding call and campaign insights back |
 
 ## What we added

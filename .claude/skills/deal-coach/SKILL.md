@@ -17,6 +17,7 @@ On request from a rep, before an important meeting or after a call.
 - Transcripts of previous calls
 - Public information on the account, with dates: annual report or funding, leadership changes, job ads, press, regulation that affects them
 - `01-icp-personas.md`, `02-positioning-messaging.md`, `03-competitors/`, `04-proof-library.md`, the current battlecard
+- `07-market.md` (regional buying specifics, e.g. procurement, works council, data protection)
 
 ## Steps
 
@@ -49,6 +50,11 @@ On request from a rep, before an important meeting or after a call.
 ## Risks and gaps
 ## Next steps and discovery questions
 ```
+
+## Works with
+
+- **Builds on:** 01, 02, 04, 07, the current battlecard, `story-bank` and `sales-narrative`; also `abm-play`, `battlecard-update`, `icp-builder`, `pricing-packaging`, `product-intake`, `proof-harvest`.
+- **Hands off to:** `business-case-narrative` (no-decision risk), `proof-harvest` (reference calls), `win-loss-analysis` after the deal closes.
 
 ## Approval
 

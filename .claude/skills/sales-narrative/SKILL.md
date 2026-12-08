@@ -24,6 +24,7 @@ Read `knowledge-core/governance.md` first.
 - `03-competitors/` and current battlecards
 - `04-proof-library.md`, `07-market.md` (the insight and the shift the pitch opens with)
 - Optional: 3–5 recorded first calls (the best and the weakest)
+- `07-market.md`, section "Regional buying specifics", for the objections and proof buyers in each region expect
 
 ## Steps
 
@@ -52,6 +53,11 @@ Read `knowledge-core/governance.md` first.
 - slide outline with speaker notes
 - persona matrix, discovery questions, demo story
 - practice tasks for `rep-onboarding`
+
+## Works with
+
+- **Builds on:** `strategic-narrative` or 02, `icp-builder`, `battlecard-update`, 04 and 07; also `market-moment-campaign`, `positioning-workshop`, `story-bank`.
+- **Hands off to:** `deal-coach`, `story-bank`, `rep-onboarding`, `content-writer` (sales one-pagers).
 
 ## Approval
 

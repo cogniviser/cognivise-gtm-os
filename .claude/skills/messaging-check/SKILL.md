@@ -37,7 +37,7 @@ Every new or revised asset, before it is published or handed to sales.
 3. Check every claim against the proof library: approved, internal, missing.
 4. Check glossary and voice (banned words, wrong terms, form of address) and do a **Zinsser pass**: flag sentences over 20 words, noun stacks, passive voice, fillers and dash interruptions, and suggest shorter versions. Flag the opposite too: piled-up fragments and antitheses ("Not X. But Y.") that sound constructed (`company-voice-profile/references/zinsser.md`). Check that the text speaks about the reader's situation, not about "the market" in general.
 5. Check the fit with the persona: does the asset address their goals and concerns?
-6. Propose concrete changes: original sentence → suggestion → reason.
+6. Propose concrete changes: original sentence → suggestion → reason. Mark each change as **must** (an unapproved claim, a legal or competitor risk, a wrong fact), **should** (off-message, wrong term, unclear) or **could** (style). An asset can go out once all "must" changes are made.
 
 ## Quality rules
 
@@ -58,8 +58,13 @@ Approval level: [0–3], reason
 ## Claims
 | Claim | Proof ID | Status |
 ## Proposed changes
-| Original | Suggestion | Reason |
+| Severity (must / should / could) | Original | Suggestion | Reason |
 ```
+
+## Works with
+
+- **Builds on:** any asset, often from `content-writer`, `launch-kit`, `sales-narrative` or `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `positioning-workshop`, `thought-leadership`, `voice-of-customer`.
+- **Hands off to:** the approver at the level it sets; `persona-message-test` when variants need a pre-test; proposed changes back to 02 and 04.
 
 ## Approval
 

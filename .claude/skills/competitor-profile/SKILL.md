@@ -43,6 +43,11 @@ Read `knowledge-core/governance.md` first.
 
 Draft in `outputs/competitor-profile/YYYY-MM-DD-<slug>.md` following the template, plus a "Raw data" section pointing to the folder.
 
+## Works with
+
+- **Builds on:** public sources, deals and `win-loss-analysis`; signals from `competitive-radar`; also `knowledge-core-setup`, `product-intake`.
+- **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements).
+
 ## Approval
 
 **Level 3:** PMM lead. Run the Compass first (quick check with `messaging-check`). After approval, move it to `knowledge-core/03-competitors/<slug>.md`. The battlecard follows via `battlecard-update`.

@@ -1,6 +1,6 @@
 ---
 name: proof-harvest
-description: Collects and maintains proof for 04-proof-library.md - metrics, quotes, references, certifications and analyst mentions - with approval status and expiry date, including the approval request to the customer. Use for proof points, references, case studies, customer quotes or evidence for claims.
+description: Collects and maintains proof for 04-proof-library.md - metrics, quotes, references, certifications and analyst mentions - with approval status and expiry date, the approval request to the customer, and the reference program (matching, consent, fatigue). Use for proof points, references, reference calls, case studies, customer quotes or evidence for claims.
 ---
 
 # Harvest proof
@@ -30,6 +30,12 @@ Read `knowledge-core/governance.md` first.
    - `requested`: approval in progress
 4. **Set an expiry date** (default 24 months; metrics 12 months).
 5. **Draft the approval request** for important candidates (see below).
+6. **Maintain the reference program** (section in 04): match each reference request by persona, industry, size, region, language and use case; check consent and how often the customer was asked lately; brief the customer before the call (who, why, what the prospect cares about); afterwards log the use, thank them and tell them the outcome. Flag over-used references and gaps by segment.
+
+## Works with
+
+- **Builds on:** `customer-research`, `voice-of-customer`, `win-loss-analysis`, `customer-story` and CS; also `adoption-expansion`, `analyst-radar`, `deal-coach`, `knowledge-core-setup`.
+- **Hands off to:** every skill that makes a claim; `story-bank`, `customer-story` and `analyst-radar` (references); `deal-coach` (reference calls).
 
 ## Approval request template (short, to the customer contact)
 
@@ -49,6 +55,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-04-proof.md`:
 ```
 | ID | Type | Statement | Customer | Pillar | Source | Status | Valid until |
 ## Gaps per pillar
+## Reference program: gaps and over-used references
 ## Open approval requests
 ```
 

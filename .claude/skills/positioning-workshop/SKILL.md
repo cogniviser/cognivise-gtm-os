@@ -55,6 +55,11 @@ Agenda and preparation: [references/workshop.md](references/workshop.md)
 
 Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-02-positioning.md` following the template, plus test results and open decisions.
 
+## Works with
+
+- **Builds on:** drafts of 00, 01, 03 and 04, and `customer-research`; `persona-message-test` as a pre-test; also `competitor-profile`, `icp-builder`, `knowledge-core-setup`, `win-loss-analysis`.
+- **Hands off to:** `strategic-narrative`, `sales-narrative`, `content-writer`, `messaging-check` (pillars, claims, glossary), `pricing-packaging` (value).
+
 ## Approval
 
 **Level 3:** leadership, head of sales, product and the PMM lead. Run the Compass first (quick check with `messaging-check`). Then version 1.0 in `knowledge-core/`.

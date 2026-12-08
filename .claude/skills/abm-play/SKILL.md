@@ -20,6 +20,7 @@ Read `knowledge-core/governance.md` first.
 - `01-icp-personas.md` (ICP, anti-ICP, buying group, triggers)
 - CRM: accounts, contacts, history; signals from tools (e.g. intent data) with source and date
 - The core story, `sales-narrative`, `story-bank`, `04-proof-library.md`
+- `07-market.md`, section "Regional buying specifics", for outreach rules, language and the right entry point per region
 
 ## Steps
 
@@ -41,6 +42,11 @@ Read `knowledge-core/governance.md` first.
 ## Output
 
 `outputs/abm-play/YYYY-MM-DD-<tier-or-account>.md`: account list with scoring and signals, buying group map, story matrix, sequence, handoffs, measurement plan.
+
+## Works with
+
+- **Builds on:** `icp-builder` (fit and signals), 07, `strategic-narrative`, `story-bank` and `sales-narrative`; also `market-moment-campaign`.
+- **Hands off to:** `content-writer` (messages), `messaging-check`, `deal-coach` once meetings happen.
 
 ## Approval
 

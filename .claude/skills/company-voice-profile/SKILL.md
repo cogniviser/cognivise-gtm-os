@@ -62,6 +62,11 @@ Read `knowledge-core/governance.md` first.
 
 Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the template (parts 1–11), a draft of `07-market.md` in `outputs/knowledge-core-setup/YYYY-MM-DD-07-market.md`, interview notes (internal) and a list of open questions.
 
+## Works with
+
+- **Builds on:** the narrative inventory from `knowledge-core-setup`.
+- **Hands off to:** every skill (00 is read first); `content-writer` and `messaging-check` for voice; `strategic-narrative` for strategy and stance; 07 for the story, pitch and campaign skills.
+
 ## Approval
 
 **Level 3:** leadership and the PMM lead. Run the Compass first (quick check with `messaging-check`). After approval, move it to `knowledge-core/00-company.md` as version 1.0.

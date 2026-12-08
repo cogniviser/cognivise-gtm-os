@@ -46,6 +46,11 @@ Read `knowledge-core/governance.md` first.
 
 `outputs/market-moment-campaign/YYYY-MM-DD-<moment>.md`: moment rating, campaign idea in one sentence, message per persona, asset list, channel and timing plan, sales package, measurement plan. Runs through `messaging-check` before publication.
 
+## Works with
+
+- **Builds on:** `strategic-narrative`, 07 (moments calendar), `competitive-radar` and `analyst-radar`; also `thought-leadership`.
+- **Hands off to:** `content-writer` (assets), `persona-message-test`, `abm-play` (target accounts), `thought-leadership` (voices), `sales-narrative` (talk track).
+
 ## Approval
 
 **Level 2; level 3 when regulation or analysts are involved.** Run the Compass first (quick check with `messaging-check`). Head of marketing and PMM lead; regulatory topics also need an expert review.

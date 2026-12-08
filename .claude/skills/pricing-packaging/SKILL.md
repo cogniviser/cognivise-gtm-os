@@ -74,6 +74,11 @@ Read `knowledge-core/governance.md` first.
 ## Proposed changes to the knowledge core (00 pricing logic, 05 packages)
 ```
 
+## Works with
+
+- **Builds on:** `win-loss-analysis` (price as a loss reason), `icp-builder` (segments), `positioning-workshop` (value), `competitor-profile` (price position); also `adoption-expansion`, `product-intake`.
+- **Hands off to:** `sales-qa` and `deal-coach` (price story, discount rules), `business-case-narrative` (investment), `launch-kit` (packaging of new capabilities), `adoption-expansion` (expansion paths).
+
 ## Approval
 
 **Level 3:** leadership, head of sales, finance and the PMM lead. Run the Compass first (quick check with `messaging-check`).

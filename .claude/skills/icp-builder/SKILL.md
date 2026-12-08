@@ -79,6 +79,11 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-01-icp.md` following the templ
 - attribute analysis (a table of all tested attributes with metrics)
 - a list of assumptions with a plan to test them (whom to interview, which data is missing)
 
+## Works with
+
+- **Builds on:** `customer-research`, the CRM and `win-loss-analysis`; 00 for where to play; also `adoption-expansion`, `knowledge-core-setup`.
+- **Hands off to:** `positioning-workshop`, `abm-play` (selection and signals), `deal-coach` and `sales-narrative` (buying group), `persona-message-test` (personas), RevOps (scoring in the CRM).
+
 ## Approval
 
 **Level 3:** PMM lead with the head of sales; personas also checked by two reps. Run the Compass first (quick check with `messaging-check`).

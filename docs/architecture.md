@@ -63,3 +63,7 @@ The PMM lead prioritizes, keeps the rhythm and approves anything new (levels 2â€
 ## Feedback loop
 
 Results from deals (won, lost, objections) and from customers (adoption, churn, expansion) flow back through the CRM and calls as new signals. The system learns every quarter.
+
+## How the skills hand off
+
+Every skill ends with a **Works with** section: what it builds on and whom it hands off to. Read together, they form one chain. Research skills fill the knowledge core, builder skills turn it into approved positioning, story and proof, the apply skills use it in daily work, and `win-loss-analysis`, `voice-of-customer` and the radars feed what they learn back as proposed changes. `governance.md` maps every skill to a step of this loop.

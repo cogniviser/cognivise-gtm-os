@@ -101,6 +101,11 @@ Approval level per `knowledge-core/governance.md`: **level 3**.
 - Only then write into `knowledge-core/`, ideally as a pull request.
 - Every file: raise the version (0.x = draft, 1.0 = first approval) and add a changelog entry with date, change and reason.
 
+## Works with
+
+- **Builds on:** `foundation-check` (which gaps to fix first); also `sales-qa`.
+- **Hands off to:** the builder skills in order: `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`, `analyst-radar`; every other skill reads the result.
+
 ## Quality rules
 
 - Never invent. Mark unknowns as `[OPEN: question · owner]`.

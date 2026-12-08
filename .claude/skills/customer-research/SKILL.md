@@ -44,6 +44,7 @@ Order: 1 and 2 first, then 3. That way you know what to ask, and in whose words.
    - **High:** 3+ independent sources, unprompted, across segments
    - **Medium:** 2 sources, or one segment only
    - **Low:** a single source. Label it as a hypothesis.
+- Label every insight as stated (what people said) or revealed (what they did: switched, paid, renewed, built a workaround). Where the two disagree, trust the behavior and note the gap.
 
 ## Scope
 
@@ -68,6 +69,11 @@ For the ICP and personas, `icp-builder` has its own guide focused on the buying 
 ## Proof candidates for 04-proof-library (request approval)
 ## Proposed changes to 01, 02, 04
 ```
+
+## Works with
+
+- **Builds on:** transcripts, reviews and tickets; `knowledge-core-setup` for the source list.
+- **Hands off to:** `icp-builder` (buying insights), `positioning-workshop` (alternatives, value, language), `proof-harvest` (proof candidates), `strategic-narrative` (the default and the shift).
 
 ## Approval
 

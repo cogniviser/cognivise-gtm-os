@@ -54,6 +54,11 @@ Read `knowledge-core/governance.md` first.
 
 `outputs/story-bank/YYYY-MM-DD-story-bank.md`: matrix, stories in bullet form, gap list, proposed changes to 04.
 
+## Works with
+
+- **Builds on:** `customer-story`, `proof-harvest`, `win-loss-analysis` and `voice-of-customer`; also `sales-narrative`.
+- **Hands off to:** `deal-coach`, `sales-narrative`, `rep-onboarding`, `abm-play`, `thought-leadership`.
+
 ## Approval
 
 **Level 2 for the story bank; telling a single story is level 0.** Run the Compass first (quick check with `messaging-check`). PMM lead; stories with customer names also need customer approval per 04.

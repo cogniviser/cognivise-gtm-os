@@ -23,6 +23,8 @@ For every new person in sales or customer success; again as a refresher after ev
 2. Per week: reading (files), one exercise (e.g. record a pitch to a CFO), five knowledge questions.
 3. Role-play scenarios from real (pseudonymized) win/loss cases.
 4. Final check: elevator pitch, three objections, one competitive comparison.
+5. **Certification rubric** for the manager: per element (story, discovery, proof, objections, competition) a score of 1–4 with what each level looks like. Certified from an average of 3 with no element below 2.
+6. **Ramp metrics** agreed with the manager: time to first qualified meeting, to first proposal and to first closed deal, compared with the team median.
 
 ## Quality rules
 
@@ -37,8 +39,14 @@ For every new person in sales or customer success; again as a refresher after ev
 ## Learning path (four weeks)
 ## Exercises and role plays
 ## Knowledge check with answers (separate section for the manager)
-## Completion criteria
+## Certification rubric
+## Completion criteria and ramp metrics
 ```
+
+## Works with
+
+- **Builds on:** the knowledge core, `sales-narrative`, `battlecard-update`, `story-bank` and `win-loss-analysis` (role plays); also `launch-kit`, `strategic-narrative`.
+- **Hands off to:** the manager (certification); questions from new reps go to the `sales-qa` gap list.
 
 ## Approval
 

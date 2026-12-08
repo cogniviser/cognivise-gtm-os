@@ -9,10 +9,11 @@ These rules apply to every skill and every output. They keep AI output accurate,
 1. **The knowledge core is the single source** for positioning, messaging, proof and claims. Never write a product promise that is not in it.
 2. **Every statement about the market, competitors or customers needs a source:** a deal ID, a call (date and account), a review link, or a web page with the date you accessed it. No source: leave it out or label it as a hypothesis.
 3. **Quotes** from calls or reviews are verbatim, short and sourced. No customer-side names in outputs meant for wide distribution.
-4. **Never invent.** If information is missing, ask, or mark it `[OPEN: …]`.
-5. **Competitors are described fairly.** No disparaging or unproven claims. Name their real strengths.
-6. **Analysts:** never promise a placement or imply influence.
-7. **Changes to the knowledge core are proposals.** Add them to the output under "Proposed changes to the knowledge core". The PMM lead decides. Builder skills write drafts to `outputs/knowledge-core-setup/`; files in `knowledge-core/` change only after explicit approval, with a new version number and a changelog entry.
+4. **Never invent.** If information is missing, first look in the knowledge core and in the sources you can reach. Then ask at most three questions. Anything still open is marked `[OPEN: …]` or stated as a numbered assumption the person can correct.
+5. **Separate what people say from what they do.** A buyer's explanation is a stated reason; switching, renewing, paying or building a workaround is a revealed one. Label each and weight revealed reasons higher. Notes written by the seller after the fact are stated reasons.
+6. **Competitors are described fairly.** No disparaging or unproven claims. Name their real strengths.
+7. **Analysts:** never promise a placement or imply influence.
+8. **Changes to the knowledge core are proposals.** Add them to the output under "Proposed changes to the knowledge core". The PMM lead decides. Builder skills write drafts to `outputs/knowledge-core-setup/`; files in `knowledge-core/` change only after explicit approval, with a new version number and a changelog entry.
 
 ## The loop: research, validate, apply, learn
 

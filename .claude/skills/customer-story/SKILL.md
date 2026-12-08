@@ -38,6 +38,7 @@ Read `knowledge-core/governance.md` first.
    - LinkedIn: a short post from the customer's point of view, approved by the customer
    - Analysts: a reference profile for `analyst-radar`
 6. **Get approval.** Text, quotes, numbers, logo: in writing, with a date. Update the status in 04.
+7. **Ask about the reference program.** Would the customer also take prospect calls, analyst calls or press? Record what they agree to, for how long, in the reference program in 04.
 
 ## Quality rules
 
@@ -49,6 +50,11 @@ Read `knowledge-core/governance.md` first.
 ## Output
 
 `outputs/customer-story/YYYY-MM-DD-<customer-or-industry>.md` with all versions, interview notes (internal), approval status and "Proposed changes to the knowledge core" (new or updated proof in 04).
+
+## Works with
+
+- **Builds on:** `proof-harvest` (candidates and status), `adoption-expansion` (value reviews), CS.
+- **Hands off to:** 04 (proof and the reference program), `story-bank`, `content-writer` (website version), `analyst-radar` (reference profiles).
 
 ## Approval
 
