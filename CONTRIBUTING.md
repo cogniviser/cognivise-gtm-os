@@ -10,7 +10,7 @@ Improvements from practitioners make these skills better. Every contribution is 
 
 ## How
 
-1. Read `docs/skill-spec.md`.
+1. Read `docs/skill-spec.md`. With an agent, use `tools/pmm-skill-builder`: it builds or upgrades a skill step by step and reviews it against the rubric in `tools/pmm-skill-builder/references/review-rubric.md`.
 2. Branch: `skill/<name>`, `fix/<name>` or `docs/<topic>`.
 3. Change the skill, add or update its test cases, and add a line under "Unreleased" in `CHANGELOG.md`.
 4. Run `python3 scripts/lint-skills.py` and `claude plugin validate .`.

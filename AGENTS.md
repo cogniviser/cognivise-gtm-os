@@ -4,7 +4,7 @@ This file is for changing the skills. The working rules for using them in a comp
 
 | If the task is | Read |
 |---|---|
-| Writing or changing a skill | `docs/skill-spec.md` |
+| Writing or changing a skill | `docs/skill-spec.md`, then the `tools/pmm-skill-builder` skill (modes Build, Upgrade, Review) |
 | How the skills fit together | `docs/architecture.md`, the step table in `skills/knowledge-core-setup/templates/governance.md` |
 | Knowledge-core files and templates | `skills/knowledge-core-setup/templates/` |
 | Tools and connectors | `docs/connectors.md` |
@@ -22,6 +22,7 @@ commands/              slash commands for the main jobs
 hooks/                 the send guard
 evals/                 test cases per skill and results
 examples/kelvra/    a fictional company with a filled knowledge core
+tools/                 skills for maintaining this library (pmm-skill-builder), not loaded by users
 scripts/               lint-skills.py, check-output.py (shortcut)
 docs/                  architecture, spec, connectors, rhythm, rollout, credits
 ```

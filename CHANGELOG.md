@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New: `tools/pmm-skill-builder`, the skill for building, upgrading and reviewing skills to the quality standard. Twelve steps from job definition to wiring; references with the SKILL.md template, reference-file templates, test-case template, page for humans, a 12-criteria review rubric (pass at 20 of 24) and a wiring checklist. Kept outside `skills/` so users of the library don't load it.
+
 ## 1.8.0 · 2026-12-08
 
 - **Skills live in `skills/` at the root**, one folder each, in the open Agent Skills format. They are no longer tied to Claude.

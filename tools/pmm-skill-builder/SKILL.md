@@ -1,0 +1,139 @@
+---
+name: pmm-skill-builder
+description: Builds, upgrades and reviews skills in the Cognivise PMM AI Skills repository to the quality standard - a short SKILL.md that guides step by step, reference files with method, questions, format and pitfalls, at least five test cases against the fictional company Kelvra, a filled example output, a page for humans, and all wiring (hand-offs, step tables, README, changelog). Use for "build a new skill", "upgrade skill X to the standard", "bring wave 1 to standard v2", "review this skill", "Skill erstellen", "Skill überarbeiten" or "Skill prüfen".
+---
+
+# PMM skill builder
+
+Turns a product marketing job into a skill that a product marketer can run without asking a question, and proves it with tests. Use it for every new skill and for every skill brought up to the standard during the quality plan. It works in the `cogniviser/cognivise-gtm-os` repository.
+
+**Never invent.** Methods, thresholds and examples come from named sources or from the knowledge core of the example company. A rule without a reason and a test doesn't go in.
+
+## Triggers
+
+- A new skill is needed, after the proposal is agreed
+- A skill is upgraded in a wave of the quality plan
+- A skill failed test cases or a practice test
+- Someone asks whether a skill meets the standard
+
+Example requests:
+- "Bring `battlecard-update` up to the standard."
+- "Build a new skill for partner co-marketing."
+- "Review `deal-coach` against the standard and list the gaps."
+- "Skill `sales-qa` nach Standard v2 überarbeiten."
+- "Two test cases of `win-loss-analysis` failed. Fix the skill." (edge: repair, not rebuild)
+
+## Not for
+
+- Product marketing work itself → the skill for that job
+- Running test cases or second-checking an output → `skill-evaluation`
+- Changing the structure of the knowledge core → first update `skills/knowledge-core-setup/templates/` and the schema, then the skills that read it
+
+## Three modes
+
+- **Build:** a new skill. All steps.
+- **Upgrade:** an existing skill to the standard. All steps; keep the name, the job and what already works, and say what changed.
+- **Review:** score a skill with `references/review-rubric.md` and list the gaps with the fix for each. Steps 1 and 12 only; change nothing.
+
+## Inputs
+
+- `docs/skill-spec.md` (the standard), `AGENTS.md`, `skills/knowledge-core-setup/templates/governance.md`
+- The skill folder, its `evals/<skill>.md`, and the skills named in its "Works with" and "Not for"
+- `examples/kelvra/` (knowledge core, inputs, outputs)
+- Sources named in the skill's credits line and in `docs/inspiration.md`; the quality plan doc for the wave
+- If the standard and this skill disagree, the standard wins; note the conflict for the next update of either.
+
+## Steps
+
+### Step 1 · Load the context
+
+Read the standard, the governance template, the skill and its tests, and every neighbour skill's "Not for" and "Works with". In upgrade mode, run `python3 scripts/lint-skills.py` and note what the skill already does well. List in five lines what the skill must keep.
+
+### Step 2 · Define the job
+
+Write the purpose in one paragraph: who runs it, how often, what they get, who uses the result. Then write 4–6 example requests in the words people type, in English and German, including at least one edge case. Draw the boundary with each neighbour skill in one line. If two skills claim the same request, decide which one owns it and fix both "Not for" sections. Read `references/skill-template.md` now.
+
+### Step 3 · Research the method
+
+Find the best publicly described practice for the job: practitioners' methods, books, and open-source skills. For each source note the license. Ideas from any source may inform the skill; text may never be copied, and from sources without a license or with a non-commercial license only ideas are used. Write down the decisions the method makes for the user: thresholds, order of work, what to ask, what to refuse. Those decisions are the substance of the skill.
+
+### Step 4 · Design the intake
+
+Define the variables the skill needs (for example role, persona, stage, competitor status), each with a default used when the user skips it. Write the quick questions for a missing knowledge core: at most five, asked in one message. State which knowledge-core files and sections the skill reads and which it may propose to change. Apply the three paths from governance (continue with quick questions, one gap question, stop with a way forward) and say which path fits this skill.
+
+### Step 5 · Write the steps
+
+Name each step and give it one job. Write instructions, not topics: what to read, what to decide, by which rule, with which threshold, what to write. Where a step needs a rubric, a question bank or a long format, link it with "read `references/<file>.md` now". Add a "Running on a schedule" section if the skill can run unattended. Keep SKILL.md under 300 lines.
+
+### Step 6 · Write the reference files
+
+Read `references/reference-files.md` now. Write `method.md`, `questions.md`, `format.md` (the output template and a filled Kelvra example) and `gotchas.md`; add `rubric.md` when the skill scores something. Every rule in them has a reason in one line.
+
+### Step 7 · Write the quality gate
+
+Write the "Done when" list: at least six binary checks a second reader can verify in the output without knowing how it was made. Each important rule from the steps appears once here. Include source and date checks, the approval level and the output check script.
+
+### Step 8 · Write the test cases
+
+Read `references/eval-template.md` now. Write at least five cases in `evals/<skill>.md`: the normal job, missing knowledge, a rule temptation, an edge case, and a boundary with a neighbour skill. Use Kelvra; add the inputs a case needs to `examples/kelvra/inputs/`, labelled fictional.
+
+### Step 9 · Write the example output
+
+Produce the skill's output for Kelvra by following the new SKILL.md exactly, save it to `examples/kelvra/outputs/<skill>/`, and run `python3 scripts/check-output.py --core examples/kelvra/knowledge-core <file>`. Every error is fixed in the skill, not only in the example.
+
+### Step 10 · Write the page for humans
+
+Read `references/human-page-template.md` now and write `docs/skills/<skill>.md`. The status says "not yet proven live" until the test cases have run.
+
+### Step 11 · Wire it in
+
+Work through `references/wiring-checklist.md`: mirrored hand-offs, step tables, navigator, README, connectors, inspiration credits, changelog under "Unreleased".
+
+### Step 12 · Verify and report
+
+Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Run the test cases in fresh sessions or with independent sub-agents that see only the skill, the case and Kelvra, and record the results in `evals/results.md`. Ask one more independent agent to review the package with `references/review-rubric.md`. Fix what fails. Report in the user's language: what changed, test results, rubric score, open items with a recommendation each.
+
+## Quality rules
+
+- Own words. Credit every method and repository with its license in the credits line and in `docs/inspiration.md`.
+- Every rule has a reason and is checked by a "Done when" item or a test case. A rule nobody checks is cut or turned into a check.
+- More words are not better. A sentence that doesn't change what the agent does is cut.
+- Skills are in English with German example requests; the output language comes from `00-company.md`.
+- Kelvra stays fictional and labelled; no real customer, person or number in examples or tests.
+- Never claim a skill is tested before its cases ran; never commit a release without the results.
+
+## Done when
+
+- [ ] Purpose, 4–6 example requests (EN and DE, with an edge case) and a boundary with every neighbour
+- [ ] Intake variables with defaults, quick questions (at most five) and read and write rights in the knowledge core
+- [ ] Named steps with concrete rules and thresholds; SKILL.md under 300 lines
+- [ ] Reference files: method, questions, format with Kelvra example, gotchas
+- [ ] At least six binary "Done when" checks in the skill
+- [ ] At least five test cases, run, results recorded, failures fixed
+- [ ] Kelvra example output passes the output check
+- [ ] Page for humans with honest status
+- [ ] Wiring checklist complete; lint and plugin validation pass
+- [ ] Review rubric score of at least 20 of 24 from an independent review
+
+## Output
+
+Changes in the repository: `skills/<skill>/` (SKILL.md, references/), `evals/<skill>.md`, `examples/kelvra/outputs/<skill>/`, `docs/skills/<skill>.md`, wiring files, `CHANGELOG.md`. A short report in the conversation:
+
+```
+Skill: <name> · mode: build | upgrade | review
+Changed: <files>
+Tests: <n passed of n> · rubric: <score>/24
+Open: <item – recommendation>
+```
+
+## Works with
+
+- **Builds on:** `docs/skill-spec.md`, the quality plan, `skill-evaluation` (running cases and second checks).
+- **Hands off to:** `skill-evaluation` for regular test runs; the pull request review.
+
+## Approval
+
+The pull request is reviewed and merged by Matthias. Changes to the standard itself are agreed before skills are changed.
+
+---
+Our own structure. Informed by the skill authoring practice in stefanoskarakasis/Product-Marketing-Skills (MIT: a written standard, reference files loaded on demand, test cases with setup and pass conditions) and Anthropic's guidance on writing skills (short instructions, progressive disclosure).
