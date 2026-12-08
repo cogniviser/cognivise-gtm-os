@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `tools/pmm-skill-builder`: token budget per tier (A: one agent per case, B: one runner for all cases, Fix: only affected cases); five focused cases with a file list and a stop point; runners report one row per case, not the full output; smaller model for runs; rubric review once, after the fixes; new `scripts/eval-setup.py` builds one minimal folder per case.
 - `battlecard-update` brought to standard v2 as the reference skill: three modes (card, deal view, outcome); a count decides between a full card and a quick dismiss (threshold five deals); every competitor fact dated, stale facts listed under "Check before use" and the card kept a draft until re-checked; CRM loss reasons labelled rep-entered; competitor mentions in calls checked against the CRM field; deal lenses for persona, stage, status and role; references `method.md`, `questions.md`, `format.md`, `gotchas.md`; 8 test cases; new Kelvra example (version 4) replacing the 2026-11-20 example, which carried counts no source gave; page for humans in `docs/skills/`.
 - New: `tools/pmm-skill-builder`, the skill for building, upgrading and reviewing skills to the quality standard. Twelve steps from job definition to wiring; references with the SKILL.md template, reference-file templates, test-case template, page for humans, a 12-criteria review rubric (pass at 20 of 24) and a wiring checklist. Kept outside `skills/` so users of the library don't load it.
 

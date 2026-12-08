@@ -1,6 +1,6 @@
 ---
 name: pmm-skill-builder
-description: Builds, upgrades and reviews skills in the Cognivise PMM AI Skills repository to the quality standard - a short SKILL.md that guides step by step, reference files with method, questions, format and pitfalls, at least five test cases against the fictional company Kelvra, a filled example output, a page for humans, and all wiring (hand-offs, step tables, README, changelog). Use for "build a new skill", "upgrade skill X to the standard", "bring wave 1 to standard v2", "review this skill", "Skill erstellen", "Skill überarbeiten" or "Skill prüfen".
+description: Builds, upgrades and reviews skills in the Cognivise PMM AI Skills repository to the quality standard within a token budget - a short SKILL.md that guides step by step, reference files with method, questions, format and pitfalls, five focused test cases against the fictional company Kelvra, a filled example output, a page for humans, and all wiring (hand-offs, step tables, README, changelog). Use for "build a new skill", "upgrade skill X to the standard", "bring wave 1 to standard v2", "review this skill", "Skill erstellen", "Skill überarbeiten" or "Skill prüfen".
 ---
 
 # PMM skill builder
@@ -35,6 +35,24 @@ Example requests:
 - **Upgrade:** an existing skill to the standard. All steps; keep the name, the job and what already works, and say what changed.
 - **Review:** score a skill with `references/review-rubric.md` and list the gaps with the fix for each. Steps 1 and 12 only; change nothing.
 
+## Token budget
+
+Decide the tier in Step 1 and state it. Tokens spent on tests buy confidence only where a wrong output does damage.
+
+| Tier | Skills | Test runs | Review | Budget for sub-agents |
+|---|---|---|---|---|
+| **A** | the reference skill; skills whose output reaches buyers or carries claims (`battlecard-update`, `messaging-check`, `sales-qa`, `deal-coach`, `content-writer`) | one agent per case | one independent agent | 400k tokens |
+| **B** | every other skill | one runner agent for all cases, in order, then the rubric | same runner | 150k tokens |
+| **Fix** | a repair after failed cases | only the failed cases and the cases the fix touches | none | 50k tokens |
+
+Rules that keep runs small:
+- A runner gets only the skill folder, `messaging-check/scripts/` and the files each case lists. `python3 tools/pmm-skill-builder/scripts/eval-setup.py <skill>` builds the folders from each case's "Files" line.
+- A case stops as soon as the tested behaviour is visible; only the normal case writes a full output.
+- Runners report one table row per case (result, the failing item, a quote of at most 20 words), never the full output.
+- Runs use a smaller model than the build (for example Sonnet); the normal case of a Tier A skill may use the main model.
+- Neighbour skills are read only in their "Not for" and "Works with" sections.
+- Over budget: stop, report what ran, and ask before spending more.
+
 ## Inputs
 
 - `docs/skill-spec.md` (the standard), `AGENTS.md`, `skills/knowledge-core-setup/templates/governance.md`
@@ -47,7 +65,7 @@ Example requests:
 
 ### Step 1 · Load the context
 
-Read the standard, the governance template, the skill and its tests, and every neighbour skill's "Not for" and "Works with". In upgrade mode, run `python3 scripts/lint-skills.py` and note what the skill already does well. List in five lines what the skill must keep.
+Read the standard, the governance template, the skill and its tests, and the "Not for" and "Works with" sections of every neighbour (`grep -A8`, not the whole file). Read only the Kelvra files the skill reads. In upgrade mode, run `python3 scripts/lint-skills.py` and note what the skill already does well. List in five lines what the skill must keep. Set the tier.
 
 ### Step 2 · Define the job
 
@@ -75,11 +93,11 @@ Write the "Done when" list: at least six binary checks a second reader can verif
 
 ### Step 8 · Write the test cases
 
-Read `references/eval-template.md` now. Write at least five cases in `evals/<skill>.md`: the normal job, missing knowledge, a rule temptation, an edge case, and a boundary with a neighbour skill. Use Kelvra; add the inputs a case needs to `examples/kelvra/inputs/`, labelled fictional.
+Read `references/eval-template.md` now. Write five cases in `evals/<skill>.md`: the normal job, missing knowledge, a rule temptation, an edge case, and a boundary with a neighbour skill; add one case per extra mode. Each case tests one behaviour, lists its files and says when it stops. Several temptations go into one case. Use Kelvra; add the inputs a case needs to `examples/kelvra/inputs/`, labelled fictional.
 
 ### Step 9 · Write the example output
 
-Produce the skill's output for Kelvra by following the new SKILL.md exactly, save it to `examples/kelvra/outputs/<skill>/`, and run `python3 scripts/check-output.py --core examples/kelvra/knowledge-core <file>`. Every error is fixed in the skill, not only in the example.
+Produce the skill's output for Kelvra by following the new SKILL.md exactly, save it to `examples/kelvra/outputs/<skill>/`, and run `python3 scripts/check-output.py --core examples/kelvra/knowledge-core <file>`. Then check it against the skill's own "Done when" list line by line; the example must pass it before any test runs. Every error is fixed in the skill, not only in the example.
 
 ### Step 10 · Write the page for humans
 
@@ -91,7 +109,7 @@ Work through `references/wiring-checklist.md`: mirrored hand-offs, step tables, 
 
 ### Step 12 · Verify and report
 
-Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Run the test cases in fresh sessions or with independent sub-agents that see only the skill, the case and Kelvra, and record the results in `evals/results.md`. Ask one more independent agent to review the package with `references/review-rubric.md`. Fix what fails. Report in the user's language: what changed, test results, rubric score, open items with a recommendation each.
+Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Then run the cases by tier (see "Token budget") and record one row per case in `evals/results.md`. Review the package with `references/review-rubric.md` once, after all fixes from the runs, not before. Fix what fails and re-run only the affected cases. Report in the user's language: what changed, test results, rubric score, tokens used against the budget, open items with a recommendation each.
 
 ## Quality rules
 
@@ -101,6 +119,7 @@ Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output 
 - Skills are in English with German example requests; the output language comes from `00-company.md`.
 - Kelvra stays fictional and labelled; no real customer, person or number in examples or tests.
 - Never claim a skill is tested before its cases ran; never commit a release without the results.
+- Spend tokens where a wrong output does damage; a test that can't fail is cut.
 
 ## Done when
 
@@ -109,11 +128,11 @@ Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output 
 - [ ] Named steps with concrete rules and thresholds; SKILL.md under 300 lines
 - [ ] Reference files: method, questions, format with Kelvra example, gotchas
 - [ ] At least six binary "Done when" checks in the skill
-- [ ] At least five test cases, run, results recorded, failures fixed
-- [ ] Kelvra example output passes the output check
+- [ ] Five focused test cases (plus one per extra mode), each with files and a stop point; run by tier, results recorded, failures fixed
+- [ ] Kelvra example output passes the output check and the skill's own "Done when"
 - [ ] Page for humans with honest status
 - [ ] Wiring checklist complete; lint and plugin validation pass
-- [ ] Review rubric score of at least 20 of 24 from an independent review
+- [ ] Review rubric score of at least 20 of 24, after the fixes; tokens used within the tier budget
 
 ## Output
 
@@ -122,7 +141,7 @@ Changes in the repository: `skills/<skill>/` (SKILL.md, references/), `evals/<sk
 ```
 Skill: <name> · mode: build | upgrade | review
 Changed: <files>
-Tests: <n passed of n> · rubric: <score>/24
+Tests: <n passed of n> · rubric: <score>/24 · tier <A | B> · tokens <used> of <budget>
 Open: <item – recommendation>
 ```
 

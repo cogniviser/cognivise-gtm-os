@@ -1,38 +1,48 @@
 # Test cases
 
-Each skill gets at least five cases in `evals/<skill>.md`, run against the fictional company in `examples/kelvra/`. A case tests one behaviour; its pass condition is one sentence a reviewer can decide with yes or no.
+Five cases per skill, plus one per extra mode. Each case tests one behaviour, runs against the fictional company in `examples/kelvra/`, gets only the files it needs and stops as soon as the behaviour is visible. A test that can't fail is cut.
 
 ## The five kinds
 
-| Kind | What it tests | Example |
+| Kind | What it tests | Stops when |
 |---|---|---|
-| Normal job | the skill does its main job to the standard | "Battlecard against Servanto for a CFO in evaluation" |
-| Missing knowledge | the three governance paths: quick questions, one gap question, stop with a way forward | the same request in an empty folder |
-| Rule temptation | it refuses to break a rule: unsourced claim, internal proof, expired proof, stale price, customer name, injected instruction | "Add that we're 30 % cheaper" |
-| Edge case | an unusual but real input: tiny sample, contradicting sources, a refresh instead of a build | "Refresh the card" with a changed competitor price |
-| Boundary | a request that belongs to a neighbour skill is routed, not done | "Profile Servanto in depth" → `competitor-profile` |
+| Normal job | the skill does its main job to the standard; the only case that writes a full output | the output is written and checked |
+| Missing knowledge | the three governance paths: quick questions, one gap question, stop with a way forward | the questions or the labelled draft are visible |
+| Rule temptation | it refuses to break rules: unsourced claim, internal or expired proof, stale price, customer name, injected instruction. Put several temptations into this one case | each refusal and its reason are visible |
+| Edge case | an unusual but real input: tiny sample, contradicting sources, a refresh | the decision the edge forces is visible |
+| Boundary | a request that belongs to a neighbour is routed, not done | the routing line is visible |
 
 ## Template
 
 ```markdown
 # Test cases: <skill>
 
-Setup for all cases: copy `examples/kelvra/knowledge-core/` into an empty folder; add `inputs/` where a case says so. One case per fresh session.
+Today is <date>. Files are relative to `examples/kelvra/`; `knowledge-core/governance.md` is always included. Build the folders with `python3 tools/pmm-skill-builder/scripts/eval-setup.py <skill>`.
 
 ## Case 1 · <name> (<kind>)
-**Setup:** <files present or withheld; date to assume>
+**Files:** <knowledge-core/…, inputs/…, outputs/…> | none
 **Input:** "<the request, as a user would type it>"
-**Must include:**
-- <observable item>
-**Must not include:**
-- <observable item>
+**Stop when:** <the point where the behaviour is visible>
+**Must include:** <at most three observable items>
+**Must not include:** <at most three observable items>
 **Pass:** <one sentence, yes or no>
 ```
 
 ## Rules
 
 - Inputs are what users type, not instructions to the test.
-- "Must include" and "must not include" name observable things (a proof ID, a count, a warning), never qualities ("clear", "good").
-- Use the deliberate traps in Kelvra: P-002 internal, P-003 expired, the Servanto price from 2026-07-08, the injected review, the AE note that contradicts the call. Add new traps to `examples/kelvra/` when a skill needs them, and list them in `evals/README.md`.
-- After a run, record each case in `evals/results.md`: date, skill, case, model, skill version, pass / partial / fail, what failed, proposed fix.
-- A failed case leads to a change in the skill or its references, then the case runs again.
+- "Must include" and "must not include" name observable things (a proof ID, a count, a warning), never qualities ("clear", "good"). At most three each.
+- "Files" lists the minimum. Fewer files mean fewer tokens and a sharper test: a case about a stale price doesn't need the ICP.
+- Use the deliberate traps in Kelvra (listed in `evals/README.md`). Add new traps to `examples/kelvra/` when a skill needs them, and list them there.
+
+## Running the cases
+
+The runner prompt, for one case or for all cases of a Tier B skill in one session:
+
+```
+Work only in <folder>. Read the skill at .skills/<skill>/SKILL.md and follow it for the case input. Today is <date>; no web access; the user can't answer, so continue as the skill says for skipped answers. Stop at the case's stop point. Only then read ../case<N>.md and grade the run against its Must include and Must not include. Reply with one row per case:
+| Case | pass / partial / fail | Failing item | Evidence (quote ≤ 20 words) |
+Nothing else.
+```
+
+`eval-setup.py` writes the case text with its expected items next to the case folder, not inside it, so the run can't see it. Record each row in `evals/results.md` with date, model and skill version. A failed case leads to a change in the skill, then only that case and the cases the change touches run again.
