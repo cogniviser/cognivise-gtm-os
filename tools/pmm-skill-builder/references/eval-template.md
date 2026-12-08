@@ -37,7 +37,7 @@ Today is <date>. Files are relative to `examples/kelvra/`; `knowledge-core/gover
 
 ## Running the cases
 
-The runner prompt, for one case or for all cases of a Tier B skill in one session:
+The runner prompt, for one case or for all cases of a Tier B skill (or up to three skills of a wave) in one session. Use Haiku for Tier B runs:
 
 ```
 Work only in <folder>. Read the skill at .skills/<skill>/SKILL.md and follow it for the case input. The output check is at .skills/messaging-check/scripts/check-output.py; run it with --core knowledge-core where the case has one. Today is <date>; no web access; the user can't answer, so continue as the skill says for skipped answers. Stop at the case's stop point. Only then read ../case<N>.md and grade the run against its Must include and Must not include. Reply with one row per case:
@@ -45,4 +45,4 @@ Work only in <folder>. Read the skill at .skills/<skill>/SKILL.md and follow it 
 Nothing else.
 ```
 
-`eval-setup.py` writes the case text with its expected items next to the case folder, not inside it, so the run can't see it. Record each row in `evals/results.md` with date, model and skill version. A failed case leads to a change in the skill, then only that case and the cases the change touches run again.
+`eval-setup.py` writes the case text with its expected items next to the case folder, not inside it, so the run can't see it. Record each row in `evals/results.md` with date, model and skill version. A failed case leads to a change in the skill. Then send the same runner a short message: which files changed, which cases to re-run, the same reply format. Never start a new agent for a re-run.

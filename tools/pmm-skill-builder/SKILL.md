@@ -37,21 +37,22 @@ Example requests:
 
 ## Token budget
 
-Decide the tier in Step 1 and state it. Tokens spent on tests buy confidence only where a wrong output does damage.
+Decide the tier in Step 1 and state it. Tokens spent on tests buy confidence only where a wrong output does damage. A fresh agent costs about 80k tokens before it does anything, because it reads the skill and the files; so start as few agents as possible and keep them.
 
 | Tier | Skills | Test runs | Review | Budget for sub-agents |
 |---|---|---|---|---|
-| **A** | the reference skill; skills whose output reaches buyers or carries claims (`battlecard-update`, `messaging-check`, `sales-qa`, `deal-coach`, `content-writer`) | one agent per case | one independent agent | 400k tokens |
-| **B** | every other skill | one runner agent for all cases, in order, then the rubric | same runner | 150k tokens |
-| **Fix** | a repair after failed cases | only the failed cases and the cases the fix touches | none | 50k tokens |
+| **A** | the reference skill; skills whose output reaches buyers or carries claims (`battlecard-update`, `messaging-check`, `sales-qa`, `deal-coach`, `content-writer`) | one agent per case, Sonnet | one independent agent, Sonnet | 400k tokens |
+| **B** | every other skill | one runner for all cases, Haiku; up to three skills of a wave in one runner | Sonnet, for every third skill of a wave or when a case fails twice | 100k tokens per skill |
+| **Fix** | re-running failed cases | send the fix to the same runner (`SendMessage`), never a new agent | none | 30k tokens |
 
 Rules that keep runs small:
 - A runner gets only the skill folder, `messaging-check/scripts/` and the files each case lists. `python3 tools/pmm-skill-builder/scripts/eval-setup.py <skill>` builds the folders from each case's "Files" line.
 - A case stops as soon as the tested behaviour is visible; only the normal case writes a full output.
 - Runners report one table row per case (result, the failing item, a quote of at most 20 words), never the full output.
-- Runs use a smaller model than the build (for example Sonnet); the normal case of a Tier A skill may use the main model.
+- Keep the runner's ID. After a fix, tell the same runner which files changed and which cases to re-run; it re-reads only those files.
 - Neighbour skills are read only in their "Not for" and "Works with" sections.
-- Over budget: stop, report what ran, and ask before spending more.
+- Your own work is the larger cost: write each file once and completely, read each Kelvra file once, and batch small edits into one command.
+- Over budget: stop, report what ran and what it cost, and ask before spending more. This includes fix runs.
 
 ## Inputs
 
@@ -109,7 +110,7 @@ Work through `references/wiring-checklist.md`: mirrored hand-offs, step tables, 
 
 ### Step 12 · Verify and report
 
-Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Then run the cases by tier (see "Token budget") and record one row per case in `evals/results.md`. Review the package with `references/review-rubric.md` once, after all fixes from the runs, not before. Fix what fails and re-run only the affected cases. Report in the user's language: what changed, test results, rubric score, tokens used against the budget, open items with a recommendation each.
+Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Then run the cases by tier (see "Token budget") and record one row per case in `evals/results.md`. Review the package with `references/review-rubric.md` when the tier asks for it, once, after the fixes from the runs. Fix what fails and send only the affected cases back to the same runner. Report in the user's language: what changed, test results, rubric score, tokens used against the budget, open items with a recommendation each.
 
 ## Quality rules
 
@@ -132,7 +133,7 @@ Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output 
 - [ ] Kelvra example output passes the output check and the skill's own "Done when"
 - [ ] Page for humans with honest status
 - [ ] Wiring checklist complete; lint and plugin validation pass
-- [ ] Review rubric score of at least 20 of 24, after the fixes; tokens used within the tier budget
+- [ ] Review rubric score of at least 20 of 24 where the tier asks for a review; tokens used within the tier budget, or the overrun reported and approved
 
 ## Output
 
