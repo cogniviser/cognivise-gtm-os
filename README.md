@@ -23,7 +23,7 @@ Before step 1, `foundation-check` tells you where the gaps are and `founding-pmm
 
 - **Knowledge core** (`knowledge-core/`): Markdown files for the company, customers (ICP and personas), positioning and messaging, competition, proof, product and pricing, analysts, the market, customer language and objections, plus `gaps.md` for questions the skills couldn't answer. Every skill reads it first. A filled example: [`examples/kelvra/`](examples/kelvra/) (fictional).
 - **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast in step 3 while steps 1 and 2 are approved by the people who own them.
-- **Skills** (`.claude/skills/`): each names its step and has triggers, a "Not for" section, steps, quality rules, a "Done when" list, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
+- **Skills** (`skills/`, one folder per skill, readable by any agent that supports Agent Skills): each names its step and has triggers, a "Not for" section, steps, quality rules, a "Done when" list, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
 - **Handoffs:** every skill ends with "Works with": what it builds on and whom it hands off to, checked in both directions by `scripts/lint-skills.py`.
 
 ## Install
@@ -36,7 +36,7 @@ Paste this prompt into Claude Code, or into Claude on the web or desktop:
 Install the Cognivise PMM AI Skills: https://github.com/cogniviser/cognivise-gtm-os/blob/main/INSTALL.md
 ```
 
-Claude reads [`INSTALL.md`](INSTALL.md) and does the rest. In a project folder it copies the skills into `.claude/skills/`. In the Claude app it packages them for upload. Use the same prompt with "Update" instead of "Install" to get new versions later.
+Claude reads [`INSTALL.md`](INSTALL.md) and does the rest. In a project folder it copies the skills into the folder your agent reads (`.claude/skills/`, `.agents/skills/` or `.github/skills/`). In the Claude app it packages them for upload. Use the same prompt with "Update" instead of "Install" to get new versions later.
 
 ### Option 2 · Claude Code plugin
 
@@ -66,16 +66,20 @@ codex plugin add pmm-skills@cognivise
 
 If your Codex version has no `plugin add` command, select `cognivise` in the plugin interface, enable `pmm-skills` and start a new session. See the [OpenAI plugin documentation](https://developers.openai.com/plugins/build/plugins).
 
-### Option 4 · Use this repository as your workspace
+### Option 4 · Cursor, GitHub Copilot and other agents
 
-Click **Use this template** (or fork it), clone your copy and open it in Claude Code. The skills in `.claude/skills/` load automatically and `CLAUDE.md` sets the working rules. Pull updates from this repository later with `git fetch` and `git merge`.
+The skills follow the open Agent Skills format (a folder with a `SKILL.md`). Copy the folders from `skills/` into the folder your agent reads: `.agents/skills/` for Cursor (and Codex), `.github/skills/` for GitHub Copilot in VS Code. Add the working rules from `CLAUDE.md` to your project's `AGENTS.md`.
 
-### Option 5 · Claude on the web or desktop
+### Option 5 · Use this repository as your workspace
+
+Click **Use this template** (or fork it), clone your copy and open it in Claude Code, Codex, Cursor or VS Code with Copilot. The skills live in `skills/`; `.claude/skills`, `.agents/skills` and `.github/skills` link to it, so each agent loads them automatically and `CLAUDE.md` sets the working rules. Pull updates from this repository later with `git fetch` and `git merge`.
+
+### Option 6 · Claude on the web or desktop
 
 Zip each skill folder you want (the folder name must match the skill name) and upload it under **Customize → Skills → Upload a skill**. Keep your knowledge core files in a Claude Project so the skills can read them.
 
 ```bash
-mkdir -p dist && cd .claude/skills && for d in */; do zip -qr "../../dist/${d%/}.zip" "$d"; done
+mkdir -p dist && cd skills && for d in */; do zip -qr "../dist/${d%/}.zip" "$d"; done
 ```
 
 ## Start with a task
@@ -183,7 +187,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 - **Outputs make claims you can't back up.** Add the proof to `04-proof-library.md` and mark it approved. Skills only use approved proof.
 - **The prompt install can't reach GitHub.** Download the repository as a zip, unzip it into the project and ask Claude to follow `INSTALL.md` from there.
 
-To remove the skills, uninstall the plugin in your client, or delete the skill folders from `.claude/skills/`. Your `knowledge-core/` and `outputs/` stay untouched.
+To remove the skills, uninstall the plugin in your client, or delete the skill folders from your agent's skills folder. Your `knowledge-core/` and `outputs/` stay untouched.
 
 ## Principles
 
@@ -209,7 +213,8 @@ The scripts never run a skill. The test cases in [`evals/`](evals/) do: each cas
 
 | Path | Content |
 |---|---|
-| `.claude/skills/` | the skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
+| `skills/` | the skills, one folder each; `knowledge-core-setup/templates/` holds the knowledge core templates |
+| `.claude/skills`, `.agents/skills`, `.github/skills` | links to `skills/` for Claude Code, Codex and Cursor, and GitHub Copilot |
 | `.claude-plugin/` | the Claude Code plugin and marketplace manifests |
 | `.codex-plugin/`, `.agents/` | the Codex plugin and marketplace manifests |
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |

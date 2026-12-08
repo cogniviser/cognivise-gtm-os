@@ -1,9 +1,9 @@
 {
   "name": "pmm-skills",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Product marketing skills for B2B software in three steps: build the knowledge core, derive the foundations, use them every day. With analyst relations, tests and an example company.",
   "author": { "name": "Cognivise", "url": "https://cognivise.io" },
   "homepage": "https://github.com/cogniviser/cognivise-gtm-os",
   "license": "Apache-2.0",
-  "skills": "./.claude/skills/"
+  "skills": "./skills/"
 }

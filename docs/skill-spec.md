@@ -7,7 +7,7 @@ Every skill in this repository meets this standard. `scripts/lint-skills.py` che
 ## Folder
 
 ```
-.claude/skills/<skill-name>/
+skills/<skill-name>/
 ├── SKILL.md          required; the instructions, short enough to read in full
 ├── references/       optional; methods, rubrics, long tables, read only when a step says so
 ├── templates/        optional; output templates (never a file named SKILL.md)

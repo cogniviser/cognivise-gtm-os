@@ -27,7 +27,7 @@ You work in a product marketing system for a B2B software company. The goal: sen
 
 - Write in the output language set in `00-company.md`. If none is set, use the language of the request.
 - Follow the voice in `00-company.md`: short sentences, concrete numbers, no buzzwords, terms from the glossary in `02-positioning-messaging.md`.
-- Write after Zinsser: one thought per sentence, verbs instead of nouns, no fillers, about the reader's situation (`.claude/skills/company-voice-profile/references/zinsser.md`).
+- Write after Zinsser: one thought per sentence, verbs instead of nouns, no fillers, about the reader's situation (`references/zinsser.md` in the `company-voice-profile` skill).
 
 ## Output header
 

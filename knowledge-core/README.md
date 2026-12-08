@@ -2,7 +2,7 @@
 
 This folder holds your company's knowledge core: the single approved source for ICP, positioning, competitors, proof, product and analysts. Every skill reads from it.
 
-It is empty in the template. Run the `knowledge-core-setup` skill to create the files from its templates (`.claude/skills/knowledge-core-setup/templates/`) and fill them with the builder skills:
+It is empty in the template. Run the `knowledge-core-setup` skill to create the files from its templates (`skills/knowledge-core-setup/templates/`) and fill them with the builder skills:
 
 | File | Built by |
 |---|---|

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.8.0 · 2026-12-08
+
+- **Skills live in `skills/` at the root**, one folder each, in the open Agent Skills format. They are no longer tied to Claude.
+- `.claude/skills` (Claude Code), `.agents/skills` (Codex, Cursor) and `.github/skills` (GitHub Copilot) are links to `skills/`, so every agent reads the same files. On Windows, enable symlinks before cloning or copy `skills/`.
+- Plugin manifests for Claude Code and Codex point to `./skills/`. `INSTALL.md` and the README cover Claude, Codex, Cursor, Copilot and other agents.
+
 ## 1.7.0 · 2026-12-08
 
 From a market scan of PMM skill libraries and a close look at how the strongest one is built.

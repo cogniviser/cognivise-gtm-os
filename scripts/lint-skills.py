@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that every skill follows the repository's skill structure.
 
-Usage: python3 scripts/lint-skills.py [path/to/.claude/skills]
+Usage: python3 scripts/lint-skills.py [path/to/skills]
 
 Checks per SKILL.md:
   - frontmatter with name (equal to the folder name) and a description of 50-1024 characters
@@ -22,7 +22,7 @@ REQUIRED = ["Not for", "Done when", "Works with", "Approval"]
 
 
 def main():
-    root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".claude/skills")
+    root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "skills")
     skills = sorted(p for p in root.iterdir() if (p / "SKILL.md").exists())
     names = {p.name for p in skills}
     errors = 0
@@ -48,7 +48,7 @@ def main():
         n_lines, n_words = len(text.splitlines()), len(re.findall(r"\S+", text))
         if n_lines > 300 or n_words > 2500:
             problems.append(f"too long ({n_lines} lines, {n_words} words); move detail to references/")
-        if not (root.parent.parent / "evals" / f"{d.name}.md").exists():
+        if not (root.resolve().parent / "evals" / f"{d.name}.md").exists():
             missing_evals.append(d.name)
         heads = set(re.findall(r"^## (.+?)\s*$", text, re.M))
         if not any(h == "Triggers" or "modes" in h for h in heads):

@@ -1,6 +1,6 @@
 # Install the Cognivise PMM AI Skills
 
-These are installation steps for Claude. A person only needs one prompt:
+These are installation steps for an AI agent (Claude, Codex, Cursor, Copilot or any agent that reads Agent Skills). A person only needs one prompt:
 
 ```text
 Install the Cognivise PMM AI Skills: https://github.com/cogniviser/cognivise-gtm-os/blob/main/INSTALL.md
@@ -8,13 +8,13 @@ Install the Cognivise PMM AI Skills: https://github.com/cogniviser/cognivise-gtm
 
 ---
 
-## For Claude: how to install
+## For the agent: how to install
 
 Tell the person in one sentence what you are about to do, then work through the steps. Ask only where a step says so.
 
 ### 1. Find out where you are running
 
-- **Claude Code, or any session with a terminal and a project folder:** follow step 2.
+- **Claude Code, Codex, Cursor, Copilot or any session with a terminal and a project folder:** follow step 2.
 - **Claude on the web, desktop or mobile without a project folder:** follow step 3.
 
 ### 2. Install into the project folder
@@ -22,13 +22,13 @@ Tell the person in one sentence what you are about to do, then work through the 
 1. Download the repository to a temporary folder:
    `git clone --depth 1 https://github.com/cogniviser/cognivise-gtm-os.git <temp-folder>`
    If `git` is missing, download `https://github.com/cogniviser/cognivise-gtm-os/archive/refs/heads/main.zip` and unzip it instead.
-2. Copy every folder from `<temp-folder>/.claude/skills/` into `./.claude/skills/` in the project. Create the folder if it doesn't exist. If a skill with the same name already exists, list those skills and ask once whether to overwrite them all, skip them all or decide one by one.
+2. Copy every folder from `<temp-folder>/skills/` into the skills folder your agent reads in the project: `.claude/skills/` for Claude Code, `.agents/skills/` for Codex and Cursor, `.github/skills/` for GitHub Copilot. If several agents are used in the project, copy into `skills/` once and ask whether to link the agent folders to it. Create the folder if it doesn't exist. If a skill with the same name already exists, list those skills and ask once whether to overwrite them all, skip them all or decide one by one.
 3. Copy `<temp-folder>/knowledge-core/README.md` to `./knowledge-core/README.md` and `<temp-folder>/outputs/README.md` to `./outputs/README.md`, unless they already exist.
-4. If the project has no `CLAUDE.md`, copy `<temp-folder>/CLAUDE.md` into the project. If it has one, don't change it. Instead, offer to add the block that the `knowledge-core-setup` skill describes.
+4. Add the working rules: for Claude Code, if the project has no `CLAUDE.md`, copy `<temp-folder>/CLAUDE.md`; for other agents, add the same rules as a section in `AGENTS.md`. If the file exists, don't change it. Instead, offer to add the block that the `knowledge-core-setup` skill describes.
 5. Delete the temporary folder.
 6. Go to step 4.
 
-The skills load the next time Claude Code starts in this folder. In the current session, read a skill's `SKILL.md` directly if the person wants to use it right away.
+The skills load the next time the agent starts in this folder. In the current session, read a skill's `SKILL.md` directly if the person wants to use it right away.
 
 ### 3. Install in Claude on the web, desktop or mobile
 

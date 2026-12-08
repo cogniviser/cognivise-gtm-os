@@ -5,8 +5,8 @@ This file is for changing the skills. The working rules for using them in a comp
 | If the task is | Read |
 |---|---|
 | Writing or changing a skill | `docs/skill-spec.md` |
-| How the skills fit together | `docs/architecture.md`, the step table in `.claude/skills/knowledge-core-setup/templates/governance.md` |
-| Knowledge-core files and templates | `.claude/skills/knowledge-core-setup/templates/` |
+| How the skills fit together | `docs/architecture.md`, the step table in `skills/knowledge-core-setup/templates/governance.md` |
+| Knowledge-core files and templates | `skills/knowledge-core-setup/templates/` |
 | Tools and connectors | `docs/connectors.md` |
 | Testing a skill | `evals/README.md`, the `skill-evaluation` skill |
 | Contributing | `CONTRIBUTING.md` |
@@ -14,7 +14,8 @@ This file is for changing the skills. The working rules for using them in a comp
 ## Layout
 
 ```
-.claude/skills/        the skills; knowledge-core-setup/templates/ holds the knowledge-core templates
+skills/                the skills, one folder each; the single source for every agent
+.claude/skills  .agents/skills  .github/skills   links to skills/ for Claude Code, for Codex and Cursor, and for GitHub Copilot
 .claude-plugin/        Claude Code plugin and marketplace manifests
 .codex-plugin/ .agents/   Codex manifests
 commands/              slash commands for the main jobs
@@ -34,6 +35,8 @@ python3 scripts/check-output.py --core examples/kelvra/knowledge-core examples/k
 ```
 
 ## Rules
+
+- Change skills only in `skills/`. The folders `.claude/skills`, `.agents/skills` and `.github/skills` are links to it, so every agent reads the same files. On Windows, clone with `git config --global core.symlinks true` (and Developer Mode on), or copy `skills/` into the folder your agent reads.
 
 - Every skill names its step, carries the "Never invent" line, a "Not for" and a "Done when" section, and mirrored hand-offs.
 - One version everywhere: `CHANGELOG.md`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.codex-plugin/plugin.json`.

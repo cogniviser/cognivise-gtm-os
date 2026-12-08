@@ -27,7 +27,7 @@ Versioned Markdown files in your repository, created from templates by `knowledg
 - `06-analyst-landscape.md`: analysts, reports, dates, briefing history
 - `07-market.md`: category, shifts with sources, how buyers buy, moments calendar
 
-## 3. Skills (`.claude/skills/`)
+## 3. Skills (`skills/`)
 
 Three steps and a loop, in this order:
 
@@ -65,7 +65,7 @@ Every skill follows the same structure:
 
 ## 5. Governance
 
-The PMM lead prioritizes, keeps the rhythm and approves anything new (levels 2–3). Teams approve variants of approved content themselves using the GTM Compass (levels 0–1), so PMM doesn't become a bottleneck. Details: [`operating-rhythm.md`](operating-rhythm.md) and the governance template in `.claude/skills/knowledge-core-setup/templates/governance.md`.
+The PMM lead prioritizes, keeps the rhythm and approves anything new (levels 2–3). Teams approve variants of approved content themselves using the GTM Compass (levels 0–1), so PMM doesn't become a bottleneck. Details: [`operating-rhythm.md`](operating-rhythm.md) and the governance template in `skills/knowledge-core-setup/templates/governance.md`.
 
 ## Feedback loop
 
