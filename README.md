@@ -164,7 +164,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 |  | `messaging-check` | review any asset, or all live surfaces for consistency, before it goes out |
 |  | `persona-message-test` | pre-test messages against grounded personas of your buying group |
 |  | `market-moment-campaign` | campaigns around regulation, reports or industry events |
-|  | `abm-play` | account-based plays with signals, buying group map and sequence |
+|  | `abm-play` | accounts screened by ICP fit and dated signals, tiered to named capacity; one story for the buying group; DACH outreach rules; account metrics |
 |  | `thought-leadership` | point of view and LinkedIn content without AI clichés |
 |  | `rep-onboarding` | a ramp plan with gates at 30, 60 and 90 days |
 |  | `partner-enablement` | resellers and integrators: joint value, playbook, certification, rules of engagement |

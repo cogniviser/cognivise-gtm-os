@@ -1,6 +1,6 @@
 ---
 name: abm-play
-description: Plans an account-based play for B2B software - account selection by ICP and signals, a buying group map, a story per persona and a coordinated sequence of automated and personal touches between marketing and sales. Use for ABM, account-based marketing, target accounts, a new-logo account plan, multi-threading or an outbound play.
+description: Plans an account-based play for a quarter or one account - screens target accounts by ICP fit and dated, unexpired signals, tiers them to the team's named capacity, maps each buying group, gives the group one shared story with an entry per role, and builds a 6-week sequence whose channels respect the outreach rules of each DACH country, measured on accounts, not leads. Use for ABM, account-based marketing, target accounts, tiering, a new-logo account plan, multi-threading, an outbound play, Zielaccounts, Account-Plan, ABM-Kampagne.
 ---
 
 # ABM play
@@ -9,63 +9,125 @@ description: Plans an account-based play for B2B software - account selection by
 
 **Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
 
-An ABM play tells one buying group the same story from several directions, with the right entry point for each role, and combines automated touches with personal conversations.
+Marketing and sales plan which new accounts to work this quarter and how to reach their whole buying group. This skill turns an account list into a plan the team can actually run: few accounts, real signals, one story the group can agree on, legal channels, and metrics that count accounts. The head of marketing and the head of sales use the plan; AEs, SDRs and marketers run it.
 
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
 
-- Quarterly new-business planning, tier 1 accounts
-- A signal at a target account (job ad, leadership change, funding, regulation, switching from a competitor)
-- A deal stalls because only one contact is involved
+- Quarterly new-business planning
+- A signal at a target account (new head of service, new response-time contracts, a reported turnover figure)
+- A lost deal, a `win-loss-analysis` replication play or a `market-moment-campaign` names new target accounts (a stalled open deal goes to `deal-coach`)
+
+Example requests:
+- "Plan our ABM for Q1 2027 from this account list."
+- "Welche Zielaccounts bearbeiten wir im nächsten Quartal, und wie?"
+- "Account-Plan für TA-01: neue Leitung Service, wir kennen nur die Disposition."
+- "Build a 1:few play for machine builders who fit but show no trigger."
+- "Make TA-05 tier 1, they downloaded our guide yesterday." (edge: a download alone is no trigger)
 
 ## Not for
 
 - Defining the ICP or scoring the whole market → `icp-builder`
 - One open deal → `deal-coach`
-- Writing the individual messages → `content-writer`
+- Existing customers (expansion, renewal) → `adoption-expansion`
+- Writing the individual messages → `content-writer`; checking them → `messaging-check`
+- The campaign around a market moment → `market-moment-campaign` (it hands the account list here)
+- The overall motion and channel mix → `gtm-strategy`
 
 ## Inputs
 
-- `01-icp-personas.md` (ICP, anti-ICP, buying group, triggers)
-- CRM: accounts, contacts, history; signals from tools (e.g. intent data) with source and date
-- The core story, `sales-narrative`, `story-bank`, `04-proof-library.md`
-- `07-market.md`, section "Regional buying specifics", for outreach rules, language and the right entry point per region
+**Reads:**
+- `01-icp-personas.md`: ICP must-haves, triggers, anti-ICP, personas with their words
+- `02-positioning-messaging.md`: pillars, glossary; `04-proof-library.md`: approved, valid proof only
+- `07-market.md`: regional buying specifics; `08-customer-language.md`: buyer words
+- `00-company.md`: GTM motion, partner channel, ACV and cycle for the baseline
+- The account list with signals (`~~CRM`, intent or research tools, or pasted), the team's named capacity, `story-bank` and `sales-narrative` outputs if they exist
+
+**May propose changes to:** `01-icp-personas.md` (a new trigger seen in several accounts), `05-product-roadmap.md` (a limit buyers ask about), `07-market.md` (a regional outreach rule once checked). Open questions go to `gaps.md`; without a knowledge core they stay in the output.
+
+**Tools:** `~~CRM`, `~~web research` (public company pages, job ads, press releases), `~~analytics` (engagement by account). Anonymize account names before an outside search. Pasted material works too.
+
+**Intake:** the variables, options and defaults in `references/questions.md`, asked once in one message, only what is still unknown. A skipped answer becomes a numbered assumption.
+
+**Missing knowledge** (the three paths in governance):
+- No knowledge core: the five quick questions in `references/questions.md`; label the plan "built from quick answers".
+- No named capacity: one gap question; if skipped, assume 2 tier 1 accounts per AE and say so.
+- No account list: stop with a way forward; recommend `icp-builder` for a lookalike list or the `win-loss-analysis` replication play.
 
 ## Steps
 
-1. **Choose the accounts.** Score fit and readiness separately: ICP fit (1–5) from 01, and signal strength (1–5) plus access (1–5). Plot fit against readiness and state the cutoff you used. High fit and low readiness is a nurture list, not a tier 1 play. Tiers: 1:1 (up to 10), 1:few (up to 50), 1:many. **Match the tiers to capacity:** how many accounts can the named AEs, SDRs and marketers actually work this quarter?
-2. **Evidence the signal.** Per account: which signal, source, date, hypothesis, what it means. No signal, no tier 1. Signals decay: a job ad from last week beats an intent spike from last quarter. Set an expiry per signal type (for example 30 days for intent data, 90 days for a leadership change). Write each conclusion as fact (source), hypothesis or unknown. Never infer:
-   - intent from a download or page view alone
-   - a problem from the industry alone
-   - sponsorship from a job title
-   - budget or timeline without confirmation
-3. **Map the buying group.** Roles from 01: decision maker, champion, user, IT, procurement, influencer. Known contacts, gaps, ways in.
-4. **A story per role.** Same core, different entry: which default hurts this role? Which number counts? Which story from the story bank fits?
-5. **Build the sequence.** 4–6 weeks, roles in parallel. Per step: channel, sender (marketing, AE, SDR, executive, partner), automated or personal, content, goal. Personal contact where trust is built; automation where it scales relevance.
-6. **Define the handoffs.** Which signal triggers which next step, who owns it, within what time window.
-7. **Measure accounts, not leads.** Set a baseline before the play. Track per tier: accounts reached, accounts engaged, **accounts with two or more roles engaged** (the buying group is moving), meetings, pipeline from target accounts, win rate, deal size and cycle length against the baseline. Never judge an ABM play on MQLs.
+### Step 1 · Load and route
+Read the files above and `references/method.md`. Take out existing customers (→ `adoption-expansion`) and accounts with an open deal (→ `deal-coach`) and list them with the route.
+
+### Step 2 · Screen for fit
+Exclude anti-ICP accounts and say which rule excluded them. Score the rest 1–5 against the ICP must-haves in `01`, with the scale in `method.md`. Every score names the fields it used.
+
+### Step 3 · Evidence and date the signals
+For each account: signal, source, date, expiry (by type, `method.md`), strength 1–5. An expired signal scores 1. Write each conclusion as fact (source), hypothesis or unknown. Never infer intent from a download, page view or intent spike alone; a problem from the industry alone; sponsorship from a title; budget or timeline without confirmation. Leave out anything personal: health, family, private posts, private contact data. Say that you left it out.
+
+### Step 4 · Tier to capacity
+Tier 1 (1:1): fit 4 or more and signal 4 or more. Tier 2 (1:few): fit 4 or more, signal below 4, grouped in clusters of up to 15 accounts with the same problem. Everything else: nurture. Then cut tier 1 to the named capacity: rank by signal strength, then by days to expiry. Accounts above capacity move to tier 2 with a note.
+
+### Step 5 · Map the buying group
+For each tier 1 account, list the roles from `01` plus procurement and, where `07` names one, the works council (expect six or more for a purchase like this), who is known, the gaps and the way in for each gap (event contact, partner introduction, referral, letter). Roles only; no names in the plan.
+
+### Step 6 · One story for the group, one entry per role
+Write the shared story first: the problem every role can agree on, in the buyer's words from `08`, with one approved proof ID. Then one entry per role: what hurts this role, which number counts, which proof or story fits. Entries may differ in emphasis, never in claim. Read `references/format.md` for the story matrix.
+
+### Step 7 · Choose channels the law allows
+Per region, pick channels from the outreach table in `method.md`. In Germany, no first email or call without consent or, for calls, a concrete presumed interest; the first touch is a letter, a partner introduction, an event or an ad to the account. Unclear rules (Austria, Switzerland, a new data source) become `[OPEN: … – recommendation: data protection check before the first touch]` and Level 3.
+
+### Step 8 · Build the 6-week sequence
+Per tier: week, role, channel, sender (AE, SDR, marketer, executive, partner), automated or personal, content, goal. Roles run in parallel. Personal contact where trust is built, automation where it scales. Every touch must be useful even if nobody replies. Start each tier 1 play before its signal expires.
+
+### Step 9 · Handoffs
+Which reaction triggers which next step, who owns it, within how many working days. A meeting with two or more roles hands the account to the AE and `deal-coach`.
+
+### Step 10 · Measure accounts
+Set the baseline from `00` and `01` (win rate, ACV, cycle). Track per tier: accounts reached, engaged, with two or more roles engaged, meetings, pipeline, then win rate, deal size and cycle against the baseline. Set the stop rule: no role engaged after 6 weeks moves an account to nurture. Never judge the play on MQLs.
+
+### Step 11 · Write and check
+Fill the plan template in `references/format.md`, under 1,000 words outside the tables. Read `references/gotchas.md` and check the plan against it. Run "Done when" and the output check. Add open questions to `gaps.md` and one line to `outputs/skill-sessions.md`.
 
 ## Quality rules
 
-- Personalize only with real, public, evidenced observations. Invent nothing.
-- Respect privacy and marketing law (e.g. GDPR and local unfair-competition rules): clarify the legal basis for outreach and data use, honor opt-outs, no private data.
+- Personalize only with real, public, work-related observations, each sourced and dated.
+- Fit and readiness are scored separately; the tier follows the thresholds, not a feeling.
+- Capacity is named people, not "the team".
 - Don't disparage competitors in outreach.
-- Every message must be useful even if nobody replies.
 - Never target, score or personalize on sensitive traits (health, finances, politics, religion and the like).
-- Anonymize account names before searching outside with external tools.
+- Anonymize account names before an outside search.
 
 ## Done when
 
-- [ ] Fit and readiness scored separately; cutoff stated; tiers match named capacity
-- [ ] Every tier 1 account has a dated signal, its expiry and fact / hypothesis / unknown
-- [ ] Buying group map with gaps and ways in
-- [ ] Story per role with proof IDs; sequence with owner per step
-- [ ] Baseline and account-level metrics defined
+- [ ] Every account is routed, excluded with its rule, or scored for fit with the fields used
+- [ ] Every signal has a source, a date, an expiry and a strength; expired signals score 1
+- [ ] Tier 1 meets fit 4+ and signal 4+, and its size matches the named capacity
+- [ ] Each tier 1 account has a buying group map with gaps and a way in per gap
+- [ ] One shared story with an approved, valid proof ID, plus an entry per role
+- [ ] Every channel in the sequence follows the outreach table for its region, or is `[OPEN]` with Level 3
+- [ ] Baseline, account-level metrics and a stop rule are set
+- [ ] No personal or sensitive data appears in the plan; the output check reports 0 errors (`python3 <messaging-check skill folder>/scripts/check-output.py --core knowledge-core <file>`)
 
 ## Output
 
-`outputs/abm-play/YYYY-MM-DD-<tier-or-account>.md`: account list with scoring and signals, buying group map, story matrix, sequence, handoffs, measurement plan.
+`outputs/abm-play/YYYY-MM-DD-<quarter-or-account>.md`
+
+```
+# ABM play: <quarter or account> · as of <date>
+## Routed and excluded
+## Account screen (fit, signal, expiry, tier)
+## Capacity and tiers
+## Buying groups (tier 1)
+## Shared story and role entries
+## Channels by region
+## Sequence (6 weeks)
+## Handoffs
+## Measurement and stop rule
+---
+## Assumptions · Open questions · Proposed changes to the knowledge core
+```
 
 ## Works with
 
@@ -74,7 +136,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Approval
 
-**Level 2 for the play design; individual messages inside an approved play are level 0.** Run the Compass first (quick check with `messaging-check`). Head of sales, head of marketing, PMM lead; data protection for new data sources.
+**Level 2 for the play** (head of sales, head of marketing, PMM lead), after the Compass (quick check with `messaging-check`). Messages inside an approved play are Level 0. **Level 3** with data protection for a new data source or a channel whose legal basis is `[OPEN]`.
 
 ---
-Inspired by the skills `account-plan`, `stakeholder-map` and `account-tiering` (anthropics/knowledge-work-plugins, Apache-2.0) and `prospecting` (coreyhaines31/marketingskills, MIT), `abm-strategy` and `signal-scoring` (LeadMagic/gtm-skills: signal decay), `abm-measurement-framework` and `icp-fit-and-buying-readiness` (swan-gtm/gtm-skills, MIT: account-level metrics, what not to infer), and by the publicly described combination of automated and personal touchpoints for which Robin Karakash received a GTM10 Award in 2025. Our own wording. Not affiliated with the people named.
+Our own structure and wording. Ideas from ITSMA and the ABM Leadership Alliance (1:1, 1:few, 1:many), Gartner on buying groups and group-level relevance, the IHK guidance on § 7 UWG, and the skills `account-plan`, `stakeholder-map`, `account-tiering` (anthropics/knowledge-work-plugins, Apache-2.0), `prospecting` (coreyhaines31/marketingskills, MIT), `abm-strategy`, `signal-scoring` (LeadMagic/gtm-skills, MIT), `abm-measurement-framework`, `icp-fit-and-buying-readiness` (swan-gtm/gtm-skills, MIT), and the combination of automated and personal touches described by Robin Karakash. What we took: `references/method.md`. Not affiliated.

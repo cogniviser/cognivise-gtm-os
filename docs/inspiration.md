@@ -20,6 +20,7 @@ These skills stand on the work of others. We adopted patterns and principles, no
 | Winning by Design: the Bowtie and Customer Success Operating Model | recurring revenue as the result of recurring impact; onboarding, adoption and expansion as distinct phases | `adoption-expansion` |
 | Lincoln Murphy, "Desired Outcome" | required outcome plus appropriate experience | `adoption-expansion` |
 | Klue (Competitive Battlecards 101), Crayon (measuring battlecards, State of CI), Gong (sales battle card example), public blogs accessed 2026-12-08 | quick dismiss early, landmines later; one strong card per competitor first; competitive win rate on head-to-head deals with a baseline; avoid the feature comparison trap | `battlecard-update` |
+| ITSMA and the ABM Leadership Alliance; Gartner on buying groups; IHK guidance on § 7 UWG (all public, accessed 2026-12-08) | 1:1, 1:few, 1:many with clusters of 5–15 accounts; six to ten decision makers and relevance to the whole group; consent rules for B2B email and calls in Germany | `abm-play` |
 | William Zinsser, "On Writing Well" | clarity, simplicity, brevity, humanity | `company-voice-profile/references/zinsser.md`, `messaging-check` |
 
 ## Open-source skills
