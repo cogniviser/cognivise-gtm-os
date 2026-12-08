@@ -10,15 +10,7 @@ Your AI is only as good as what it knows about your business. These open-source 
 
 ## How it works
 
-```mermaid
-flowchart TD
-    T[Your GTM teams<br/>Product · Marketing · Sales · Customer Success · RevOps · Leadership]
-    S[Cognivise PMM AI Skills<br/>30 skills in 8 categories]
-    K[(Your shared knowledge<br/>market · customers · product · competition<br/>positioning · messaging · pricing · proof · analysts)]
-    T <--> S
-    S <--> K
-    K -. Research · Validate · Apply · Learn .-> K
-```
+![Your shared knowledge feeds the Cognivise PMM AI Skills, which your go-to-market teams use. What the teams learn flows back: research, validate, apply, learn.](docs/assets/how-it-works.png)
 
 - **Knowledge core** (`knowledge-core/`): Markdown files for company, ICP and personas, positioning and messaging, competitors, proof, product and pricing, and analysts. Every skill reads it first.
 - **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast while new and risky content goes to the PMM lead.
