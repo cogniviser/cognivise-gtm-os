@@ -102,7 +102,7 @@ Describe what you want to achieve. Claude picks the matching skill, or you name 
 | Get ready for Gartner, Forrester and others | `analyst-radar`, `analyst-briefing`, `analyst-evaluation` |
 | Take a product to a new segment or market | `gtm-strategy` |
 | Know what buyers object to and how to answer | `objection-library` |
-| See how ChatGPT and other AI assistants describe you | `ai-visibility-audit` |
+| See how ChatGPT and other AI assistants describe you | `ai-visibility-audit` | a versioned question set, three runs per assistant, mention rates as n of N, wrong facts checked against the knowledge core and ranked by harm, actions by cause |
 | Show what product marketing delivers | `pmm-impact-review` |
 | Build or reset a product marketing function | `founding-pmm-plan` |
 | Get the whole company to tell one story | `narrative-design` |

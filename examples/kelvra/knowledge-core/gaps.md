@@ -11,3 +11,4 @@
 | 2026-12-08 | abm-play | 00, partners and outreach | Targets per ABM tier for Q1 2027? | head of sales sets them before week 1 | open |
 | 2026-12-08 | adoption-expansion | 02 pillars, desired outcome | Has the desired outcome been checked with 3 customers? | CS asks at the next 3 QBRs | open |
 | 2026-12-08 | adoption-expansion | CRM export | Which field shows expansion other than regions? | add an expansion field to the CRM export | open |
+| 2026-12-08 | ai-visibility-audit | 00 §2, pricing | Was a Kelvra price list ever public? | Head of PMM checks old pages | open |
