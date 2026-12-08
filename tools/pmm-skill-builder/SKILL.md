@@ -37,15 +37,16 @@ Example requests:
 
 ## Token budget
 
-Decide the tier in Step 1 and state it. Tokens spent on tests buy confidence only where a wrong output does damage. A fresh agent costs about 80k tokens before it does anything, because it reads the skill and the files; so start as few agents as possible and keep them.
+Start each skill in a new conversation (`/pmm-skill-builder skills/<name>`): every step re-reads the whole conversation, so a long history costs more than the tests. Decide the tier in Step 1 and state it. Tokens spent on tests buy confidence only where a wrong output does damage. A fresh agent costs about 80k tokens before it does anything, because it reads the skill and the files; so start as few agents as possible and keep them.
 
 | Tier | Skills | Test runs | Review | Budget for sub-agents |
 |---|---|---|---|---|
 | **A** | the reference skill; skills whose output reaches buyers or carries claims (`battlecard-update`, `messaging-check`, `sales-qa`, `deal-coach`, `content-writer`) | one agent per case, Sonnet | one independent agent, Sonnet | 400k tokens |
-| **B** | every other skill | one runner for all cases, Haiku; up to three skills of a wave in one runner | Sonnet, for every third skill of a wave or when a case fails twice | 100k tokens per skill |
+| **B** | every other skill | one Haiku runner for two cases only: the normal job and the rule temptation; the other cases are written and run when the skill changes later | only when a case fails twice | 100k tokens per skill |
 | **Fix** | re-running failed cases | send the fix to the same runner (`SendMessage`), never a new agent | none | 30k tokens |
 
 Rules that keep runs small:
+- Copy the case files into each case folder before the run, so the runner can read them after the run without leaving its folder.
 - A runner gets only the skill folder, `messaging-check/scripts/` and the files each case lists. `python3 tools/pmm-skill-builder/scripts/eval-setup.py <skill>` builds the folders from each case's "Files" line.
 - A case stops as soon as the tested behaviour is visible; only the normal case writes a full output.
 - Runners report one table row per case (result, the failing item, a quote of at most 20 words), never the full output.
@@ -110,7 +111,7 @@ Work through `references/wiring-checklist.md`: mirrored hand-offs, step tables, 
 
 ### Step 12 · Verify and report
 
-Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Then run the cases by tier (see "Token budget") and record one row per case in `evals/results.md`. Review the package with `references/review-rubric.md` when the tier asks for it, once, after the fixes from the runs. Fix what fails and send only the affected cases back to the same runner. Report in the user's language: what changed, test results, rubric score, tokens used against the budget, open items with a recommendation each.
+Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output check. Then run the cases by tier (see "Token budget") and record one row per case in `evals/results.md`; cases not run in tier B are recorded as "written, not run". Review the package with `references/review-rubric.md` when the tier asks for it, once, after the fixes from the runs. Fix what fails and send only the affected cases back to the same runner. Report in the user's language: what changed, test results, rubric score, tokens used against the budget, open items with a recommendation each.
 
 ## Quality rules
 
@@ -129,7 +130,7 @@ Run `python3 scripts/lint-skills.py`, `claude plugin validate .` and the output 
 - [ ] Named steps with concrete rules and thresholds; SKILL.md under 300 lines
 - [ ] Reference files: method, questions, format with Kelvra example, gotchas
 - [ ] At least six binary "Done when" checks in the skill
-- [ ] Five focused test cases (plus one per extra mode), each with files and a stop point; run by tier, results recorded, failures fixed
+- [ ] Five focused test cases (plus one per extra mode), each with files and a stop point; the cases the tier names are run, results recorded, failures fixed
 - [ ] Kelvra example output passes the output check and the skill's own "Done when"
 - [ ] Page for humans with honest status
 - [ ] Wiring checklist complete; lint and plugin validation pass

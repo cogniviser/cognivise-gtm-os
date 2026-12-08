@@ -10,7 +10,7 @@ Reads evals/<skill>.md. For each case it creates <out>/<skill>/case<N>/ with:
   the files listed on the case's "**Files:**" line, copied from examples/kelvra/
   (knowledge-core/governance.md is added unless the line says "none")
   input.txt                         the user request
-and <out>/<skill>/case<N>.md, the full case text, outside the case folder: read it only to grade
+and .expected.md inside the case folder: the full case text, to read only after the run
 """
 import argparse
 import pathlib
@@ -32,14 +32,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("skill")
     ap.add_argument("--out", default="/tmp/evals")
-    ap.add_argument("--case", type=int, help="build only this case")
+    ap.add_argument("--case", type=int, action="append", help="build only this case (repeatable)")
     a = ap.parse_args()
     src = ROOT / "evals" / f"{a.skill}.md"
     if not src.exists():
         sys.exit(f"no test cases: {src}")
     built = 0
     for n, body in cases(src.read_text(encoding="utf-8")):
-        if a.case and n != a.case:
+        if a.case and n not in a.case:
             continue
         d = pathlib.Path(a.out) / a.skill / f"case{n}"
         if d.exists():
@@ -59,7 +59,7 @@ def main():
             shutil.copytree(s, t) if s.is_dir() else shutil.copy2(s, t)
         i = re.search(r'^\*\*Input:\*\*\s*"(.+)"\s*$', body, re.M)
         (d / "input.txt").write_text((i.group(1) if i else "") + "\n", encoding="utf-8")
-        (d.parent / f"case{n}.md").write_text(body.strip() + "\n", encoding="utf-8")
+        (d / ".expected.md").write_text(body.strip() + "\n", encoding="utf-8")
         print(f"case {n}: {d} ({len(files)} files)")
         built += 1
     if not built:
