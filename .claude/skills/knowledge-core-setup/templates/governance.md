@@ -14,6 +14,17 @@ These rules apply to every skill and every output. They keep AI output accurate,
 6. **Analysts:** never promise a placement or imply influence.
 7. **Changes to the knowledge core are proposals.** Add them to the output under "Proposed changes to the knowledge core". The PMM lead decides. Builder skills write drafts to `outputs/knowledge-core-setup/`; files in `knowledge-core/` change only after explicit approval, with a new version number and a changelog entry.
 
+## The loop: research, validate, apply, learn
+
+The knowledge core stays useful only if it keeps learning. Every skill belongs to one step of this loop.
+
+| Step | What happens | Skills |
+|---|---|---|
+| **Research** | Gather what the market, customers and competitors say, with sources | `customer-research`, `icp-builder`, `competitor-profile`, `competitive-radar`, `analyst-radar`, `product-intake`, `company-voice-profile` |
+| **Validate** | Turn findings into approved knowledge: proof, positioning, story, checks | `proof-harvest`, `positioning-workshop`, `strategic-narrative`, `pricing-packaging`, `messaging-check`, `persona-message-test`, `foundation-check` |
+| **Apply** | Use approved knowledge in everyday work across teams | `sales-narrative`, `deal-coach`, `business-case-narrative`, `battlecard-update`, `story-bank`, `customer-story`, `sales-qa`, `rep-onboarding`, `launch-kit`, `content-writer`, `market-moment-campaign`, `abm-play`, `thought-leadership`, `adoption-expansion` |
+| **Learn** | Feed results back as proposed changes to the knowledge core | `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `knowledge-core-setup` (quarterly refresh) |
+
 ## The GTM Compass
 
 Every output answers four questions before it is used.

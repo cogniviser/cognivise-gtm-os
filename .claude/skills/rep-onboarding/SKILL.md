@@ -7,7 +7,7 @@ description: Creates an onboarding plan for new sales or CS hires from the knowl
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 For every new person in sales or customer success; again as a refresher after every messaging refresh.
 

@@ -14,5 +14,6 @@ It is empty in the template. Run the `knowledge-core-setup` skill to create the 
 | `04-proof-library.md` | `proof-harvest` |
 | `05-product-roadmap.md` | `product-intake`, `pricing-packaging`, `adoption-expansion` |
 | `06-analyst-landscape.md` | `analyst-radar` |
+| `07-market.md` | `company-voice-profile`, updated by the radars |
 
 Files here change only after approval by the PMM lead, with a new version number and a changelog entry.

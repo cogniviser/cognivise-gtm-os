@@ -7,6 +7,12 @@ description: Builds 05-product-roadmap.md from product documentation, release no
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Building the knowledge core
+- Every quarter, after the release notes, and before any tier 1 launch
+- The roadmap or its communication rules change
+
 ## Inputs
 
 - Product documentation, help center, release notes or changelog for the last 12 months

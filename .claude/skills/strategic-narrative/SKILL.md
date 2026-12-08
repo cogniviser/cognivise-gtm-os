@@ -23,7 +23,8 @@ Read `knowledge-core/governance.md` first.
 - `03-competitors/`, especially the alternative "carry on as before"
 - `04-proof-library.md`, approved proof only
 - Synthesis from `customer-research` or `voice-of-customer` (customer language, triggers)
-- Optional: founding story, market data with sources
+- `07-market.md` (shifts with sources, how buyers buy today)
+- Optional: founding story
 
 ## Steps
 

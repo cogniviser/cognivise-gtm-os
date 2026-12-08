@@ -7,7 +7,7 @@ description: Answers questions from sales and customer success about product, po
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 Ongoing, for example as an assistant in a Slack or Teams channel.
 

@@ -25,6 +25,7 @@ Versioned Markdown files in your repository, created from templates by `knowledg
 - `04-proof-library.md`: customer proof, numbers, quotes with approval status
 - `05-product-roadmap.md`: product knowledge, packages and pricing, adoption milestones, communicable roadmap
 - `06-analyst-landscape.md`: analysts, reports, dates, briefing history
+- `07-market.md`: category, shifts with sources, how buyers buy, moments calendar
 
 ## 3. Skills (`.claude/skills/`)
 

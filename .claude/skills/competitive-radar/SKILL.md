@@ -7,7 +7,7 @@ description: Weekly competitive radar for B2B software - collects competitor mov
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 Weekly (before the GTM radar meeting) or on request for one competitor.
 
@@ -47,6 +47,7 @@ Weekly (before the GTM radar meeting) or on request for one competitor.
 
 ## Proposed changes to the knowledge core
 - 03-competitors/[name].md → section "Signals": …
+- 07-market.md → section "Signals": market-level moves (a new category term, a regulation, a shift in how buyers buy)
 ```
 
 ## Approval

@@ -7,7 +7,7 @@ description: Creates or updates a one-page battlecard against a competitor, base
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 After a high-relevance radar signal, after the monthly win/loss review, or on request.
 

@@ -17,7 +17,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Inputs
 
-- The core story, `00-company.md` (voice), `01-icp-personas.md`
+- The core story, `00-company.md` (voice), `01-icp-personas.md`, `07-market.md` (shifts and moments)
 - Insights from `voice-of-customer`, `win-loss-analysis`, `competitive-radar`
 - The person's own texts (for voice and style), if available
 

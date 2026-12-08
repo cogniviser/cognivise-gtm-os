@@ -20,7 +20,7 @@ Read `knowledge-core/governance.md` first.
 ## Inputs
 
 - The core story, `01-icp-personas.md`, `02-positioning-messaging.md`, `04-proof-library.md`
-- A moment calendar: regulatory deadlines, the analyst calendar from `06-analyst-landscape.md`, trade shows, the target customers' budget cycles
+- The moments calendar in `07-market.md`, plus the analyst calendar from `06-analyst-landscape.md`: regulatory deadlines, reports, trade shows, the target customers' budget cycles
 - Sources for the moment, with the date accessed
 
 ## Steps

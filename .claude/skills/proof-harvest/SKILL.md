@@ -7,6 +7,12 @@ description: Collects and maintains proof for 04-proof-library.md - metrics, quo
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Building the knowledge core
+- A pillar or persona has no approved proof
+- Monthly: new candidates from `voice-of-customer`, `win-loss-analysis` and CS; expiring proof
+
 ## Inputs
 
 - Case studies, customer logos and testimonials on the website

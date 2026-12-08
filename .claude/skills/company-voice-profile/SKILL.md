@@ -15,6 +15,12 @@ description: Builds 00-company.md, the file every other skill reads first - prof
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- First step of building the knowledge core (`knowledge-core-setup`)
+- A new strategy, a rebrand, new leadership or a funding round
+- Outputs sound generic or off-brand
+
 ## Inputs
 
 - Website (home, product, pricing, about, careers, blog), pitch, sales and investor decks, job ads
@@ -26,6 +32,7 @@ Read `knowledge-core/governance.md` first.
 ## Steps
 
 1. **Collect the facts** (parts 1, 2, 9, 10). Every entry gets a source and a confidence level E/I/A. Name the category the way customers would search for it. Describe the GTM motion with numbers: channel and pipeline-source shares, ACV and cycle by segment, the land-and-expand pattern.
+   Draft `07-market.md` alongside: the category in buyers' words, the shifts that make the default risky, how buyers buy today and the moments calendar. Every entry gets a source and a date; anything else is a hypothesis.
 2. **Prepare the leadership interview.** Summarize facts, narrative inventory and contradictions beforehand, so the conversation is about choices, not data.
 3. **Capture the strategy** (part 3):
    - Kernel: diagnosis → guiding policy → coherent actions
@@ -53,7 +60,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Output
 
-Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the template (parts 1–11), plus interview notes (internal) and a list of open questions.
+Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the template (parts 1–11), a draft of `07-market.md` in `outputs/knowledge-core-setup/YYYY-MM-DD-07-market.md`, interview notes (internal) and a list of open questions.
 
 ## Approval
 

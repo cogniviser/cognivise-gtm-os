@@ -22,7 +22,7 @@ If `knowledge-core/` does not exist in the working directory, create it from thi
 | Template | Becomes |
 |---|---|
 | `governance.md` | `knowledge-core/governance.md` (the rules every skill follows) |
-| `00-company.md` … `06-analyst-landscape.md` | `knowledge-core/00-company.md` … |
+| `00-company.md` … `07-market.md` | `knowledge-core/00-company.md` … |
 | `03-competitor.md` | `knowledge-core/03-competitors/_template.md` |
 
 Then offer to add this block to the project's `CLAUDE.md`, so the rules apply in every session:
@@ -72,14 +72,14 @@ Optional for teams: everyone answers in writing beforehand "What do we stand for
 
 | # | Skill | Result |
 |---|---|---|
-| 1 | `company-voice-profile` | 00-company.md, including language and voice |
+| 1 | `company-voice-profile` | 00-company.md, including language and voice, and a first draft of 07-market.md |
 | 2 | `product-intake` | 05-product-roadmap.md |
 | 3 | `customer-research` | interview synthesis (basis for 01, 02, 04) |
 | 4 | `icp-builder` | 01-icp-personas.md |
 | 5 | `competitor-profile` | 03-competitors/<name>.md per main competitor |
 | 6 | `proof-harvest` | 04-proof-library.md |
 | 7 | `positioning-workshop` | 02-positioning-messaging.md |
-| 8 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter |
+| 8 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter, and the analyst view of the category in 07 |
 
 Positioning comes late on purpose. It needs the customer's voice, the ICP, the competition and the proof as its foundation.
 

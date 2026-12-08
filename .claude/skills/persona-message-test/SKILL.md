@@ -7,7 +7,7 @@ description: Tests messages, headlines or campaign copy against the personas of 
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 Before campaigns, launches or website changes, when several variants are on the table.
 

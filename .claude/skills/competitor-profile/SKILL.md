@@ -7,6 +7,12 @@ description: Creates or refreshes a competitor profile in knowledge-core/03-comp
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Building the knowledge core: one profile per main competitor
+- A competitor shows up more often in deals, or a new one appears
+- A high-relevance signal from `competitive-radar`; otherwise a refresh every six months
+
 ## Inputs
 
 - Website: home, product, pricing, customers and case studies, integrations, about, changelog

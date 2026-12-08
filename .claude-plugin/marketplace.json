@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Product marketing skills for B2B software teams, built on one shared knowledge core.",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
       "name": "pmm-skills",
-      "description": "30 product marketing skills for B2B software: market and customer intelligence, competitive intelligence, positioning and messaging, pricing and packaging, GTM and launches, sales and marketing enablement, adoption and expansion, analyst relations.",
-      "version": "1.2.0",
+      "description": "31 product marketing skills for B2B software: market and customer intelligence, competitive intelligence, positioning and messaging, pricing and packaging, GTM and launches, sales and marketing enablement, adoption and expansion, analyst relations.",
+      "version": "1.3.0",
       "source": "./"
     }
   ]

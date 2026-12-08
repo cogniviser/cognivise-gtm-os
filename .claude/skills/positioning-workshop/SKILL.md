@@ -9,6 +9,12 @@ Prerequisite: drafts of 00, 01, 03 and 04 and a synthesis from `customer-researc
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Building the knowledge core, once 00, 01, 03 and 04 exist as drafts
+- A new product or segment, or a category decision
+- Buyers don't understand the difference; sales describes the company in many different ways
+
 ## The order of the components (Dunford)
 
 The order matters, because each step builds on the one before:

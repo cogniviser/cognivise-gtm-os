@@ -9,6 +9,12 @@ Price is part of positioning. It tells buyers what the product is worth and whom
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Discounts get deeper, or "too expensive" shows up in lost deals
+- A launch, a new segment or a new edition needs packaging
+- A planned price increase or a new pricing model
+
 ## Three modes
 
 - **Diagnose and fix:** existing pricing leaks value (deep discounts, "too expensive" losses, flat expansion).

@@ -14,6 +14,12 @@ An ICP built from data alone stays flat. Personas built in workshops alone are i
 
 Read `knowledge-core/governance.md` first.
 
+## Triggers
+
+- Building the knowledge core, after `customer-research`
+- Win rates or retention differ widely between segments
+- A new segment, region or product; otherwise a review every six months
+
 ## Inputs
 
 - CRM export for 12–24 months: won, lost, "no decision" and churned deals with industry, size, region, source, deal size, cycle length, competitor and loss reason; existing customers with revenue, expansion, cancellation and support load
@@ -30,7 +36,7 @@ Read `knowledge-core/governance.md` first.
 3. **Test attributes.** Compare 20–40 candidates (industry, size, systems, maturity, organization, ownership, growth) against win rate, cycle and retention. Keep what clearly separates the best. Target: **3–5 observable must-have attributes**.
 4. **Describe the situation**, not only firmographics: what situation is a company in when we are especially valuable?
 5. **Triggers and signals.** What preceded the purchases? For each trigger: how to see it from outside, with which tool, in which time window.
-6. **Score fit and buying readiness separately.** Set exclusion rules, the activate / nurture / watch / disqualify matrix and tiers with thresholds.
+6. **Score fit and buying readiness separately.** Set exclusion rules, the activate / nurture / watch / disqualify matrix and tiers with thresholds. Hand the scores to RevOps as CRM fields with clear definitions, so routing and reporting use the same ICP.
 7. **Anti-ICP with an alternative.** Who buys but doesn't succeed? Evidence from data, and a recommendation for what these prospects should do instead.
 8. **Choose the beachhead.** The narrowest segment where we can dominate, with customers referencing each other, aligned with "where to play" in 00.
 

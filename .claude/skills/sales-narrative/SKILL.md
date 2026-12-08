@@ -22,7 +22,7 @@ Read `knowledge-core/governance.md` first.
 - The core story (approved in `outputs/strategic-narrative/` or the section in 02)
 - `01-icp-personas.md` (buying group, triggers, objections)
 - `03-competitors/` and current battlecards
-- `04-proof-library.md`
+- `04-proof-library.md`, `07-market.md` (the insight and the shift the pitch opens with)
 - Optional: 3–5 recorded first calls (the best and the weakest)
 
 ## Steps

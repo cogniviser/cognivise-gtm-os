@@ -7,7 +7,7 @@ description: Reviews texts and assets (website, deck, email, post, campaign, whi
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 Every new or revised asset, before it is published or handed to sales.
 

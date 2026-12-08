@@ -12,7 +12,7 @@ It starts from the three questions buyers ask. Each one is a job for product mar
 | The buyer asks | Product marketing's job | What is checked | Knowledge core | Builder skill for a gap |
 |---|---|---|---|---|
 | "What's in it for me?" | **Positioning and customer value** | Positioning, difference from every alternative including "do nothing", value in customer words | 02, 05 | `positioning-workshop`, `strategic-narrative`, `product-intake` |
-| "Why should we act now?" | **Target customers and buying triggers** | ICP from the best customers, triggers, buying group, buying decision | 01 | `icp-builder`, `customer-research` |
+| "Why should we act now?" | **Target customers and buying triggers** | ICP from the best customers, triggers, market shifts, buying group, buying decision | 01, 07 | `icp-builder`, `customer-research` |
 | "Why should we choose you?" | **Differentiation and proof** | Proof and references, competition, analysts; plus materials (website, deck), sales (pitch, battlecards), processes (approval, rhythm) | 03, 04, 06 | `proof-harvest`, `competitor-profile`, `analyst-radar`, `messaging-check`, `sales-narrative` |
 
 The order is binding: without clear value, no target group helps; without a target group, no proof convinces.

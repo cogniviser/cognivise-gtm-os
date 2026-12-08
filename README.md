@@ -4,7 +4,7 @@
 
 Your AI is only as good as what it knows about your business. These open-source skills put your market, customer and product knowledge to work across your go-to-market teams: one shared understanding, applied to the work your teams do every day.
 
-30 skills for Claude, built for B2B software companies. They work from one versioned **knowledge core** and follow clear **governance**, so every output is evidenced, on message and safe to use.
+31 skills for Claude, built for B2B software companies. They work from one versioned **knowledge core** and follow clear **governance**, so every output is evidenced, on message and safe to use.
 
 ---
 
@@ -12,9 +12,10 @@ Your AI is only as good as what it knows about your business. These open-source 
 
 ![Your shared knowledge feeds the Cognivise PMM AI Skills, which your go-to-market teams use. What the teams learn flows back: research, validate, apply, learn.](docs/assets/how-it-works.png)
 
-- **Knowledge core** (`knowledge-core/`): Markdown files for company, ICP and personas, positioning and messaging, competitors, proof, product and pricing, and analysts. Every skill reads it first.
+- **Knowledge core** (`knowledge-core/`): Markdown files for the company, customers (ICP and personas), positioning and messaging, competition, proof, product and pricing, analysts and the market. Every skill reads it first.
 - **Governance** (`knowledge-core/governance.md`): every claim needs approved proof, every market statement a source. The GTM Compass and four approval levels let teams move fast while new and risky content goes to the PMM lead.
 - **Skills** (`.claude/skills/`): each with triggers, inputs, steps, quality rules, an output format and an approval level. Outputs are saved as drafts to `outputs/`.
+- **The loop:** research, validate, apply, learn. Research skills gather evidence, validation turns it into approved knowledge, teams apply it every day, and what they learn flows back as proposed changes. The full mapping is in `governance.md`.
 
 ## Install
 
@@ -79,7 +80,9 @@ Describe what you want to achieve. Claude picks the matching skill, or you name 
 | Sharpen positioning and the story your teams tell | `positioning-workshop`, `strategic-narrative` |
 | Prepare a deal, a pitch or a business case | `deal-coach`, `sales-narrative`, `business-case-narrative` |
 | Keep up with competitors and win more often | `competitor-profile`, `battlecard-update`, `win-loss-analysis` |
+| Write a landing page, an email or a one-pager | `content-writer` |
 | Check copy before it goes live | `messaging-check` |
+| Bring the market into product decisions | `voice-of-customer`, `win-loss-analysis` |
 | Get ready for Gartner, Forrester and others | `analyst-radar` |
 
 Three prompts to begin:
@@ -90,6 +93,17 @@ Three prompts to begin:
 
 > Prepare my meeting with <account>. Use our positioning and current proof, and flag anything that isn't approved.
 
+### By team
+
+| Team | What the skills do for them | Skills |
+|---|---|---|
+| Product | Brings customer conversations, lost deals and analyst feedback into product decisions | `voice-of-customer`, `win-loss-analysis`, `product-intake`, `launch-kit` |
+| Marketing | Creates and checks content that sounds like you and makes no claim it can't prove | `content-writer`, `messaging-check`, `market-moment-campaign`, `thought-leadership` |
+| Sales | Walks into better-prepared meetings with the right story, proof and answers | `deal-coach`, `sales-narrative`, `battlecard-update`, `business-case-narrative`, `story-bank`, `sales-qa` |
+| Customer Success | Carries the sales promise into onboarding, adoption and expansion | `adoption-expansion`, `customer-story`, `rep-onboarding` |
+| RevOps | Puts the ICP, signals and loss reasons into the CRM the same way everyone reads them | `icp-builder`, `abm-play`, `win-loss-analysis` |
+| Leadership | Sees whether the foundation holds and decides on positioning, story and price | `foundation-check`, `strategic-narrative`, `pricing-packaging`, `analyst-radar` |
+
 Skills write in the output language set in `00-company.md` (any language; English by default).
 
 ## Skills
@@ -98,7 +112,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 |---|---|---|
 | **Market and customer intelligence** | `customer-research` | interview guides, transcript analysis, jobs to be done, customer language |
 | | `icp-builder` | ICP from your best customers, buying group, personas from buyer interviews |
-| | `voice-of-customer` | monthly synthesis of calls, tickets, NPS and reviews |
+| | `voice-of-customer` | monthly synthesis of calls, tickets, NPS and reviews, with a brief for the product team |
 | | `win-loss-analysis` | why you win and lose, every reason backed by a quote |
 | **Competitive intelligence** | `competitor-profile` | evidenced competitor profiles: observed, interpreted, what it means |
 | | `competitive-radar` | weekly competitor moves with relevance and response |
@@ -119,6 +133,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 | | `story-bank` | twelve short, evidenced stories for sales and CS |
 | | `customer-story` | case studies with customer approval, in every format you need |
 | | `sales-qa` | answers for sales and CS, strictly from the knowledge core |
+| | `content-writer` | web pages, landing pages, emails and one-pagers in your voice, built on approved proof |
 | | `rep-onboarding` | a four-week ramp plan with exercises and a knowledge check |
 | | `abm-play` | account-based plays with signals, buying group map and sequence |
 | | `thought-leadership` | point of view and LinkedIn content without AI clichés |
@@ -148,7 +163,7 @@ To remove the skills, uninstall the plugin in your client, or delete the skill f
 
 | Path | Content |
 |---|---|
-| `.claude/skills/` | the 30 skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
+| `.claude/skills/` | the 31 skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
 | `.claude-plugin/` | the Claude Code plugin and marketplace manifests |
 | `.codex-plugin/`, `.agents/` | the Codex plugin and marketplace manifests |
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |

@@ -7,7 +7,7 @@ description: Creates a launch kit from release notes and the knowledge core - ti
 
 Read `knowledge-core/governance.md` first.
 
-## Trigger
+## Triggers
 
 Per release; at least three weeks before the date for tier 1, one week for tiers 2 and 3.
 
@@ -24,6 +24,8 @@ Per release; at least three weeks before the date for tier 1, one week for tiers
 3. Create the assets for the tier (see output).
 4. Sales relevance: which open deals benefit? Which objections fall away?
 5. Check against `messaging-check`.
+6. **Readiness check** one week before the date: are sales and CS trained, is the website updated, are the FAQ and the pricing approved, do support and the help center know?
+7. **Review after 30 days:** did the metrics move? What did customers and reps say? Feed the findings back as proposed changes to 02, 04 and 05.
 
 ## Quality rules
 
@@ -42,6 +44,8 @@ Per release; at least three weeks before the date for tier 1, one week for tiers
 ## For marketing: channel plan (tier 1: website, PR, campaign, webinar; tier 2: blog, email; tier 3: release notes)
 ## FAQ (internal / external)
 ## How we measure success
+## Readiness checklist
+## 30-day review (filled in after launch)
 ```
 
 ## Approval
