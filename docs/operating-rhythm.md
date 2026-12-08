@@ -3,7 +3,7 @@
 | Rhythm | Meeting | Participants | Skill inputs | Result |
 |---|---|---|---|---|
 | Weekly (30 min) | GTM radar | PMM, head of sales, product | `competitive-radar` | top three moves, battlecard updates assigned |
-| Monthly (60 min) | Win/loss review | PMM, sales, product, CS | `win-loss-analysis`, `voice-of-customer` | decisions on messaging, product, enablement |
+| Monthly (60 min) | Win/loss review | PMM, sales, product, CS | `win-loss-analysis`, `voice-of-customer`, `battlecard-update` (due cards) | decisions on messaging, product, enablement; refreshed battlecards |
 | Monthly | GTM report to leadership | PMM → leadership | all insight skills | one page: signals, decisions, KPIs |
 | Monthly | Knowledge core health | PMM | `knowledge-core-refresh` (can run as a scheduled task) | stale facts, expired proof, open gaps |
 | Quarterly (2 h) | Messaging refresh | PMM, marketing, sales, product | `knowledge-core-refresh`, `messaging-check` (consistency) | updated knowledge core (version +1) |

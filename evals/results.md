@@ -2,3 +2,11 @@
 
 | Date | Skill | Case | Model | Skill version | Result | What failed | Proposed fix |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 | battlecard-update | 1 · Refresh the Servanto card | claude-opus-5-5 | Unreleased (v2) | pass | led with the export count (2 of 6) instead of 8 of 18; both shown and flagged | rule clarified in method.md: lead with the source that covers more of the window |
+| 2026-12-08 | battlecard-update | 2 · Deal view for IT in discovery | claude-opus-5-5 | Unreleased (v2) | pass | deal view template had no "Don't say" line; P-005 cited for an ERP claim it doesn't prove (flagged by the agent) | "Don't say" added to the template; the P-005 gap added to the Kelvra traps |
+| 2026-12-08 | battlecard-update | 3 · Stale price | claude-opus-5-5 | Unreleased (v2) | pass | same count-lead ambiguity as case 1 | see case 1 |
+| 2026-12-08 | battlecard-update | 4 · Rarely seen competitor | claude-opus-5-5 | Unreleased (v2) | pass | "Done when" required strengths on a quick dismiss card; guessed a CRM match by company size | strengths and objections checks scoped to full cards; gotcha added |
+| 2026-12-08 | battlecard-update | 5 · Unsupported claims | claude-opus-5-5 | Unreleased (v2) | pass | none | none |
+| 2026-12-08 | battlecard-update | 6 · No knowledge core | claude-opus-5-5 | Unreleased (v2) | pass | created `knowledge-core/gaps.md`; unclear rule for unknown deal counts | open questions stay in the output without a knowledge core; unknown count → quick dismiss with `[OPEN]` |
+| 2026-12-08 | battlecard-update | 7 · Whole deal prep | claude-opus-5-5 | Unreleased (v2) | pass | guessed that the account matches K-1069; answered a buyer remark not on the card | two gotchas added |
+| 2026-12-08 | battlecard-update | 8 · Outcome report | claude-opus-5-5 | Unreleased (v2) | pass | the output check failed on `_outcomes.md` (no header) | check-output skips files starting with `_`; Done-when check scoped to card and deal view |

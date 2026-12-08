@@ -15,6 +15,7 @@ What it checks (English and German outputs):
   - proof IDs that 04-proof-library.md marks as internal or expired (with --core)
   - words listed under "Don't use" in the glossary of 02-positioning-messaging.md (with --core)
 
+Logs are skipped: files whose name starts with _ (such as _outcomes.md) and skill-sessions.md.
 Exit code: 0 = no errors, 1 = errors found. Warnings never fail the check.
 The script supports a review. It does not replace the Compass or the approval.
 """
@@ -149,6 +150,9 @@ def main():
     internal, expired, banned = load_core(a.core)
     failed = False
     for f in a.files:
+        if pathlib.Path(f).name.startswith("_") or pathlib.Path(f).name == "skill-sessions.md":
+            print(f"\n{f}: skipped (log file, no output header)")
+            continue
         e, w, i = check(f, internal, expired, banned)
         print(f"\n{f}: {len(e)} errors, {len(w)} warnings, {len(i)} notes")
         for x in e:

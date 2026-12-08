@@ -151,7 +151,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 |  | `gtm-strategy` | beachhead, motion chosen against deal economics, market entry, 90-day plan |
 |  | `pricing-packaging` | value metric, packages built on willingness to pay, AI pricing, discount guardrails |
 |  | `sales-narrative` | sales pitch, deck and demo story derived from the core story |
-|  | `battlecard-update` | one-page battlecards: fact, impact, act; quick dismiss; price card |
+|  | `battlecard-update` | one card per competitor with deal counts and dated sources; a deal view for one rep; an outcome log |
 |  | `objection-library` | every objection ranked by frequency, with the approved answer (`09`) |
 |  | `story-bank` | twelve short, evidenced stories for sales and CS |
 |  | `customer-story` | case studies with customer approval, in every format you need |

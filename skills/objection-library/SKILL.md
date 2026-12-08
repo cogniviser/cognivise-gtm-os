@@ -22,7 +22,7 @@ Read `knowledge-core/governance.md` first.
 ## Not for
 
 - Answering one objection in one deal → `deal-coach` or `sales-qa` (they use the library)
-- Competitor-specific traps and pricing → `battlecard-update`
+- The competitor-specific answer, traps and price card → `battlecard-update` (this library keeps the objection row and its frequency; the card cites the ID)
 
 ## Inputs
 
@@ -62,7 +62,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-09-objections.md` following th
 
 ## Works with
 
-- **Builds on:** `win-loss-analysis`, `deal-coach`, `sales-qa`, `customer-research`, `proof-harvest`.
+- **Builds on:** `win-loss-analysis`, `deal-coach`, `sales-qa`, `customer-research`, `proof-harvest`; proposals from `battlecard-update`.
 - **Hands off to:** `deal-coach`, `sales-qa`, `battlecard-update`, `sales-narrative`, `rep-onboarding`, `content-writer`, `positioning-workshop`, `proof-harvest`; also `partner-enablement`.
 
 ## Approval

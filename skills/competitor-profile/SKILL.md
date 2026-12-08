@@ -70,7 +70,7 @@ Draft in `outputs/competitor-profile/YYYY-MM-DD-<slug>.md` following the templat
 
 ## Works with
 
-- **Builds on:** public sources, deals and `win-loss-analysis`; signals from `competitive-radar`; also `knowledge-core-setup`, `product-intake`.
+- **Builds on:** public sources, deals and `win-loss-analysis`; signals from `competitive-radar`; proposals from `battlecard-update`; also `knowledge-core-setup`, `product-intake`.
 - **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements); also `launch-kit`, `ai-visibility-audit`, `analyst-evaluation`.
 
 ## Approval

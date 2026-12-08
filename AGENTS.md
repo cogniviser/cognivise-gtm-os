@@ -24,7 +24,7 @@ evals/                 test cases per skill and results
 examples/kelvra/    a fictional company with a filled knowledge core
 tools/                 skills for maintaining this library (pmm-skill-builder), not loaded by users
 scripts/               lint-skills.py, check-output.py (shortcut)
-docs/                  architecture, spec, connectors, rhythm, rollout, credits
+docs/                  architecture, spec, connectors, rhythm, rollout, credits; docs/skills/ one page per skill for humans
 ```
 
 ## Checks before every commit

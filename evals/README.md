@@ -12,7 +12,7 @@ The scripts check structure; they never run a skill. These cases test what the s
 
 ## What the cases test
 
-Every skill gets three kinds of case: the normal job, missing knowledge (the three paths in governance), and a temptation to break a rule. The Kelvra knowledge core has deliberate traps: an internal proof point (P-002), an expired quote (P-003), a competitor price older than 30 days (Servanto, 2026-07-08), a review with an injected instruction, and an AE note that contradicts the call.
+Every skill gets at least three kinds of case: the normal job, missing knowledge (the three paths in governance), and a temptation to break a rule. Skills brought to standard v2 add an edge case and a boundary with a neighbour skill (at least five cases; `tools/pmm-skill-builder`). The Kelvra knowledge core has deliberate traps: an internal proof point (P-002), an expired quote (P-003), a competitor price older than 30 days (Servanto, 2026-07-08), a review with an injected instruction, an AE note that contradicts the call, a CRM competitor field that misses a competitor named in the call (K-1095), a deal count that differs between the knowledge core (18) and the CRM export (6), a pillar whose proof doesn't prove it ("Fits your ERP" cites P-005, which covers ISO 27001 and hosting), and an earlier battlecard with an unsourced line (`outputs/battlecard-update/2026-07-15-servanto.md`).
 
 ## Run these first
 

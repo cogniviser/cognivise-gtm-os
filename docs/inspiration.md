@@ -19,6 +19,7 @@ These skills stand on the work of others. We adopted patterns and principles, no
 | Peter van Westendorp | price sensitivity questions as ranges | `pricing-packaging` |
 | Winning by Design: the Bowtie and Customer Success Operating Model | recurring revenue as the result of recurring impact; onboarding, adoption and expansion as distinct phases | `adoption-expansion` |
 | Lincoln Murphy, "Desired Outcome" | required outcome plus appropriate experience | `adoption-expansion` |
+| Klue (Competitive Battlecards 101), Crayon (measuring battlecards, State of CI), Gong (sales battle card example), public blogs accessed 2026-12-08 | quick dismiss early, landmines later; one strong card per competitor first; competitive win rate on head-to-head deals with a baseline; avoid the feature comparison trap | `battlecard-update` |
 | William Zinsser, "On Writing Well" | clarity, simplicity, brevity, humanity | `company-voice-profile/references/zinsser.md`, `messaging-check` |
 
 ## Open-source skills

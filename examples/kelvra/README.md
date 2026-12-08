@@ -8,7 +8,7 @@ Kelvra sells **Kelvra Field**, software that plans service technicians and spare
 |---|---|
 | `knowledge-core/` | a filled knowledge core, version 1.x, with deliberate weak spots for the tests: an internal and an expired proof point, a stale competitor price, open questions |
 | `inputs/` | raw material: 20 CRM deals, three call excerpts, reviews, a competitor pricing snapshot |
-| `outputs/` | one approved example output that passes the output check |
+| `outputs/` | `battlecard-update`: an earlier approved card (version 3, with one unsourced line for the refresh test), the current draft (version 4, the reference example; its date warnings are the stale facts it lists under "Check before use") and an empty outcome log |
 
 ## Try it
 
