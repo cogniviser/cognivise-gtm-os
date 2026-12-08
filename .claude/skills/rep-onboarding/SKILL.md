@@ -7,6 +7,8 @@ description: Creates an onboarding plan for new sales or CS hires from the knowl
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -70,8 +72,8 @@ Ramp is graduated by evidence, not by elapsed time. A rep is ready when they can
 
 ## Works with
 
-- **Builds on:** the knowledge core, `sales-narrative`, `battlecard-update`, `story-bank` and `win-loss-analysis` (role plays); also `launch-kit`, `strategic-narrative`, `team-playbooks`.
-- **Hands off to:** the manager (certification); questions from new reps go to the `sales-qa` gap list.
+- **Builds on:** the knowledge core, `sales-narrative`, `battlecard-update`, `story-bank` and `win-loss-analysis` (role plays); also `launch-kit`, `strategic-narrative`, `team-playbooks`, `narrative-design`, `objection-library`.
+- **Hands off to:** the manager (certification); questions from new reps go to the `sales-qa` gap list; also `pmm-impact-review`.
 
 ## Approval
 

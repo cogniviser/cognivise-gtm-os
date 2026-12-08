@@ -7,6 +7,8 @@ description: Monthly win/loss analysis from CRM deals and call transcripts, with
 
 **Learn · Feeding results back**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -47,8 +49,9 @@ Keep learning separate from rating reps. If reps fear the analysis, the data get
 5. **Objection catalogue.** List the objections by how often they occur, with verbatim quotes. For each, name where it should have been answered earlier (website, first call, qualification, proposal) so it stops arriving late.
 6. Compare the patterns with the messaging architecture: where does a pillar not land? Where does a competitor argue better?
 7. One recommendation per pattern, with an owner, split into systemic (process, messaging, product), coaching, and data to start capturing.
-8. **Close the loop:** check last month's recommendations. Did the change move win rate, cycle length or the no-decision rate?
-9. Check the data: where the CRM loss reasons disagree with what buyers said, propose a sharper loss-reason list to RevOps.
+8. **Replication play (optional).** From the wins: the pattern that repeats (segment, trigger, buying group, first contact, assets used, time to proposal), as n of N. Turn it into a lookalike list and a play for `abm-play`, and a note for `icp-builder` if the pattern changes the ICP. Name what the pattern can't explain.
+9. **Close the loop:** check last month's recommendations. Did the change move win rate, cycle length or the no-decision rate?
+10. Check the data: where the CRM loss reasons disagree with what buyers said, propose a sharper loss-reason list to RevOps.
 
 ## Quality rules
 
@@ -102,7 +105,7 @@ period · deals won / lost / no decision · win rate overall and per main compet
 ## Works with
 
 - **Builds on:** the CRM, call transcripts, buyer interviews and `deal-coach` notes; also `adoption-expansion`, `business-case-narrative`.
-- **Hands off to:** `battlecard-update`, `voice-of-customer` (product brief), `proof-harvest`, `icp-builder` (anti-ICP), `pricing-packaging`, `positioning-workshop` (quarterly refresh), RevOps (loss reasons); also `competitor-profile`, `knowledge-core-refresh`, `market-landscape`, `rep-onboarding`, `story-bank`, `thought-leadership`.
+- **Hands off to:** `battlecard-update`, `voice-of-customer` (product brief), `proof-harvest`, `icp-builder` (anti-ICP), `pricing-packaging`, `positioning-workshop` (quarterly refresh), RevOps (loss reasons); also `competitor-profile`, `knowledge-core-refresh`, `market-landscape`, `rep-onboarding`, `story-bank`, `thought-leadership`, `customer-language-bank`, `gtm-strategy`, `objection-library`, `pmm-impact-review`.
 
 ## Approval
 

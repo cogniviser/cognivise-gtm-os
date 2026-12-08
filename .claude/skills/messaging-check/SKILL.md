@@ -7,6 +7,8 @@ description: Reviews texts and assets (website, deck, email, post, campaign, whi
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -19,10 +21,11 @@ Every new or revised asset, before it is published or handed to sales.
 - Testing which of several variants works better with buyers → `persona-message-test`
 - Deciding positioning or a new claim → `positioning-workshop` and `proof-harvest`
 
-## Two modes
+## Three modes
 
 - **Quick check (default for teams):** step 0 only, result in five lines. If everything is "yes" and the level is 0, the author may approve it.
 - **Full review:** steps 0–10, for levels 2 and 3, or when the quick check returns a "no".
+- **Consistency across surfaces:** reads all live surfaces together (homepage, product and pricing pages, decks, one-pagers, emails, ads, social profiles, partner pages) and reports where they say different things. Name the reference first: the approved 02 and core story, or, if none exists, the current homepage, and say which. Compare category, lead value, audience, main claims and proof per surface; rate each aligned, drifted, contradicting or silent; rank the mismatches by how visible and how high-stakes the surface is. Keep the dated result as the baseline for the next check, so drift becomes visible. For large sets, compare one surface at a time against the reference.
 
 Before suggesting changes, say what kind of text it is, in one line with the evidence:
 
@@ -102,8 +105,8 @@ Scores (1–5): clarity · specificity · proof · voice · persona fit
 
 ## Works with
 
-- **Builds on:** any asset, often from `content-writer`, `launch-kit`, `sales-narrative` or `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `positioning-workshop`, `thought-leadership`, `voice-of-customer`.
-- **Hands off to:** the approver at the level it sets; `persona-message-test` when variants need a pre-test; proposed changes back to 02 and 04; also `foundation-check`.
+- **Builds on:** any asset, often from `content-writer`, `launch-kit`, `sales-narrative` or `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `positioning-workshop`, `thought-leadership`, `voice-of-customer`, `customer-language-bank`, `narrative-design`.
+- **Hands off to:** the approver at the level it sets; `persona-message-test` when variants need a pre-test; proposed changes back to 02 and 04; also `foundation-check`, `pmm-impact-review`.
 
 ## Approval
 

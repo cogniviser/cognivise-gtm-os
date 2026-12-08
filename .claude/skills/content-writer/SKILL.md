@@ -7,6 +7,8 @@ description: Writes marketing and sales content from the knowledge core in the c
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Most AI copy sounds like everyone else because it is written from the prompt, not from the company. This skill writes from the knowledge core: the reader's situation from 01, the story and pillars from 02, the proof from 04, the voice from 00. The result sounds like the company and makes no claim it can't back up.
 
 Read `knowledge-core/governance.md` first.
@@ -91,7 +93,7 @@ reader · goal · action · channel · pillar
 
 ## Works with
 
-- **Builds on:** 00 (voice), 01, 02 and the core story, 04, 07; customer language from `voice-of-customer`; briefs from `launch-kit` and `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `customer-story`, `persona-message-test`, `positioning-workshop`, `sales-narrative`, `strategic-narrative`, `team-playbooks`.
+- **Builds on:** 00 (voice), 01, 02 and the core story, 04, 07; customer language from `voice-of-customer`; briefs from `launch-kit` and `market-moment-campaign`; also `abm-play`, `company-voice-profile`, `customer-story`, `persona-message-test`, `positioning-workshop`, `sales-narrative`, `strategic-narrative`, `team-playbooks`, `ai-visibility-audit`, `customer-language-bank`, `narrative-design`, `objection-library`, `partner-enablement`.
 - **Hands off to:** `messaging-check` (always), `persona-message-test` (when variants compete), the approver at the level set.
 
 ## Approval

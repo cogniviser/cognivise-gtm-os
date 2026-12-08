@@ -7,6 +7,8 @@ description: Builds and maintains a story bank of short, evidenced stories for s
 
 **Step 2 · Derive the foundations**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Reps tell stories anyway. The question is whether those stories move deals forward. The goal is the smallest number of stories that covers most conversations, each one evidenced and easy to tell in your own words.
 
 Read `knowledge-core/governance.md` first.

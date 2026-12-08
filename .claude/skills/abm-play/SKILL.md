@@ -7,6 +7,8 @@ description: Plans an account-based play for B2B software - account selection by
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 An ABM play tells one buying group the same story from several directions, with the right entry point for each role, and combines automated touches with personal conversations.
 
 Read `knowledge-core/governance.md` first.
@@ -67,7 +69,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `icp-builder` (fit and signals), 07, `strategic-narrative`, `story-bank` and `sales-narrative`; also `market-moment-campaign`.
+- **Builds on:** `icp-builder` (fit and signals), 07, `strategic-narrative`, `story-bank` and `sales-narrative`; also `market-moment-campaign`, `customer-language-bank`, `gtm-strategy`.
 - **Hands off to:** `content-writer` (messages), `messaging-check`, `deal-coach` once meetings happen.
 
 ## Approval

@@ -7,6 +7,8 @@ description: Derives one-page playbooks per team (sales, marketing, customer suc
 
 **Step 2 · Derive the foundations**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 An approved knowledge core helps no one if teams don't know what it means for their week. A playbook translates it per team: what we say, what we use, which task goes to which skill, who approves what, and where to find it.
 
 Prerequisite: approved versions of at least 00, 01, 02 and 04, ideally the core story from `strategic-narrative`.
@@ -78,7 +80,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** the approved knowledge core, `strategic-narrative`, `sales-narrative`, `battlecard-update`, `story-bank`, `launch-kit`, `pricing-packaging`; the narrative inventory from `knowledge-core-setup`; also `knowledge-core-refresh`, `pmm-navigator`.
+- **Builds on:** the approved knowledge core, `strategic-narrative`, `sales-narrative`, `battlecard-update`, `story-bank`, `launch-kit`, `pricing-packaging`; the narrative inventory from `knowledge-core-setup`; also `knowledge-core-refresh`, `pmm-navigator`, `founding-pmm-plan`, `gtm-strategy`, `narrative-design`.
 - **Hands off to:** `rep-onboarding` (sales and CS playbooks), `sales-qa`, `deal-coach`, `content-writer`, `adoption-expansion` (the everyday tasks); gaps and feedback to `knowledge-core-refresh`.
 
 ## Approval

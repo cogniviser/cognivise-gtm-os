@@ -1,5 +1,26 @@
 # Changelog
 
+## Unreleased
+
+## 1.7.0 · 2026-12-08
+
+From a market scan of PMM skill libraries and a close look at how the strongest one is built.
+
+- **Eleven new skills:**
+  - Diagnose: `founding-pmm-plan` (build or reset a PMM function).
+  - Step 1: `customer-language-bank` (new file `08-customer-language.md`).
+  - Step 2: `gtm-strategy` (beachhead, motion against deal economics, market entry), `narrative-design` (after Robin Karakash's "Own Your Narrative"), `objection-library` (new file `09-objections.md`).
+  - Step 3: `analyst-briefing`, `analyst-evaluation`, `partner-enablement`.
+  - Learn: `ai-visibility-audit`, `pmm-impact-review`.
+  - Across: `skill-evaluation`.
+- **Analyst relations as a system:** `analyst-radar` maps analysts by their influence on buyers; briefings and formal evaluations have their own skills.
+- **Example company and test cases:** `examples/kelvra/` is a fictional machine-builder software company with a filled knowledge core, raw inputs and deliberate traps. `evals/` holds test cases for twelve skills, with must-include, must-exclude and pass conditions.
+- **Governance:** the "Never invent" line in every skill; three paths when the knowledge core is incomplete; one gap question per run and `knowledge-core/gaps.md`; freshness limits per file; source tags; batching large material; tool categories (`docs/connectors.md`); rules for scheduled runs; a learning log.
+- **Plugin:** six commands for the main jobs and a send guard hook that asks before a connected tool sends a message.
+- **Sharper:** `messaging-check` (consistency across surfaces), `knowledge-core-refresh` (health per file, gaps, scheduled runs), `win-loss-analysis` (replication play), `competitor-profile` (status-quo mode), `positioning-workshop` (segments and markets), `battlecard-update` (outcome log).
+- **For contributors:** `AGENTS.md`, `CONTRIBUTING.md`, `docs/skill-spec.md`, issue templates and a GitHub Action running the checks. `lint-skills.py` now also checks length and the "Never invent" line, and lists skills without test cases.
+- **Fix:** the 1.6.0 README had lost the install section; it's back.
+
 ## 1.6.0 · 2026-12-08
 
 The skills now follow three steps and a loop, in the same order as the website: build the knowledge core, derive the foundations, use them every day, learn.

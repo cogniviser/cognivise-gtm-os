@@ -7,6 +7,8 @@ description: Monthly synthesis of the customer's voice from calls, support ticke
 
 **Learn · Feeding results back**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -76,8 +78,8 @@ When the company runs or plans a customer advisory board: select 8–12 customer
 
 ## Works with
 
-- **Builds on:** calls, tickets, NPS, reviews, the advisory board, `win-loss-analysis` and analyst feedback in 06; also `analyst-radar`, `market-landscape`.
-- **Hands off to:** the product team (product brief), `proof-harvest`, `content-writer` and `messaging-check` (customer language), `adoption-expansion`, `thought-leadership`; also `knowledge-core-refresh`, `launch-kit`, `story-bank`, `strategic-narrative`.
+- **Builds on:** calls, tickets, NPS, reviews, the advisory board, `win-loss-analysis` and analyst feedback in 06; also `analyst-radar`, `market-landscape`, `analyst-briefing`, `analyst-evaluation`.
+- **Hands off to:** the product team (product brief), `proof-harvest`, `content-writer` and `messaging-check` (customer language), `adoption-expansion`, `thought-leadership`; also `knowledge-core-refresh`, `launch-kit`, `story-bank`, `strategic-narrative`, `customer-language-bank`.
 
 ## Approval
 

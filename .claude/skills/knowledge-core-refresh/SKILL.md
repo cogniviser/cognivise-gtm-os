@@ -7,6 +7,8 @@ description: Keeps the knowledge core current - collects the "Proposed changes t
 
 **Learn · Feeding results back**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Every skill ends with proposed changes. Without someone collecting them, they stay in the outputs and the knowledge core goes stale. This skill closes the loop: from what teams learned back into the shared knowledge.
 
 Read `knowledge-core/governance.md` first.
@@ -27,7 +29,7 @@ Read `knowledge-core/governance.md` first.
 
 - All files in `knowledge-core/` with their version numbers and changelogs
 - Every output since the last refresh with a section "Proposed changes to the knowledge core", especially from `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `sales-qa` (gap list), `launch-kit` (reviews), `adoption-expansion`
-- The playbook gaps from `team-playbooks`
+- The playbook gaps from `team-playbooks`; open questions in `knowledge-core/gaps.md`
 
 ## Steps
 
@@ -40,7 +42,17 @@ Read `knowledge-core/governance.md` first.
    - **Structural:** a change that touches positioning, the core story or pricing. Don't patch it; hand it to `positioning-workshop`, `strategic-narrative` or `pricing-packaging`.
 4. **Check the knock-on effects.** Which approved outputs depend on a changed fact (battlecards, pitch, playbooks, website copy)? List them with their owner, so they are updated too.
 5. **Prepare one change set.** Per file: the new text, the reason, the evidence, the new version number (minor for additions and corrections, major for positioning or story changes) and the changelog entry. Ideally as one pull request.
-6. **Report the state of the loop.** How many proposals came in, from which skills, how many were adopted, how long they waited. A skill that never proposes anything, or a team whose questions never return, is a finding.
+6. **Rate the health of each file.** Per file: share of entries with a source, share within its freshness limit, open `[OPEN]` items, open questions in `gaps.md`, contradictions with other files, approval status and version. Rate healthy / needs attention / unreliable, and say which skills are affected when a file is unreliable.
+7. **Work through `gaps.md`.** Answer what can now be answered, drop what no longer matters, keep the rest with an owner.
+8. **Report the state of the loop.** How many proposals came in, from which skills, how many were adopted, how long they waited. A skill that never proposes anything, or a team whose questions never return, is a finding.
+
+## Running on a schedule
+
+The monthly check can run unattended (a scheduled task). Then:
+- **Acts when** at least one fact is past its limit, proof has expired, or new proposals or gaps exist. Otherwise it writes one line: "No changes needed", with the date.
+- **Remembers** the date of the last run and what it reported, so it doesn't repeat itself.
+- **Never changes `knowledge-core/`.** It writes the report and proposals; a person approves.
+- **Stops** and reports when a file can't be read.
 
 ## Quality rules
 
@@ -55,6 +67,7 @@ Read `knowledge-core/governance.md` first.
 - [ ] Freshness checked in every file; expired proof and outdated prices marked
 - [ ] Duplicates merged, conflicts set out with evidence, thin evidence kept as hypotheses, structural changes handed on
 - [ ] Knock-on list of dependent outputs with owners
+- [ ] Health rated per file; `gaps.md` worked through
 - [ ] One change set with versions and changelog entries, ready for approval
 
 ## Output
@@ -63,6 +76,8 @@ Read `knowledge-core/governance.md` first.
 
 ```
 ## Summary: proposals in, adopted, held, rejected; files affected
+## Health per file
+| File | Version | Sourced | Fresh | Open items | Contradictions | Rating |
 ## Freshness
 | File | Item | As of | Status (valid / update / remove) |
 ## Proposals
@@ -77,7 +92,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `sales-qa`, `launch-kit`, `adoption-expansion`, `team-playbooks` and every other output with proposed changes; also `knowledge-core-setup`, `pmm-navigator`.
+- **Builds on:** `win-loss-analysis`, `voice-of-customer`, `competitive-radar`, `sales-qa`, `launch-kit`, `adoption-expansion`, `team-playbooks` and every other output with proposed changes; also `knowledge-core-setup`, `pmm-navigator`, `ai-visibility-audit`, `analyst-briefing`, `pmm-impact-review`, `skill-evaluation`.
 - **Hands off to:** the approvers per governance; `positioning-workshop`, `strategic-narrative` and `pricing-packaging` (structural changes); `team-playbooks`, `battlecard-update` and `sales-narrative` (knock-on updates).
 
 ## Approval

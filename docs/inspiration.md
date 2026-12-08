@@ -41,6 +41,19 @@ These skills stand on the work of others. We adopted patterns and principles, no
 | deanpeters/Product-Manager-Skills (CC BY-NC-SA 4.0) | `message-house`, `buying-journey-enablement`, `sales-value-narrative`, `launch-plan`, `launch-metrics`, `voice-of-customer-miner`, `retention-diagnostic-advisor`, `pricing-packaging-tracker` | ideas only, no text, because the license excludes commercial use; packaged downloads per client: why change, why now, why us; do-not-say list; tier dial and readiness by function; leading and lagging pairs with 30/90/180-day reviews; clustering by need; four causes of churn; pricing as a dated series |
 | chadboyda/agent-gtm-skills, extruct-ai/gtm-skills (no license stated) | `positioning-icp`, `context-building` | ideas only, no text: scoring fit and readiness separately; feeding call and campaign insights back |
 
+### Added in 1.7.0
+
+| Repository (license) | Skills or parts | What we adopted |
+|---|---|---|
+| [stefanoskarakasis/Product-Marketing-Skills](https://github.com/stefanoskarakasis/Product-Marketing-Skills) (MIT) | repository structure, `SKILL-SPEC.md`, evals, `meta-verify`, `meta-learn`, `go-to-market-strategy`, `gtm-motions`, `beachhead-segment`, `pmm-metrics`, `competitive-battlecard`, the send guard, the loop contract, freshness limits and gap capture | a written skill standard; test cases with must-include, must-exclude and pass conditions against a fictional company; a second check against the skill's own gate; a learning log; three paths when the knowledge is missing and one gap question per run; freshness limits per file; tool categories instead of vendor names; a hook that asks before anything is sent; rules for scheduled runs; motion choice against deal economics; one outcome metric and a small scorecard; an outcome log for battlecards. Written in our own words. |
+| [pmalliance/product-marketing-skills](https://github.com/pmalliance/product-marketing-skills) (MIT) | `objection-library`, `customer-language-bank`, `message-consistency-check`, `claim-check`, `positioning-map`, `win-loss-reasons` | evidence skills as their own jobs; language mapped against our copy; consistency across surfaces with a named reference; batching large evidence sets |
+| [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) (Apache-2.0) | narrative trace, architect, land, evaluate | surface baseline, category narrative map, per-surface specs, enablement kit, drift and resonance checks, AI-answer descriptions |
+| [afeezadebayo/product-marketing-skills](https://github.com/afeezadebayo/product-marketing-skills) (CC BY 4.0) | `partner-marketing` | fewer, deeper partners; enable partners like sellers; measure pipeline, not logos (adapted and rewritten) |
+| [iamachilles/gtm-skills-os](https://github.com/iamachilles/gtm-skills-os) (MIT) | `channel-enablement-kit` | the parts of a partner kit |
+| [getedgehq/skills](https://github.com/getedgehq/skills) (Apache-2.0) | `andy-raskin-strategic-narrative` | reviewed as a reference for the strategic narrative |
+| Robin Karakash, "Own Your Narrative" (method, curiousaltitudes.org/methode) | Locate, Own, Compass, Swim; direction, meaning, identity | the structure of `narrative-design` |
+| Research by Cognivise (2026-12) | market and competitor scan of PMM skill libraries | the backlog for 1.7.0: GTM strategy, PMM impact, objection library, customer language, analyst system, AI visibility, partners, example workspace, skill evaluation |
+
 ## What we added
 
 1. **One versioned knowledge core** that every skill reads, instead of separate context files per tool.

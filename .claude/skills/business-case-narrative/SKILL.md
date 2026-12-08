@@ -7,6 +7,8 @@ description: Builds a business case story with the champion for the CFO, leaders
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Many B2B deals don't die against a competitor but against the status quo: the champion is convinced, but the decision above them doesn't happen. This skill gives the champion a story they can tell without the vendor in the room.
 
 Read `knowledge-core/governance.md` first.

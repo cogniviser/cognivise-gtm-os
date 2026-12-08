@@ -7,6 +7,8 @@ description: Builds 00-company.md, the file every other skill reads first - prof
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 `00-company.md` is the file every skill reads first. If it is shallow, every output becomes generic. So it draws on three sources, each with a clear job:
 
 | Part of the template | Source | Never |
@@ -86,7 +88,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the t
 ## Works with
 
 - **Builds on:** the narrative inventory from `knowledge-core-setup`.
-- **Hands off to:** every skill (00 is read first); `content-writer` and `messaging-check` for voice; `strategic-narrative` for strategy and stance; 07 for the story, pitch and campaign skills; also `market-landscape`.
+- **Hands off to:** every skill (00 is read first); `content-writer` and `messaging-check` for voice; `strategic-narrative` for strategy and stance; 07 for the story, pitch and campaign skills; also `market-landscape`, `narrative-design`.
 
 ## Approval
 

@@ -7,6 +7,8 @@ description: Weekly competitive radar for B2B software - collects competitor mov
 
 **Learn · Feeding results back**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers

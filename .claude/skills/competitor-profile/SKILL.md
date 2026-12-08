@@ -7,6 +7,8 @@ description: Creates or refreshes a competitor profile in knowledge-core/03-comp
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -14,6 +16,7 @@ Read `knowledge-core/governance.md` first.
 - Building the knowledge core: one profile per main competitor
 - A competitor shows up more often in deals, or a new one appears
 - A high-relevance signal from `competitive-radar`; otherwise a refresh every six months
+- **Status-quo mode:** the most frequent alternative is often no vendor at all: spreadsheets, an ERP module, an agency, building it in-house, or doing nothing. Profile it like a competitor: what it costs, why buyers stay with it (habit, sunk cost, fear of the project), where it breaks, and what makes them leave. Evidence from no-decision deals and churned prospects.
 - **Displacement mode:** a prospect uses this competitor today. Short version: where their setup is structurally inefficient for this prospect, two discovery questions, one opening line. Say whether the gap is a product weakness or a structural one (it comes from their model, so they can't easily fix it).
 
 ## Not for
@@ -68,7 +71,7 @@ Draft in `outputs/competitor-profile/YYYY-MM-DD-<slug>.md` following the templat
 ## Works with
 
 - **Builds on:** public sources, deals and `win-loss-analysis`; signals from `competitive-radar`; also `knowledge-core-setup`, `product-intake`.
-- **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements); also `launch-kit`.
+- **Hands off to:** `battlecard-update`, `positioning-workshop` (alternatives), `pricing-packaging` (price position), `analyst-radar` (placements); also `launch-kit`, `ai-visibility-audit`, `analyst-evaluation`.
 
 ## Approval
 

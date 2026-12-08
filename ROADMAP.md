@@ -30,3 +30,11 @@ Suggested board columns: `Backlog` · `In progress` · `Review (PMM lead)` · `L
 - [ ] First approved `customer-story`
 - [ ] As needed: `abm-play`, `market-moment-campaign`, `thought-leadership`, `business-case-narrative`, `analyst-radar`, `pricing-packaging`, `adoption-expansion`
 - [ ] Handover to the internal team, KPI review against the baseline
+
+## Backlog for the skills themselves (from 1.7.0)
+
+- Test cases for the 34 skills that have none yet (`python3 scripts/lint-skills.py` lists them), starting with `pricing-packaging`, `launch-kit`, `business-case-narrative`, `analyst-briefing` and `gtm-strategy`.
+- A first full run of all test cases with results in `evals/results.md`.
+- References per skill for long rubrics and question banks, so SKILL.md files stay short as they grow.
+- Test the `npx skills add` install route and add it to the README once it works.
+- A German example output set for `examples/kelvra/`.

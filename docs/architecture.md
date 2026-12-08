@@ -31,13 +31,13 @@ Versioned Markdown files in your repository, created from templates by `knowledg
 
 Three steps and a loop, in this order:
 
-- **Before step 1 · Diagnose** (`foundation-check`) tests three areas from the buyer's point of view and decides which builder skills run first.
+- **Before step 1 · Diagnose.** `foundation-check` tests three areas from the buyer's point of view and decides which builder skills run first; `founding-pmm-plan` settles who owns what in product marketing.
 - **Step 1 · Build the knowledge core.** Builder skills create the files in `knowledge-core/`, starting with `knowledge-core-setup`. They write drafts; `knowledge-core/` changes only after approval.
-- **Step 2 · Derive the foundations.** Positioning, core story, pricing, pitch, battlecards, story bank, customer stories and launch kits are derived from the approved core. `team-playbooks` translates them into one page per team.
-- **Step 3 · Use it every day.** Teams apply the foundations to everyday tasks: deals, business cases, sales questions, content, campaigns, ABM, thought leadership, onboarding and adoption. `messaging-check` and `persona-message-test` check before anything goes out.
-- **Learn.** `win-loss-analysis`, `voice-of-customer` and `competitive-radar` find what changed; `knowledge-core-refresh` collects every proposed change and prepares the next version of the core.
+- **Step 2 · Derive the foundations.** Positioning, core story, GTM strategy, pricing, pitch, battlecards, objection library, story bank, customer stories and launch kits are derived from the approved core. `narrative-design` brings the story into the organization and onto every surface; `team-playbooks` translates it into one page per team.
+- **Step 3 · Use it every day.** Teams apply the foundations to everyday tasks: deals, business cases, sales questions, content, campaigns, ABM, thought leadership, onboarding, partners, adoption and analyst work. `messaging-check` and `persona-message-test` check before anything goes out.
+- **Learn.** `win-loss-analysis`, `voice-of-customer`, `competitive-radar` and `ai-visibility-audit` find what changed; `pmm-impact-review` shows what PMM contributed; `knowledge-core-refresh` collects every proposed change and prepares the next version of the core.
 
-`pmm-navigator` shows at any point where a company stands and which skill comes next. Every skill names its step under its title.
+`pmm-navigator` shows at any point where a company stands and which skill comes next; `skill-evaluation` tests the skills against the fictional company in `examples/kelvra/` with the cases in `evals/`. The authoring standard is `docs/skill-spec.md`. Every skill names its step under its title.
 
 Every skill follows the same structure:
 

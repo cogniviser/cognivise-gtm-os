@@ -7,6 +7,8 @@ description: Answers questions from sales and customer success about product, po
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -56,8 +58,8 @@ The answer directly in the channel. Open questions are collected in `outputs/sal
 
 ## Works with
 
-- **Builds on:** the knowledge core and approved outputs of `battlecard-update`, `launch-kit` and `pricing-packaging`; also `product-intake`, `rep-onboarding`, `team-playbooks`.
-- **Hands off to:** the reps; the gap list goes to `knowledge-core-refresh` for the next messaging refresh.
+- **Builds on:** the knowledge core and approved outputs of `battlecard-update`, `launch-kit` and `pricing-packaging`; also `product-intake`, `rep-onboarding`, `team-playbooks`, `objection-library`.
+- **Hands off to:** the reps; the gap list goes to `knowledge-core-refresh` for the next messaging refresh; also `objection-library`.
 
 ## Approval
 

@@ -7,6 +7,8 @@ description: Analyst radar and briefing preparation for Gartner, Forrester, IDC,
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -16,6 +18,7 @@ Monthly; also 9, 6 and 3 months before a relevant report date; on request before
 ## Not for
 
 - Promoting a placement after a report → `market-moment-campaign` (check the firm's citation rules first)
+- Preparing one briefing or inquiry → `analyst-briefing`; a Magic Quadrant, Wave or MarketScape → `analyst-evaluation`
 - Competitor placements as part of a competitor analysis → `competitor-profile`
 
 ## Setup mode (for `knowledge-core-setup`)
@@ -38,13 +41,8 @@ For a startup from seed to Series A without an analyst program: pick the one or 
 1. Check dates: which relevant reports are due in the next 12 months? Any changes since last month?
 2. Collect competitor placements and how they communicate them (with sources).
 3. Rate readiness: storyline in the market's language, proof, reference customers, Peer Insights reviews, recent briefings.
-4. For a briefing request, build a briefing kit:
-   - **Objective and the one message** the analyst should remember.
-   - **Storyline for 45 minutes,** in the analyst's taxonomy: market context → our view of the market → buyers → differentiation with proof → vision → traction. Leave a third of the time for questions.
-   - **Demo mapped to the evaluation criteria** of the report in play, one moment per criterion.
-   - **Hard questions with honest answers:** pricing, scale, gaps, competitors, churn. Concede limits; analysts check.
-   - **Roadmap rules:** what may be named, what only under NDA (per 05).
-   - **Follow-up:** what we send, by when, who owns the relationship; log the briefing and any feedback in 06.
+4. **Map the analysts by buyer influence.** For each relevant analyst: coverage, the reports they write, and evidence that our buyers actually use them (buyers naming a report in calls or win/loss, inquiries mentioned by champions, shortlists that mirror a report). Prioritise the two or three analysts who shape our buyers' decisions, not the most famous ones.
+5. **Plan the next 90 days of contact** per prioritised analyst: briefing, inquiry, evaluation, nothing. Hand briefings to `analyst-briefing` and formal evaluations to `analyst-evaluation`.
 
 ## Quality rules
 
@@ -57,7 +55,7 @@ For a startup from seed to Series A without an analyst program: pick the one or 
 
 - [ ] Every date with source and date accessed
 - [ ] Readiness rated on five areas with evidence
-- [ ] Briefing kit: one message, storyline, demo per criterion, hard questions with honest answers
+- [ ] Analysts prioritised by evidence that buyers use them; next contact per analyst
 - [ ] Follow-ups with owner and date; nothing that implies influence
 
 ## Output
@@ -70,7 +68,8 @@ For a startup from seed to Series A without an analyst program: pick the one or 
 ## Readiness (rating)
 storyline · proof · references · Peer Insights · briefings
 ## Competitor placements
-## Briefing kit (when a briefing is planned)
+## Analyst map (by buyer influence)
+| Analyst · firm | Coverage | Evidence buyers use them | Priority | Next contact |
 ## Recommendations for the next 30 days
 ## Proposed changes to 06-analyst-landscape.md
 ```
@@ -78,7 +77,7 @@ storyline · proof · references · Peer Insights · briefings
 ## Works with
 
 - **Builds on:** 02, 04, 06 and 07; `competitive-radar` for placements; `customer-story` for references; also `competitor-profile`, `knowledge-core-setup`, `product-intake`, `proof-harvest`, `strategic-narrative`, `market-landscape`.
-- **Hands off to:** the briefing; `market-moment-campaign` (report dates); `proof-harvest` (analyst mentions); `voice-of-customer` (analyst feedback for product).
+- **Hands off to:** the briefing; `market-moment-campaign` (report dates); `proof-harvest` (analyst mentions); `voice-of-customer` (analyst feedback for product); also `analyst-briefing`, `analyst-evaluation`.
 
 ## Approval
 

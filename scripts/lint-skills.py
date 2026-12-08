@@ -7,6 +7,8 @@ Checks per SKILL.md:
   - frontmatter with name (equal to the folder name) and a description of 50-1024 characters
   - the sections every skill needs: Triggers (or Three modes / Two modes), Not for,
     Done when, Works with, Approval
+  - the "Never invent" line; at most 300 lines and 2,500 words
+  - a note for skills without test cases in evals/
   - a step line under the title (Step 1, 2 or 3, Learn, Before step 1, Across all steps)
   - "Works with" names only skills that exist, and hand-offs are mirrored on both sides
   - links to references/ files that exist
@@ -24,6 +26,7 @@ def main():
     skills = sorted(p for p in root.iterdir() if (p / "SKILL.md").exists())
     names = {p.name for p in skills}
     errors = 0
+    missing_evals = []
     for d in skills:
         text = (d / "SKILL.md").read_text(encoding="utf-8")
         problems = []
@@ -40,6 +43,13 @@ def main():
                 problems.append("description missing or not 50-1024 characters")
         if not re.search(r"^\*\*(Step [123] · |Before step 1 · |Learn · |Across all steps · )", text, re.M):
             problems.append("no step line (Step 1/2/3, Learn, Before step 1, Across all steps)")
+        if "**Never invent.**" not in text:
+            problems.append("no 'Never invent' line")
+        n_lines, n_words = len(text.splitlines()), len(re.findall(r"\S+", text))
+        if n_lines > 300 or n_words > 2500:
+            problems.append(f"too long ({n_lines} lines, {n_words} words); move detail to references/")
+        if not (root.parent.parent / "evals" / f"{d.name}.md").exists():
+            missing_evals.append(d.name)
         heads = set(re.findall(r"^## (.+?)\s*$", text, re.M))
         if not any(h == "Triggers" or "modes" in h for h in heads):
             problems.append("no Triggers section")
@@ -76,6 +86,8 @@ def main():
             if x in works_map and n not in works_map[x][1]:
                 errors += 1
                 print(f"{n}: builds on {x}, but {x} doesn't list it under Hands off to")
+    if missing_evals:
+        print(f"\nNote: {len(missing_evals)} skills have no test cases in evals/ yet: " + ", ".join(missing_evals))
     print(f"\n{len(skills)} skills checked, {errors} problems")
     sys.exit(1 if errors else 0)
 

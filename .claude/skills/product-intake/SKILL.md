@@ -7,6 +7,8 @@ description: Builds 05-product-roadmap.md from product documentation, release no
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -57,7 +59,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-05-product.md`, plus a list of
 ## Works with
 
 - **Builds on:** product documentation and the product team; 00 for the portfolio; also `knowledge-core-setup`.
-- **Hands off to:** `launch-kit`, `pricing-packaging`, `deal-coach`, `sales-qa` and `analyst-radar` (what may be said about the roadmap); `competitor-profile` confirms differentiation.
+- **Hands off to:** `launch-kit`, `pricing-packaging`, `deal-coach`, `sales-qa` and `analyst-radar` (what may be said about the roadmap); `competitor-profile` confirms differentiation; also `analyst-briefing`, `analyst-evaluation`.
 
 ## Approval
 

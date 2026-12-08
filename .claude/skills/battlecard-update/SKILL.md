@@ -7,6 +7,8 @@ description: Creates or updates a one-page battlecard against a competitor, base
 
 **Step 2 · Derive the foundations**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Read `knowledge-core/governance.md` first.
 
 ## Triggers
@@ -37,7 +39,8 @@ After a high-relevance radar signal, after the monthly win/loss review, or on re
 7. **How they sell:** their usual tactics (discounts at quarter end, bundling, fear about switching) and the counter-move.
 8. Flag traps: statements sales should **not** make (unprovable, legally sensitive).
 9. **Landmines:** two or three discovery questions that surface a weakness of the competitor honestly, without naming it, because they are about the buyer's needs.
-10. **Set an expiry date** (default three months, or the next major release of either side) and list what would trigger an earlier update.
+10. **Log what happened.** After calls where the card was used, add one line to `outputs/battlecard-update/_outcomes.md`: date, deal, which answer was used, did it land (next step agreed, objection dropped) or not. Answers that keep failing go to `objection-library` and the next card version.
+11. **Set an expiry date** (default three months, or the next major release of either side) and list what would trigger an earlier update.
 
 ## Quality rules
 
@@ -78,8 +81,8 @@ After a high-relevance radar signal, after the monthly win/loss review, or on re
 
 ## Works with
 
-- **Builds on:** `competitor-profile`, `competitive-radar` and `win-loss-analysis`; also `knowledge-core-refresh`.
-- **Hands off to:** `deal-coach`, `sales-qa`, `rep-onboarding`, `sales-narrative` (objections); also `team-playbooks`.
+- **Builds on:** `competitor-profile`, `competitive-radar` and `win-loss-analysis`; also `knowledge-core-refresh`, `objection-library`.
+- **Hands off to:** `deal-coach`, `sales-qa`, `rep-onboarding`, `sales-narrative` (objections); also `team-playbooks`, `partner-enablement`.
 
 ## Approval
 

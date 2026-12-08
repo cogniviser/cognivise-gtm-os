@@ -1,7 +1,7 @@
 {
   "name": "pmm-skills",
-  "version": "1.6.0",
-  "description": "35 product marketing skills for B2B software in three steps: build the knowledge core, derive the foundations, use them every day.",
+  "version": "1.7.0",
+  "description": "Product marketing skills for B2B software in three steps: build the knowledge core, derive the foundations, use them every day. With analyst relations, tests and an example company.",
   "skills": "./.claude/skills/",
   "interface": {
     "displayName": "Cognivise PMM AI Skills",

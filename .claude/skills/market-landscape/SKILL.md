@@ -7,6 +7,8 @@ description: Builds 07-market.md - the category in the buyers' words, the shifts
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 The core story needs a "why now", the pitch needs an insight, campaigns need a moment. All three come from `07-market.md`. Without sources, they become trend talk.
 
 Read `knowledge-core/governance.md` first.
@@ -69,7 +71,7 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-07-market.md` following the te
 ## Works with
 
 - **Builds on:** `company-voice-profile` (where we play); also `customer-research`, `win-loss-analysis`, `knowledge-core-setup`.
-- **Hands off to:** `strategic-narrative` (the shift), `sales-narrative` (the opening insight), `market-moment-campaign` (moments calendar), `thought-leadership` (points of view), `foundation-check`; signals are maintained by `competitive-radar`, `analyst-radar` and `voice-of-customer`.
+- **Hands off to:** `strategic-narrative` (the shift), `sales-narrative` (the opening insight), `market-moment-campaign` (moments calendar), `thought-leadership` (points of view), `foundation-check`; signals are maintained by `competitive-radar`, `analyst-radar` and `voice-of-customer`; also `analyst-briefing`, `gtm-strategy`.
 
 ## Approval
 

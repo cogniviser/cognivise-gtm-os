@@ -7,6 +7,8 @@ description: Creates an evidenced customer story or case study for B2B software 
 
 **Step 2 · Derive the foundations**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 A good customer story tells how a company left the comfortable default behind, with the customer as the hero and the vendor as the guide. Once approved, it is the strongest proof in the knowledge core.
 
 Read `knowledge-core/governance.md` first.
@@ -72,7 +74,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `proof-harvest` (candidates and status), `adoption-expansion` (value reviews), CS.
+- **Builds on:** `proof-harvest` (candidates and status), `adoption-expansion` (value reviews), CS; also `partner-enablement`.
 - **Hands off to:** 04 (proof and the reference program), `story-bank`, `content-writer` (website version), `analyst-radar` (reference profiles); also `proof-harvest`.
 
 ## Approval

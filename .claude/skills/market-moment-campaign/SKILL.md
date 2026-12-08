@@ -7,6 +7,8 @@ description: Plans a B2B campaign around an external market moment - regulation 
 
 **Step 3 · Use it every day**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 Buyers don't question their default every day. They do it when an outside event pushes them: a new obligation, a report, a competitor that moves. These campaigns start exactly there and make the choice visible.
 
 Prerequisite: an approved core story (`strategic-narrative`).
@@ -71,7 +73,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `strategic-narrative`, 07 (moments calendar), `competitive-radar` and `analyst-radar`; also `thought-leadership`, `market-landscape`.
+- **Builds on:** `strategic-narrative`, 07 (moments calendar), `competitive-radar` and `analyst-radar`; also `thought-leadership`, `market-landscape`, `analyst-evaluation`, `gtm-strategy`.
 - **Hands off to:** `content-writer` (assets), `persona-message-test`, `abm-play` (target accounts), `thought-leadership` (voices), `sales-narrative` (talk track); also `messaging-check`.
 
 ## Approval

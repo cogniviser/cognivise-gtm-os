@@ -7,6 +7,8 @@ description: Sets up or updates the GTM knowledge core that every other skill re
 
 **Step 1 · Build the knowledge core**
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it `[OPEN]` or ask.
+
 This skill orchestrates. The builder skills produce the content; this skill handles the order, the sources, the gaps and the approval.
 
 ## Triggers
@@ -35,7 +37,8 @@ If `knowledge-core/` does not exist in the working directory, create it from thi
 | Template | Becomes |
 |---|---|
 | `governance.md` | `knowledge-core/governance.md` (the rules every skill follows) |
-| `00-company.md` … `07-market.md` | `knowledge-core/00-company.md` … |
+| `00-company.md` … `09-objections.md` | `knowledge-core/00-company.md` … |
+| `gaps.md` | `knowledge-core/gaps.md` (questions skills could not answer) |
 | `03-competitor.md` | `knowledge-core/03-competitors/_template.md` |
 
 Then offer to add this block to the project's `CLAUDE.md`, so the rules apply in every session:
@@ -89,13 +92,14 @@ Optional for teams: everyone answers in writing beforehand "What do we stand for
 | 2 | `market-landscape` | 07-market.md: category, shifts, how buyers buy, regional specifics, moments |
 | 3 | `product-intake` | 05-product-roadmap.md |
 | 4 | `customer-research` | interview synthesis (basis for 01, 02, 04) |
-| 5 | `icp-builder` | 01-icp-personas.md |
-| 6 | `competitor-profile` | 03-competitors/<name>.md per main competitor |
-| 7 | `proof-harvest` | 04-proof-library.md |
-| 8 | `positioning-workshop` | 02-positioning-messaging.md |
-| 9 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter, and the analyst view of the category in 07 |
+| 5 | `customer-language-bank` | 08-customer-language.md |
+| 6 | `icp-builder` | 01-icp-personas.md |
+| 7 | `competitor-profile` | 03-competitors/<name>.md per main competitor |
+| 8 | `proof-harvest` | 04-proof-library.md |
+| 9 | `positioning-workshop` | 02-positioning-messaging.md |
+| 10 | `analyst-radar` (setup mode) | 06-analyst-landscape.md, if analysts matter, and the analyst view of the category in 07 |
 
-Then `team-playbooks` brings the approved result to each team (step 2), and `knowledge-core-refresh` keeps it current (the loop).
+Then `objection-library` builds 09 from the first calls and deals, `team-playbooks` brings the approved result to each team (step 2), and `knowledge-core-refresh` keeps it current (the loop).
 
 Positioning comes late on purpose. It needs the customer's voice, the ICP, the competition and the proof as its foundation.
 
@@ -120,8 +124,8 @@ Approval level per `knowledge-core/governance.md`: **level 3**.
 
 ## Works with
 
-- **Builds on:** `foundation-check` (which gaps to fix first), `pmm-navigator`.
-- **Hands off to:** the builder skills in order: `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`, `analyst-radar`; every other skill reads the result; also `knowledge-core-refresh`, `market-landscape`, `team-playbooks`.
+- **Builds on:** `foundation-check` (which gaps to fix first), `pmm-navigator`; also `founding-pmm-plan`.
+- **Hands off to:** the builder skills in order: `company-voice-profile`, `product-intake`, `customer-research`, `icp-builder`, `competitor-profile`, `proof-harvest`, `positioning-workshop`, `analyst-radar`; every other skill reads the result; also `knowledge-core-refresh`, `market-landscape`, `team-playbooks`, `narrative-design`.
 
 ## Quality rules
 

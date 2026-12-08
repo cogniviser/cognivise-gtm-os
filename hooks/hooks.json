@@ -1,0 +1,16 @@
+{
+  "description": "Asks before a connector tool sends, posts or publishes a message (Slack, Teams, Gmail, Outlook and similar). Reading, searching and drafting are never blocked.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/send_guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

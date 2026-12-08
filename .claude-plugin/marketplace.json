@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Product marketing skills for B2B software teams, built on one shared knowledge core.",
-    "version": "1.6.0"
+    "version": "1.7.0"
   },
   "plugins": [
     {
       "name": "pmm-skills",
-      "description": "35 product marketing skills for B2B software in three steps: build the knowledge core (market, customers, competition, product, proof, analysts), derive the foundations (positioning, story, pricing, pitch, battlecards, launches, team playbooks) and use them every day (deals, content, campaigns, ABM, onboarding, adoption), with a learning loop.",
-      "version": "1.6.0",
+      "description": "Product marketing skills for B2B software in three steps: build the knowledge core (market, customers, competition, product, proof, analysts), derive the foundations (positioning, story, pricing, pitch, battlecards, launches, team playbooks) and use them every day (deals, content, campaigns, ABM, onboarding, adoption), with a learning loop.",
+      "version": "1.7.0",
       "source": "./"
     }
   ]
