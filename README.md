@@ -26,17 +26,15 @@ flowchart TD
 
 ## Install
 
-### Option 1 · Ask Claude to install it
+### Option 1 · Ask Claude to install it (easiest)
 
-In Claude Code, or any Claude session with a terminal, paste this prompt:
+Paste this prompt into Claude Code, or into Claude on the web or desktop:
 
 ```text
-Install the Cognivise PMM AI Skills from https://github.com/cogniviser/cognivise-gtm-os into this project:
-1. Clone the repository to a temporary folder.
-2. Copy every folder in its .claude/skills/ into ./.claude/skills/ here. Ask me before overwriting a skill with the same name.
-3. Run the knowledge-core-setup skill to create knowledge-core/ from its templates, and offer to add its block to CLAUDE.md.
-4. List the installed skills and tell me where to start.
+Install the Cognivise PMM AI Skills: https://github.com/cogniviser/cognivise-gtm-os/blob/main/INSTALL.md
 ```
+
+Claude reads [`INSTALL.md`](INSTALL.md) and does the rest. In a project folder it copies the skills into `.claude/skills/`. In the Claude app it packages them for upload. Use the same prompt with "Update" instead of "Install" to get new versions later.
 
 ### Option 2 · Claude Code plugin
 
@@ -119,6 +117,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |
 | `outputs/` | drafts from the skills until they are approved |
 | `docs/` | architecture, operating rhythm, 90-day rollout, credits |
+| `INSTALL.md` | installation steps that Claude follows from a single prompt |
 | `CLAUDE.md` | working rules for Claude in this repository |
 | `ROADMAP.md` | a rollout backlog you can turn into GitHub issues |
 

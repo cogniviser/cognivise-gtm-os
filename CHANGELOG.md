@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 · 2026-12-08
+
+- One-prompt install: `INSTALL.md` holds the steps Claude follows, for Claude Code and for the Claude app. The same prompt updates the skills later.
+
 ## 1.0.0 · 2026-12-07
 
 - First public release in English.
