@@ -35,3 +35,4 @@ The skills work with pasted material. Connected tools make them faster and fresh
 | `sales-qa`, `team-playbooks` | `~~team chat`, `~~documents` |
 | `pmm-impact-review`, `adoption-expansion` | `~~CRM`, `~~analytics` |
 | `gtm-strategy`, `founding-pmm-plan` | `~~CRM`, `~~strategy and outcomes` |
+| `analyst-briefing` | `~~web research` (analyst summaries, briefing rules), `~~documents`, `~~call recordings` |

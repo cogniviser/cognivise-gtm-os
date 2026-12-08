@@ -106,7 +106,7 @@ Read `knowledge-core/governance.md` first.
 ## Works with
 
 - **Builds on:** `positioning-workshop` (02), 07 for the shift, `customer-research` or `voice-of-customer` for the default; also `company-voice-profile`, `knowledge-core-refresh`, `market-landscape`.
-- **Hands off to:** `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `content-writer`, `analyst-radar` (briefing storyline), `rep-onboarding`; also `abm-play`, `team-playbooks`, `analyst-briefing`, `narrative-design`, `partner-enablement`.
+- **Hands off to:** `sales-narrative`, `market-moment-campaign`, `thought-leadership`, `content-writer`, `analyst-radar` (category story for analysts), `rep-onboarding`; also `abm-play`, `team-playbooks`, `analyst-briefing` (briefing storyline), `narrative-design`, `partner-enablement`.
 
 ## Approval
 

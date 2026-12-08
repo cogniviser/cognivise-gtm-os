@@ -169,7 +169,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 |  | `rep-onboarding` | a ramp plan with gates at 30, 60 and 90 days |
 |  | `partner-enablement` | resellers and integrators: joint value, playbook, certification, rules of engagement |
 |  | `adoption-expansion` | milestones from your data, stalled customers by cause, value reviews in the customer's numbers, expansion only after value, churn by four causes |
-|  | `analyst-briefing` | briefing kit and the review of what the analyst said |
+|  | `analyst-briefing` | briefing kit timed to the slot, inquiry plan, and the review of what the analyst said or asked |
 |  | `analyst-evaluation` | Magic Quadrant, Wave or MarketScape: criteria, evidence gaps, references, timeline |
 | **Learn** | `win-loss-analysis` | why you win and lose, every reason backed by a quote |
 |  | `voice-of-customer` | monthly synthesis of calls, tickets, NPS and reviews, with a brief for the product team |

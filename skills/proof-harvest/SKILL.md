@@ -44,7 +44,7 @@ Read `knowledge-core/governance.md` first.
 
 ## Works with
 
-- **Builds on:** `customer-research`, `voice-of-customer`, `win-loss-analysis`, `customer-story` and CS; also `adoption-expansion`, `analyst-radar`, `deal-coach`, `knowledge-core-setup`, `ai-visibility-audit`, `analyst-evaluation`, `objection-library`.
+- **Builds on:** `customer-research`, `voice-of-customer`, `win-loss-analysis`, `customer-story` and CS; also `adoption-expansion`, `analyst-radar`, `deal-coach`, `knowledge-core-setup`, `ai-visibility-audit`, `analyst-briefing`, `analyst-evaluation`, `objection-library`.
 - **Hands off to:** every skill that makes a claim; `story-bank`, `customer-story` and `analyst-radar` (references); `deal-coach` (reference calls); also `analyst-briefing`, `analyst-evaluation`, `objection-library`.
 
 ## Approval request template (short, to the customer contact)

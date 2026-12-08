@@ -1,6 +1,6 @@
 ---
 name: analyst-radar
-description: Analyst radar and briefing preparation for Gartner, Forrester, IDC, ISG or BARC - report calendar, readiness, competitor placements and a briefing storyline, with a startup mode for a first analyst presence. Use for Magic Quadrant, Wave, Market Guide, analyst briefings, the Gartner calendar or analyst relations.
+description: Analyst radar for Gartner, Forrester, IDC, ISG or BARC - report calendar, readiness, competitor placements, analysts ranked by buyer influence and which sessions to hold, with a startup mode for a first analyst presence. Use for Magic Quadrant, Wave, Market Guide, analyst briefings, the Gartner calendar or analyst relations.
 ---
 
 # Analyst radar
@@ -27,7 +27,7 @@ If `06-analyst-landscape.md` is still empty: find relevant reports through the m
 
 ## Startup mode
 
-For a startup from seed to Series A without an analyst program: pick the one or two reports and the analysts that matter for its market, prepare the first briefing storyline, check eligibility for Gartner Peer Insights and the first reviews, and plan the next 90 days of analyst engagement. No paid contract is needed for a briefing.
+For a startup from seed to Series A without an analyst program: pick the one or two reports and the analysts that matter for its market, hand the first briefing to `analyst-briefing`, check eligibility for Gartner Peer Insights and the first reviews, and plan the next 90 days of analyst engagement. No paid contract is needed for a briefing.
 
 ## Inputs
 
