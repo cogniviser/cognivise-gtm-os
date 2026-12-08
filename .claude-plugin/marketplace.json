@@ -6,47 +6,14 @@
   },
   "metadata": {
     "description": "Product marketing skills for B2B software teams, built on one shared knowledge core.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "pmm-skills",
       "description": "30 product marketing skills for B2B software: market and customer intelligence, competitive intelligence, positioning and messaging, pricing and packaging, GTM and launches, sales and marketing enablement, adoption and expansion, analyst relations.",
-      "version": "1.1.0",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./.claude/skills/abm-play",
-        "./.claude/skills/adoption-expansion",
-        "./.claude/skills/analyst-radar",
-        "./.claude/skills/battlecard-update",
-        "./.claude/skills/business-case-narrative",
-        "./.claude/skills/company-voice-profile",
-        "./.claude/skills/competitive-radar",
-        "./.claude/skills/competitor-profile",
-        "./.claude/skills/customer-research",
-        "./.claude/skills/customer-story",
-        "./.claude/skills/deal-coach",
-        "./.claude/skills/foundation-check",
-        "./.claude/skills/icp-builder",
-        "./.claude/skills/knowledge-core-setup",
-        "./.claude/skills/launch-kit",
-        "./.claude/skills/market-moment-campaign",
-        "./.claude/skills/messaging-check",
-        "./.claude/skills/persona-message-test",
-        "./.claude/skills/positioning-workshop",
-        "./.claude/skills/pricing-packaging",
-        "./.claude/skills/product-intake",
-        "./.claude/skills/proof-harvest",
-        "./.claude/skills/rep-onboarding",
-        "./.claude/skills/sales-narrative",
-        "./.claude/skills/sales-qa",
-        "./.claude/skills/story-bank",
-        "./.claude/skills/strategic-narrative",
-        "./.claude/skills/thought-leadership",
-        "./.claude/skills/voice-of-customer",
-        "./.claude/skills/win-loss-analysis"
-      ]
+      "version": "1.2.0",
+      "source": "./"
     }
   ]
 }

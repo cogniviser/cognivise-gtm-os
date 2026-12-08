@@ -35,13 +35,32 @@ Claude reads [`INSTALL.md`](INSTALL.md) and does the rest. In a project folder i
 /plugin install pmm-skills@cognivise
 ```
 
-On Claude Code 2.1.275 or later, one line does both: `/plugin install pmm-skills --marketplace cogniviser/cognivise-gtm-os`. Skills are then available as `/pmm-skills:<skill-name>`, and Claude also picks them up automatically when a task matches.
+Start a new session afterwards. Skills are available as `/pmm-skills:<skill-name>`, and Claude also picks them up automatically when a task matches.
 
-### Option 3 · Use this repository as your workspace
+**Try it for one session first.** Clone the repository and start Claude Code with the plugin loaded, without installing anything:
+
+```sh
+git clone https://github.com/cogniviser/cognivise-gtm-os.git
+claude --plugin-dir ./cognivise-gtm-os
+```
+
+### Option 3 · Codex
+
+The same skills work in OpenAI Codex. Clone the repository into a permanent folder and add it as a local marketplace:
+
+```sh
+git clone https://github.com/cogniviser/cognivise-gtm-os.git
+codex plugin marketplace add "/absolute/path/to/cognivise-gtm-os"
+codex plugin add pmm-skills@cognivise
+```
+
+If your Codex version has no `plugin add` command, select `cognivise` in the plugin interface, enable `pmm-skills` and start a new session. See the [OpenAI plugin documentation](https://developers.openai.com/plugins/build/plugins).
+
+### Option 4 · Use this repository as your workspace
 
 Click **Use this template** (or fork it), clone your copy and open it in Claude Code. The skills in `.claude/skills/` load automatically and `CLAUDE.md` sets the working rules. Pull updates from this repository later with `git fetch` and `git merge`.
 
-### Option 4 · Claude on the web or desktop
+### Option 5 · Claude on the web or desktop
 
 Zip each skill folder you want (the folder name must match the skill name) and upload it under **Customize → Skills → Upload a skill**. Keep your knowledge core files in a Claude Project so the skills can read them.
 
@@ -49,11 +68,27 @@ Zip each skill folder you want (the folder name must match the skill name) and u
 mkdir -p dist && cd .claude/skills && for d in */; do zip -qr "../../dist/${d%/}.zip" "$d"; done
 ```
 
-## Start here
+## Start with a task
 
-1. **"Run a GTM Foundation Check for <company>."** `foundation-check` tells you whether positioning, target customers and proof hold up, and which gaps slow growth most.
-2. **"Set up our knowledge core."** `knowledge-core-setup` creates the files and runs the builder skills in the right order.
-3. **Use it every day:** "Prepare my meeting with <account>", "Check this landing page", "Update the battlecard for <competitor>", "Why did we lose deals last month?"
+Describe what you want to achieve. Claude picks the matching skill, or you name it directly.
+
+| You want to | Start with |
+|---|---|
+| Know whether your GTM foundation holds before you scale | `foundation-check` |
+| Set up the shared knowledge every skill reads | `knowledge-core-setup` |
+| Sharpen positioning and the story your teams tell | `positioning-workshop`, `strategic-narrative` |
+| Prepare a deal, a pitch or a business case | `deal-coach`, `sales-narrative`, `business-case-narrative` |
+| Keep up with competitors and win more often | `competitor-profile`, `battlecard-update`, `win-loss-analysis` |
+| Check copy before it goes live | `messaging-check` |
+| Get ready for Gartner, Forrester and others | `analyst-radar` |
+
+Three prompts to begin:
+
+> Run a GTM Foundation Check for <company>.
+
+> Set up our knowledge core.
+
+> Prepare my meeting with <account>. Use our positioning and current proof, and flag anything that isn't approved.
 
 Skills write in the output language set in `00-company.md` (any language; English by default).
 
@@ -92,6 +127,15 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 | **Knowledge core** | `knowledge-core-setup` | creates and maintains the knowledge core, runs the builder skills |
 | | `proof-harvest` | proof library with approval status and expiry dates |
 
+## Troubleshooting
+
+- **Skills don't appear.** Start a new session. Check that the plugin is enabled (`/plugin` in Claude Code). If you downloaded the repository by hand, make sure hidden folders like `.claude` and `.claude-plugin` came with it.
+- **A skill says the knowledge core is missing.** Run `knowledge-core-setup` first. Every skill reads `knowledge-core/governance.md` and `00-company.md` before it starts.
+- **Outputs make claims you can't back up.** Add the proof to `04-proof-library.md` and mark it approved. Skills only use approved proof.
+- **The prompt install can't reach GitHub.** Download the repository as a zip, unzip it into the project and ask Claude to follow `INSTALL.md` from there.
+
+To remove the skills, uninstall the plugin in your client, or delete the skill folders from `.claude/skills/`. Your `knowledge-core/` and `outputs/` stay untouched.
+
 ## Principles
 
 1. **One knowledge core, no parallel truths.** Skills read from `knowledge-core/` and only propose changes back.
@@ -105,7 +149,8 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 | Path | Content |
 |---|---|
 | `.claude/skills/` | the 30 skills; `knowledge-core-setup/templates/` holds the knowledge core templates |
-| `.claude-plugin/` | the plugin marketplace manifest |
+| `.claude-plugin/` | the Claude Code plugin and marketplace manifests |
+| `.codex-plugin/`, `.agents/` | the Codex plugin and marketplace manifests |
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |
 | `outputs/` | drafts from the skills until they are approved |
 | `docs/` | architecture, operating rhythm, 90-day rollout, credits |

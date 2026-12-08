@@ -1,0 +1,18 @@
+{
+  "name": "cognivise",
+  "interface": {
+    "displayName": "Cognivise"
+  },
+  "plugins": [
+    {
+      "name": "pmm-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
+    }
+  ]
+}

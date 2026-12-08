@@ -1,0 +1,9 @@
+{
+  "name": "pmm-skills",
+  "version": "1.2.0",
+  "description": "30 product marketing skills for B2B software, built on one shared knowledge core.",
+  "author": { "name": "Cognivise", "url": "https://cognivise.io" },
+  "homepage": "https://github.com/cogniviser/cognivise-gtm-os",
+  "license": "Apache-2.0",
+  "skills": "./.claude/skills/"
+}

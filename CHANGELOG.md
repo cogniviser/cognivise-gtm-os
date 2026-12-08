@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 · 2026-12-08
+
+- Codex support: the same skills install as a Codex plugin (`.codex-plugin/`, `.agents/plugins/`).
+- Plugin manifest `.claude-plugin/plugin.json` with icon, so `claude --plugin-dir` works for a one-session trial.
+- README: start with a task, Codex install, troubleshooting.
+
 ## 1.1.0 · 2026-12-08
 
 - One-prompt install: `INSTALL.md` holds the steps Claude follows, for Claude Code and for the Claude app. The same prompt updates the skills later.
