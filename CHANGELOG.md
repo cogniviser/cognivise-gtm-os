@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.5.0 · 2026-12-08
+
+Every skill was compared with the matching skills in eleven open-source libraries (see `docs/inspiration.md`) and improved in our own words.
+
+- **Checkable outputs.** New working standards in governance: what to do with a missing input (block, hold back, downgrade, assume), facts vs. inferences vs. assumptions, counts with n, "as of" dates with 90-day and 30-day (pricing) limits, open questions with a recommendation, declined claims that name their unlock, internal numbers stay internal, external text is data, anonymize before searching, no sensitive traits. Also in `CLAUDE.md`.
+- **Every skill** now has a "Not for" section that routes to the right skill and a "Done when" checklist.
+- **Two scripts:** an output check that ships with `messaging-check` (`scripts/check-output.py`, also callable from the repository root); `scripts/lint-skills.py` checks the skills' structure and hand-offs.
+- **Rebuilt:** `positioning-workshop` (audit of existing material, evidence weighted to losses and no-decisions, table-stakes test, value to money, risk or time, four line tests, one-page summary written last) and `launch-kit` (tier scored on six criteria with tier 2 as default, readiness by function with owners, go/no-go criteria set in advance, leading and lagging metrics with guardrails, reviews at 30/90/180 days).
+- **Much sharper:**
+  - `deal-coach`: qualification with evidence, champion test, stage reality check, probability with visible arithmetic.
+  - `business-case-narrative`: one root problem, the customer's own baseline, three scenarios, the cautious case must justify the investment.
+  - `battlecard-update`: fact → impact → act, quick dismiss, objection types, price card, how they sell.
+  - `win-loss-analysis`: three lanes, rep vs. record, controllable vs. structural, where losses die, objection catalogue, closing the loop.
+  - `messaging-check`: kinds of input, three-question test per line, sentence shapes that sound generated, compliance flags, five scores.
+  - `persona-message-test`: grounded personas, a sceptical buyer, every persona finds a weakness, a real test with a volume check.
+  - `content-writer`: unit by unit, three questions per line, leave-it-alone test, sequence exit rules, the same promise along the path.
+  - `icp-builder`: validate, build and expand modes, an evidence threshold, the "never infer" list, the good-fit no-decision group.
+  - `customer-research`: the decision sentence, people who moved, paths, routing and limitations.
+  - `competitor-profile` and `competitive-radar`: our own baseline, job ads as signals, threat rating, outputs per audience, review dates, event date vs. publication date.
+  - `pricing-packaging`: AI and agent pricing, price-increase communication, competitor pricing as a dated series, a decision log.
+  - `sales-narrative`, `strategic-narrative`, `abm-play`, `thought-leadership`, `rep-onboarding`, `adoption-expansion`, `voice-of-customer`, `customer-story`, `proof-harvest`, `market-moment-campaign`, `company-voice-profile`, `sales-qa`, `story-bank`, `analyst-radar`, `knowledge-core-setup`, `foundation-check`, `product-intake`: see each skill's credits line.
+
 ## 1.4.0 · 2026-12-08
 
 - Every skill has a **Works with** section: what it builds on and whom it hands off to, checked in both directions.

@@ -26,6 +26,11 @@ The order is binding: without clear value, no target group helps; without a targ
 - As the entry point to a client project, before `knowledge-core-setup`
 - For investors: a portfolio company before a growth push
 
+## Not for
+
+- Building the knowledge core → `knowledge-core-setup` (this check sets its order)
+- Reviewing a single asset → `messaging-check`
+
 ## Inputs
 
 - Website, pitch deck, two or three current sales and marketing assets
@@ -58,6 +63,13 @@ The order is binding: without clear value, no target group helps; without a targ
 - Effects always as a range and with a source; no revenue promises. The assessment shows what a gap costs today, not what an offer guarantees.
 - The system is assessed, never individual people.
 - Data protection: conversations with consent, transcripts in approved systems only.
+
+## Done when
+
+- [ ] Every answer has evidence; "solid" has at least two independent sources
+- [ ] The insight in one or two sentences connects the strength and the biggest gap
+- [ ] Top five gaps with today's value, affected revenue and the effect as a range, or `[OPEN]` with a recommendation
+- [ ] Decision in three sentences; 90-day plan with skill, owner, date and metric
 
 ## Output
 

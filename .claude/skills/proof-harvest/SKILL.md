@@ -13,6 +13,11 @@ Read `knowledge-core/governance.md` first.
 - A pillar or persona has no approved proof
 - Monthly: new candidates from `voice-of-customer`, `win-loss-analysis` and CS; expiring proof
 
+## Not for
+
+- Writing the full customer story → `customer-story`
+- Proving value to one existing customer → `adoption-expansion` (value review)
+
 ## Inputs
 
 - Case studies, customer logos and testimonials on the website
@@ -22,15 +27,16 @@ Read `knowledge-core/governance.md` first.
 
 ## Steps
 
-1. **Collect candidates** and type them: metric, quote, reference, logo, analyst, certification.
+1. **Collect candidates** and type them: metric, quote, reference, logo, analyst, certification. Rate the strength, strongest first: independent test or certificate; named customer with written approval; result measured at a customer with a baseline; internal test with the method documented; a calculation the buyer can repeat with their own numbers. A claim without any of these is not proof.
 2. **Map them:** every piece of proof supports at least one messaging pillar and one persona. Make the gaps per pillar visible.
 3. **Set the status:**
    - `approved`: written consent from the customer, or published by the customer
    - `internal`: internal use and confidential analyst briefings only
    - `requested`: approval in progress
 4. **Set an expiry date** (default 24 months; metrics 12 months).
-5. **Draft the approval request** for important candidates (see below).
-6. **Maintain the reference program** (section in 04): match each reference request by persona, industry, size, region, language and use case; check consent and how often the customer was asked lately; brief the customer before the call (who, why, what the prospect cares about); afterwards log the use, thank them and tell them the outcome. Flag over-used references and gaps by segment.
+5. **Value receipts from customers in use.** The strongest metrics come from customers who agreed on a baseline before go-live, in units they already track. Distinguish usage (logins, features used), performance (the process got faster) and business result (money, risk, time). Only business results go into the library as metrics; usage is context. Show the arithmetic so the champion can repeat it.
+6. **Draft the approval request** for important candidates (see below).
+7. **Maintain the reference program** (section in 04): match each reference request by persona, industry, size, region, language and use case; check consent and how often the customer was asked lately; brief the customer before the call (who, why, what the prospect cares about); afterwards log the use, thank them and tell them the outcome. Flag over-used references and gaps by segment.
 
 ## Works with
 
@@ -47,6 +53,15 @@ Read `knowledge-core/governance.md` first.
 - Metrics only with base and period ("cycle time −30% over 6 months, one customer"). No extrapolation.
 - No names without approval.
 - Mark expired proof; don't delete it.
+- One customer is one customer: a single result may anchor a story, never a claim about typical results.
+- Never claim a cause the delivery team won't stand behind.
+
+## Done when
+
+- [ ] Every candidate typed, rated for strength and mapped to a pillar and a persona
+- [ ] Every metric with base, period, customer count and the arithmetic
+- [ ] Status and expiry date on every entry; expired entries marked
+- [ ] Gaps per pillar and per segment visible; approval requests drafted
 
 ## Output
 
@@ -62,3 +77,6 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-04-proof.md`:
 ## Approval
 
 **Level 3:** PMM lead. File customer approvals where they can be found. Run the Compass first (quick check with `messaging-check`).
+
+---
+Inspired by the skills `roi-proof-generator` (swan-gtm/gtm-skills, MIT: baseline agreed before go-live, business result over usage) and ideas from `sales-value-narrative` (deanpeters/Product-Manager-Skills: a ladder of proof strength). Expressed in our own words; not affiliated.

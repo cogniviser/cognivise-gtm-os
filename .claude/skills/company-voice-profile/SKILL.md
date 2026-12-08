@@ -21,6 +21,11 @@ Read `knowledge-core/governance.md` first.
 - A new strategy, a rebrand, new leadership or a funding round
 - Outputs sound generic or off-brand
 
+## Not for
+
+- Positioning and messaging → `positioning-workshop`
+- The voice of one founder or expert → `thought-leadership` (voice card)
+
 ## Inputs
 
 - Website (home, product, pricing, about, careers, blog), pitch, sales and investor decks, job ads
@@ -42,10 +47,15 @@ Read `knowledge-core/governance.md` first.
 4. **Origin and stance** (part 4): the founding story with the default the company set out to beat; values only as observable behavior with an everyday example; what the company doesn't do, even if it brings revenue.
 5. **Voice and tone from real texts** (part 6):
    - Set the output language and spelling, and the language per audience.
+   - **Choose the samples carefully.** Use recent texts by the people whose voice it should be. Leave out agency texts and old material from before a repositioning. If it's unclear whether a distinct voice exists, compare samples blind.
+   - No archive of good texts? Interview instead: show two to four short options for each abstract question ("which of these sounds like you?") and capture what they would never say.
    - 3–5 traits as "We are / What that means / We are not", each with an original sentence as evidence.
+   - **Every trait needs a rule someone can follow without asking:** "contractions yes; never open with a question" rather than "approachable".
    - Tone per context (website, sales external and internal, support, competitive comparison, analysts, LinkedIn).
    - One before/after example, a word list with reasons, language rules.
    - Adopt the writing rules in [references/zinsser.md](references/zinsser.md) and adapt them to the voice.
+   - **Voice scorecard:** five to seven checks derived from the rules, each scored yes or no, with a publish threshold (for example, at least 6 of 7). `messaging-check` uses it.
+   - Confidence per section: high with three or more source texts, otherwise mark it.
    - If successful texts keep breaking the profile in the same way, the profile is probably wrong. Raise it as an open question.
 6. **Goals and decision rights** (parts 7, 8): only from leadership, with baseline, owner and data source. Who decides on positioning, pricing, roadmap, budget and analysts. An owner for each knowledge core file.
 7. **Gaps and contradictions** go into part 11, with owner and date.
@@ -57,6 +67,15 @@ Read `knowledge-core/governance.md` first.
 - Name contradictions between sources openly (the website is informal, the deck formal; the website says platform, sales sells a single product).
 - Tensions in part 8 are hypotheses, never judgments of individual people.
 - In competitive contexts: confident, fair, evidenced.
+- Keep the previous version when voice rules change, so you can see what changed and why.
+
+## Done when
+
+- [ ] Every fact with a source and E/I/A; strategy only from leadership or approved documents
+- [ ] 3–5 voice traits, each with evidence, a "we are not" and a followable rule
+- [ ] Tone for at least three contexts; "never say" list; voice scorecard with threshold
+- [ ] Goals with baseline, owner and data source; decision rights per file
+- [ ] Gaps and contradictions with owner and date
 
 ## Output
 
@@ -72,4 +91,4 @@ Draft in `outputs/knowledge-core-setup/YYYY-MM-DD-00-company.md` following the t
 **Level 3:** leadership and the PMM lead. Run the Compass first (quick check with `messaging-check`). After approval, move it to `knowledge-core/00-company.md` as version 1.0.
 
 ---
-Inspired by: William Zinsser, "On Writing Well" (writing rules); Lafley and Martin's "Strategic Choice Cascade" ("Playing to Win"); Richard Rumelt's kernel of diagnosis, guiding policy and coherent actions ("Good Strategy Bad Strategy") and the skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` and `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) for "we are / we are not" and voice vs. tone; `product-marketing` and its `brand-voice` reference (coreyhaines31/marketingskills, MIT) for a profile built from evidence and before/after; `gtm-context` (LeadMagic/gtm-skills, MIT) for GTM motion and metrics. Our own wording. Not affiliated with the people named.
+Inspired by: William Zinsser, "On Writing Well" (writing rules); Lafley and Martin's "Strategic Choice Cascade" ("Playing to Win"); Richard Rumelt's kernel of diagnosis, guiding policy and coherent actions ("Good Strategy Bad Strategy") and the skill `good-strategy-bad-strategy` (wondelai/skills, MIT); `brand-voice` and `guideline-generation` (anthropics/knowledge-work-plugins, Apache-2.0) for "we are / we are not" and voice vs. tone; `product-marketing` and its `brand-voice` reference (coreyhaines31/marketingskills, MIT) for a profile built from evidence and before/after; `gtm-context` (LeadMagic/gtm-skills, MIT) for GTM motion and metrics; `tone-of-voice` (sidchaudhary/gtm-skills, MIT: followable rules, sample choice, a scorecard with a threshold) and `tone-of-voice-builder` (swan-gtm/gtm-skills, MIT: interview with options, the "never" list). Our own wording. Not affiliated with the people named.

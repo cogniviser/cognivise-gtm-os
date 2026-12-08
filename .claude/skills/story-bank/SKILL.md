@@ -15,6 +15,11 @@ Read `knowledge-core/governance.md` first.
 - A new customer story, new proof, a recurring objection from `win-loss-analysis`
 - Onboarding new reps
 
+## Not for
+
+- A full, approved case study → `customer-story`
+- The core story of the company → `strategic-narrative`
+
 ## Inputs
 
 - `04-proof-library.md`, approved `customer-story` outputs
@@ -41,7 +46,8 @@ Read `knowledge-core/governance.md` first.
 4. **Anonymize.** Without customer approval: industry, size and region instead of a name. No customer-side personal names.
 5. **Make it tellable.** Bullet points instead of prose, so reps tell it freely. One sentence people remember.
 6. **Map.** Per story: persona, stage, objection, competitor (if relevant).
-7. **Check.** Proof expiry dates, approvals, outdated product states.
+7. **Check.** Proof expiry dates, approvals, outdated product states. Re-check anonymized stories: could someone in the industry still recognize the customer?
+8. **Track use.** Which stories do reps actually tell, and in which deals? A story nobody tells for two quarters is replaced; the story reps tell unprompted is the model for new ones.
 
 ## Quality rules
 
@@ -49,6 +55,14 @@ Read `knowledge-core/governance.md` first.
 - Numbers only from 04, with expiry date.
 - At most twelve active stories. Nobody remembers more.
 - The customer is the hero, not the rep and not the product.
+- One customer is one customer: a story never becomes a claim about typical results.
+
+## Done when
+
+- [ ] Every story has a source, an approval status and a proof ID for its number
+- [ ] Situation × persona matrix with gaps; at most twelve active stories
+- [ ] Anonymized stories passed the recognition check
+- [ ] Usage noted; unused stories marked for replacement
 
 ## Output
 

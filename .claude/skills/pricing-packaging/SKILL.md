@@ -14,6 +14,12 @@ Read `knowledge-core/governance.md` first.
 - Discounts get deeper, or "too expensive" shows up in lost deals
 - A launch, a new segment or a new edition needs packaging
 - A planned price increase or a new pricing model
+- An AI or agent capability that doesn't fit seat-based pricing
+
+## Not for
+
+- Price for one deal or a discount request → `deal-coach` and the discount guardrails
+- The ROI case for one customer → `business-case-narrative`
 
 ## Three modes
 
@@ -38,7 +44,22 @@ Read `knowledge-core/governance.md` first.
 6. **Position the price.** The reference is the next-best alternative, including the cost of the status quo. Place the price against competitors with dated sources. Check that the price signal matches the positioning (premium, value, entry).
 7. **Set guardrails and enable sales.** List price, discount bands and who approves beyond them, and give-gets (a discount only in exchange for term, volume, a reference or a case study). Write the price story for sales: value before price, and answers with proof to the three most common price objections. Hand complex deals to `business-case-narrative`.
 8. **Plan a price change** (only in that mode): who is affected, grandfathering, notice periods, the message per segment, a talk track for CS and sales, how to measure churn and downgrades.
+   - Test increases on new customers first; they have no old price in mind.
+   - Grandfathering forever is expensive. Calculate what it costs, then offer a time-limited price lock or a phased increase.
+   - The customer message names the new price and the date in the first lines, gives one true reason (usually value added since they signed), says what doesn't change and what options they have.
+   - Sales and CS get the FAQ and the rules for what they may offer to keep a customer **before** customers hear about it.
 9. **Test before rollout.** One segment, region or new-customer cohort first. Measure win rate, discount depth, ACV, cycle length and, for existing customers, NRR.
+
+## AI and agent capabilities
+
+Seat prices break when software does work instead of supporting people. Profile the capability first:
+
+1. **Scope:** does it take over a whole job or single tasks?
+2. **Predictability:** steady volume or strongly varying?
+3. **Attribution and autonomy:** can a finished result be credited to it clearly? Does it finish work on its own or suggest actions?
+4. **Budget it replaces:** staff, outsourcing, tools or a performance budget. Staff and outsourcing budgets are far larger than tool budgets, so this answer moves the price more than any other.
+
+Then compare four models, each with when it fits and what to watch: per agent (a fixed fee for a role), per action (usage), per workflow (a completed multi-step process) and per outcome (pay for results). Low autonomy and loose attribution point to seats or a subscription; high autonomy and clear attribution point to outcomes. A common middle path is a subscription with included credits, sized so most customers stay within it. Anchor on what the work costs when done another way, never on our compute cost. Outcome pricing needs the metric and its measurement agreed before the contract. Say why the other models lose.
 
 ## Willingness-to-pay conversation (part of a buyer interview)
 
@@ -52,9 +73,20 @@ Read `knowledge-core/governance.md` first.
 
 - Product marketing recommends, leadership decides. State options with trade-offs, not a single answer.
 - Never invent willingness to pay. Mark sample size and segment on every finding.
+- Track competitor pricing as a dated series, not a snapshot. Changes in structure (a tier disappears, a feature moves up, limits change) often signal strategy earlier than price changes. Competitor price facts older than 30 days are checked before use.
+- Keep a decision log: what was decided, why, by whom, and the review date (30, 60 and 90 days after rollout).
 - Ranges instead of points; label assumptions.
 - Competitor prices only from public sources with date. Never discuss prices with competitors.
 - No prices, discounts or packages leave the company before approval.
+
+## Done when
+
+- [ ] Diagnosis says whether it is a pricing problem or a value problem, with deal data
+- [ ] Value metric candidates scored; willingness to pay with n and segment per finding
+- [ ] Options with trade-offs, not a single answer; price facts no older than 30 days
+- [ ] Guardrails with approvals and give-gets; price story for sales
+- [ ] For a change: customer message, FAQ and save rules ready before customers hear
+- [ ] Decision log entry with review dates
 
 ## Output
 
@@ -84,4 +116,4 @@ Read `knowledge-core/governance.md` first.
 **Level 3:** leadership, head of sales, finance and the PMM lead. Run the Compass first (quick check with `messaging-check`).
 
 ---
-Inspired by Madhavan Ramanujam and Georg Tacke's "Monetizing Innovation" as publicly described (the willingness-to-pay talk early, segmenting by willingness to pay, leaders, fillers and killers); Peter van Westendorp's price sensitivity questions; the skills `pricing` (coreyhaines31/marketingskills, MIT) for value metrics and research methods and `monetizing-innovation` (wondelai/skills, MIT). Our own wording, adapted to sales-led B2B software. Not affiliated with the people named.
+Inspired by Madhavan Ramanujam and Georg Tacke's "Monetizing Innovation" as publicly described (the willingness-to-pay talk early, segmenting by willingness to pay, leaders, fillers and killers); Peter van Westendorp's price sensitivity questions; the skills `pricing` (coreyhaines31/marketingskills, MIT) for value metrics and research methods and `monetizing-innovation` (wondelai/skills, MIT); `ai-pricing-model-picker` (swan-gtm/gtm-skills, MIT: profiling AI capabilities, the budget they replace), `price-increase-announcement` (mohitagw15856/pm-claude-skills, MIT), `pricing-governance` (gtmagents/gtm-agents, Apache-2.0) and ideas from `pricing-packaging-tracker` (deanpeters/Product-Manager-Skills: pricing as a dated series). Our own wording, adapted to sales-led B2B software. Not affiliated with the people named.

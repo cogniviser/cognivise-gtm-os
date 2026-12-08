@@ -31,6 +31,23 @@ Leadership, head of sales, 1–2 experienced reps, head of product, marketing, c
 - When people disagree: go back to customer quotes and data.
 - No wordsmithing in the workshop. The copy is written afterwards.
 
+## Four tests for every line
+
+- **Stranger test:** someone without context reads headline and subhead and says what it is and whom it's for. If they can't, rewrite.
+- **Competitor swap:** put a competitor's logo on the line. Still true? Then it describes the category, not us.
+- **Opposite test:** would anyone claim the opposite? Nobody sells "insecure and unreliable", so "secure and reliable" says nothing.
+- **So-what test:** would a buyer ask "so what?" Then the value stopped one step short.
+
+## Common traps
+
+| Trap | Sign | Fix |
+|---|---|---|
+| Story first | The document opens with a manifesto; alternatives come on page nine | Go back to Stage 1 |
+| Several heroes | The product has three names across assets | Decide on one before any copy |
+| House language | Terms that no customer used | Replace with the customer's word from the research |
+| Wrong enemy | Positioned against the analyst-quadrant rival, while buyers mostly do nothing | Put the status quo first |
+| Only pull | Plenty of "new and better", no answer to migration, effort and risk | One answer per anxiety and habit |
+
 ## After the workshop (48 hours)
 
 Draft of `02-positioning-messaging.md`, a test plan and an approval date.

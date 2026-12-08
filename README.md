@@ -159,6 +159,16 @@ To remove the skills, uninstall the plugin in your client, or delete the skill f
 3. **People approve at the right level.** Teams approve variants of approved content themselves; anything new or risky goes to the team lead, the PMM lead or leadership.
 4. **Fair to competitors, honest with analysts.** No disparagement, no promised placements.
 5. **Capability, not dependency.** Your team runs the system and owns everything it builds.
+6. **Checkable, not just plausible.** Every skill ends with a "Done when" list. Missing inputs are never filled silently, facts and assumptions are labelled, counts carry n, and volatile facts carry a date.
+
+## Quality checks
+
+```
+python3 scripts/check-output.py --core knowledge-core outputs/<skill>/<file>.md
+python3 scripts/lint-skills.py
+```
+
+`scripts/check-output.py` is a shortcut to the script that ships inside the `messaging-check` skill, so the check also works where only the skills are installed. It checks an output: header, open items with a recommendation, dates older than 90 days (30 for prices), claims like "leading" without a proof ID, vague counts, internal or expired proof, and words the glossary rules out. `lint-skills.py` checks that every skill has its sections and that its hand-offs point to skills that exist. Both support a review; they don't replace the Compass or the approval.
 
 ## Repository
 
@@ -170,6 +180,7 @@ To remove the skills, uninstall the plugin in your client, or delete the skill f
 | `knowledge-core/` | your knowledge core, created by `knowledge-core-setup` |
 | `outputs/` | drafts from the skills until they are approved |
 | `docs/` | architecture, operating rhythm, 90-day rollout, credits |
+| `scripts/` | `check-output.py` for outputs, `lint-skills.py` for the skills |
 | `INSTALL.md` | installation steps that Claude follows from a single prompt |
 | `CLAUDE.md` | working rules for Claude in this repository |
 | `ROADMAP.md` | a rollout backlog you can turn into GitHub issues |

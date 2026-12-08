@@ -13,6 +13,11 @@ Read `knowledge-core/governance.md` first.
 - Every quarter, after the release notes, and before any tier 1 launch
 - The roadmap or its communication rules change
 
+## Not for
+
+- Planning the launch of a release → `launch-kit`
+- Deciding what is differentiating → `positioning-workshop` and `competitor-profile`
+
 ## Inputs
 
 - Product documentation, help center, release notes or changelog for the last 12 months
@@ -35,6 +40,13 @@ Read `knowledge-core/governance.md` first.
 - No capability goes in unless documentation or release notes prove it.
 - Roadmap topics without a communication rule count as "not to be named".
 - Certifications and security claims only with a valid certificate or a named owner's approval; expired ones are marked, not deleted.
+
+## Done when
+
+- [ ] Every capability proven by documentation or release notes, with job, benefit, persona
+- [ ] Every roadmap topic has a communication rule set by the product team
+- [ ] Security, compliance and AI claims with issuer, validity and an owner's approval
+- [ ] Limits and parity listed honestly
 
 ## Output
 

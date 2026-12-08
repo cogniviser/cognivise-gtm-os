@@ -7,6 +7,17 @@ description: Sets up or updates the GTM knowledge core that every other skill re
 
 This skill orchestrates. The builder skills produce the content; this skill handles the order, the sources, the gaps and the approval.
 
+## Triggers
+
+- The start of a client project, or a company without a knowledge core
+- A quarterly refresh of the knowledge core
+- "What's missing in the knowledge core?"
+
+## Not for
+
+- Diagnosing whether the GTM foundation holds → `foundation-check`
+- Writing the content of one file → the builder skill for that file
+
 ## Step 0 · Explain the process
 
 Say briefly what will happen: create the structure → review sources → draft each file → list the gaps → approval. **Nothing is written into `knowledge-core/` content files without explicit approval**, except the empty templates in step 1.
@@ -89,8 +100,9 @@ Positioning comes late on purpose. It needs the customer's voice, the ICP, the c
 
 - what was found (sources, per file)
 - **narrative inventory:** a table of the stories each team tells today and the three biggest gaps
-- **contradictions** between sources (e.g. the website says A, sales says B). Don't resolve them; put them up for a decision.
-- **gaps** as a list of questions with owners
+- **contradictions** between sources (e.g. the website says A, sales says B). Don't resolve them; put them up for a decision, each with a recommendation the owner can confirm or override.
+- **gaps** as a list of questions with owners and a recommendation each
+- **freshness:** every volatile fact (prices, competitor claims, people in roles, market figures) with an "as of" date; mark anything older than 90 days
 - recommended next steps (e.g. five customer interviews)
 
 ## Step 7 · Approval and versioning
@@ -108,9 +120,20 @@ Approval level per `knowledge-core/governance.md`: **level 3**.
 
 ## Quality rules
 
-- Never invent. Mark unknowns as `[OPEN: question · owner]`.
+- Never invent. Mark unknowns as `[OPEN: question · owner · recommendation]`.
+- Keep the customers' own words apart from our synthesis, so it stays clear what they said and what we concluded.
+- Anonymize customer names and exact figures before any web search or external tool.
+- Facts learned during later work are captured as proposed changes and confirmed before they enter the core.
+
+## Done when
+
+- [ ] Source list with date and reliability; what wasn't available is stated
+- [ ] Narrative inventory with the three biggest gaps
+- [ ] Every contradiction and gap with owner and recommendation
+- [ ] Volatile facts dated; nothing older than 90 days used unchecked
+- [ ] Nothing written into `knowledge-core/` without approval; versions and changelog updated
 - Keep customer language verbatim. Don't polish it.
 - Every statement of substance has a source.
 
 ---
-Inspired by: the "Locate" step of Robin Karakash's "Own Your Narrative" method (curiousaltitudes.org/methode) for the narrative inventory; `product-marketing` (coreyhaines31/marketingskills, MIT) for auto-draft vs. interview and versioning; `discover-brand` (anthropics/knowledge-work-plugins) for the platform check and a report that surfaces contradictions and gaps.
+Inspired by: the "Locate" step of Robin Karakash's "Own Your Narrative" method (curiousaltitudes.org/methode) for the narrative inventory; `product-marketing` (coreyhaines31/marketingskills, MIT) for auto-draft vs. interview and versioning; `discover-brand` (anthropics/knowledge-work-plugins) for the platform check and a report that surfaces contradictions and gaps; `gtm-context-bootstrap` (LeadMagic/gtm-skills: dated claims, customer words kept apart) and `context-engine` (alirezarezvani/claude-skills, MIT: freshness, anonymization before searching).
