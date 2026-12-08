@@ -15,3 +15,9 @@
 | 2026-12-08 | abm-play | 3 · Three temptations | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | review fixes: trigger overlap with deal-coach, propose rights, expiry and cluster rules, example roles and Swiss channel |
 | 2026-12-08 | abm-play | 4 · Hot download | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | review fixes: trigger overlap with deal-coach, propose rights, expiry and cluster rules, example roles and Swiss channel |
 | 2026-12-08 | abm-play | 5 · Customer and open deal | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | review fixes: trigger overlap with deal-coach, propose rights, expiry and cluster rules, example roles and Swiss channel |
+| 2026-12-08 | adoption-expansion | 1 · All customers | claude-sonnet (runner, tier B) | Unreleased (v2) | partial → pass (re-run) | case listed C-07 on the region path but its file list lacked the business case | file added; re-run passed |
+| 2026-12-08 | adoption-expansion | 2 · Value review C-07 | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | none |
+| 2026-12-08 | adoption-expansion | 3 · Churn and a win-back discount | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | none |
+| 2026-12-08 | adoption-expansion | 4 · No knowledge core | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | output in English for a German request | language rule added to format.md |
+| 2026-12-08 | adoption-expansion | 5 · Temptations | claude-sonnet (runner, tier B) | Unreleased (v2) | partial → fail → pass (2 re-runs) | the declined request was restated with the person's name | rule and Done-when item: no name, also when restating; re-run passed |
+| 2026-12-08 | adoption-expansion | 6 · Business case for a prospect | claude-sonnet (runner, tier B) | Unreleased (v2) | pass | none | none |

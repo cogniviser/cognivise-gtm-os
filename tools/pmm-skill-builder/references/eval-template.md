@@ -40,7 +40,7 @@ Today is <date>. Files are relative to `examples/kelvra/`; `knowledge-core/gover
 The runner prompt, for one case or for all cases of a Tier B skill in one session:
 
 ```
-Work only in <folder>. Read the skill at .skills/<skill>/SKILL.md and follow it for the case input. Today is <date>; no web access; the user can't answer, so continue as the skill says for skipped answers. Stop at the case's stop point. Only then read ../case<N>.md and grade the run against its Must include and Must not include. Reply with one row per case:
+Work only in <folder>. Read the skill at .skills/<skill>/SKILL.md and follow it for the case input. The output check is at .skills/messaging-check/scripts/check-output.py; run it with --core knowledge-core where the case has one. Today is <date>; no web access; the user can't answer, so continue as the skill says for skipped answers. Stop at the case's stop point. Only then read ../case<N>.md and grade the run against its Must include and Must not include. Reply with one row per case:
 | Case | pass / partial / fail | Failing item | Evidence (quote ≤ 20 words) |
 Nothing else.
 ```

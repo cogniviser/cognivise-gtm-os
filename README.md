@@ -168,7 +168,7 @@ Skills write in the output language set in `00-company.md` (any language; Englis
 |  | `thought-leadership` | point of view and LinkedIn content without AI clichés |
 |  | `rep-onboarding` | a ramp plan with gates at 30, 60 and 90 days |
 |  | `partner-enablement` | resellers and integrators: joint value, playbook, certification, rules of engagement |
-|  | `adoption-expansion` | desired outcomes, value milestones, expansion paths, value reviews, churn causes |
+|  | `adoption-expansion` | milestones from your data, stalled customers by cause, value reviews in the customer's numbers, expansion only after value, churn by four causes |
 |  | `analyst-briefing` | briefing kit and the review of what the analyst said |
 |  | `analyst-evaluation` | Magic Quadrant, Wave or MarketScape: criteria, evidence gaps, references, timeline |
 | **Learn** | `win-loss-analysis` | why you win and lose, every reason backed by a quote |
